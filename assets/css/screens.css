@@ -17,6 +17,20 @@
 .shuffle-banner h2 { margin: 0 0 8px; }
 .shuffle-banner p { margin: 0; color: var(--text-secondary); line-height: 1.5; }
 .shuffle-banner .btn { flex-shrink: 0; }
+.btn-shuffle {
+    border-radius: 999px;
+    background: #0f766e;
+    color: #fff;
+    padding-inline: 32px;
+}
+.btn-shuffle:hover:not(:disabled) { background: #115e59; }
+.btn-shuffle:focus-visible { outline: 3px solid #14b8a6; outline-offset: 4px; }
+.btn-shuffle:disabled {
+    background: var(--border);
+    color: var(--text-secondary);
+    cursor: not-allowed;
+    transform: none;
+}
 .question-origin { color: var(--text-secondary); font-size: 0.8rem; margin-bottom: 8px; font-weight: 500; }
 @media (max-width: 600px) {
     .shuffle-banner { align-items: stretch; flex-direction: column; gap: 16px; padding: 20px; }
@@ -89,6 +103,10 @@
 /* ==============================
    HOME NAVBAR
    ============================== */
+#homeScreen {
+    --home-max-width: 1280px;
+}
+
 .home-navbar {
     position: sticky;
     top: 0;
@@ -96,7 +114,8 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 32px;
+    /* Align the brand and actions with the centered catalog on wide displays. */
+    padding: 0 max(32px, calc((100% - var(--home-max-width)) / 2 + 32px));
     min-height: 64px;
     flex-wrap: wrap;
     padding-block: 10px;
@@ -155,7 +174,8 @@
     flex: 1;
     padding: 32px 32px 48px 32px;
     width: 100%;
-    max-width: 100%;
+    max-width: var(--home-max-width);
+    margin-inline: auto;
 }
 
 /* Category section */

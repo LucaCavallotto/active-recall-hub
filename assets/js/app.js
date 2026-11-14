@@ -265,6 +265,12 @@ class QuizApp {
         }
     }
 
+    isItalian() {
+        const question = this.state.questions[this.getRealQuestionIndex()];
+        const subject = this.state.currentSubject;
+        return (question?.origin?.language || subject?.language || subject?.lang) === 'IT';
+    }
+
     startShuffle() {
         if (!this.catalogQuestions.size) return;
         const questions = [];
@@ -272,7 +278,7 @@ class QuizApp {
             for (const original of quiz.questions) {
                 const question = structuredClone(original);
                 delete question._shuffledOptions;
-                question.origin = { quiz_id: fileId, quiz_name: quiz.metadata.name, question_id: original.id };
+                question.origin = { quiz_id: fileId, quiz_name: quiz.metadata.name, question_id: original.id, language: quiz.metadata.language || quiz.metadata.lang || 'EN' };
                 question.id = questions.length + 1;
                 questions.push(question);
             }
@@ -348,6 +354,7 @@ class QuizApp {
                 fileHandle: handle
             };
 
+            this.state.currentSubject = { ...this.state.currentSubject, originalFileName: file.name, fileHandle: handle };
             this.state.flaggedQuestions.clear();
             document.getElementById(CONFIG.SELECTORS.SELECTED_SUBJECT_TITLE).textContent = fileName;
             document.getElementById(CONFIG.SELECTORS.QUIZ_SUBJECT_TITLE).textContent = fileName;
@@ -546,6 +553,8 @@ class QuizApp {
             ? [...this.state.allQuestions]
             : [...this.state.questions];
 
+        if (!questionsToUse.length) return;
+        count = Number.isFinite(count) ? Math.max(1, Math.floor(count)) : questionsToUse.length;
         const shuffled = (this.state.shuffleQuestions || this.state.currentSubject?.id === 'shuffle') ? shuffleArray(questionsToUse) : questionsToUse;
         this.state.totalQuestions = Math.min(count, shuffled.length);
         this.state.questions = shuffled.slice(0, this.state.totalQuestions);
@@ -556,6 +565,9 @@ class QuizApp {
         this.state.allAnswers = new Array(this.state.totalQuestions).fill(null);
         this.state.quizCompleted = false;
         this.state.isReviewing = false;
+        this.state.reviewIndices = [];
+        this.state.originalTotalQuestions = null;
+        this.state.skippedAnswers = 0;
         this.state.flaggedQuestions.clear();
 
         if (this.state.correctionMode === 'final') {
@@ -666,7 +678,7 @@ class QuizApp {
             return `<div class="code-block">${p1}</div>`;
         });
 
-        const isItalian = (this.state.currentSubject && this.state.currentSubject.lang === 'IT');
+        const isItalian = this.isItalian();
         let hintText = '';
         switch (question.type) {
             case 'multiple':
@@ -849,7 +861,7 @@ class QuizApp {
             }
             options = question._shuffledOptions;
         } else if (question.type === 'boolean') {
-            const isItalian = (this.state.currentSubject.lang === 'IT');
+            const isItalian = this.isItalian();
             const labels = isItalian ? ['Vero', 'Falso'] : ['True', 'False'];
 
             options = [
@@ -923,16 +935,10 @@ class QuizApp {
         answer.points = points;
         answer.isCorrect = (points === 1);
         
-        if (points === 1) {
-            this.state.correctAnswers++;
-            const correctEl = document.getElementById(CONFIG.SELECTORS.CORRECT_COUNT);
-            if (correctEl) correctEl.textContent = this.state.correctAnswers;
-        } else {
-            this.state.wrongAnswers++;
-            const wrongEl = document.getElementById(CONFIG.SELECTORS.WRONG_COUNT);
-            if (wrongEl) wrongEl.textContent = this.state.wrongAnswers;
-        }
-
+        this.state.correctAnswers = this.state.allAnswers.filter((a, i) => this.isQuestionAnswered(i) && a?.isCorrect).length;
+        this.state.wrongAnswers = this.state.allAnswers.filter((a, i) => this.isQuestionAnswered(i) && !a?.isCorrect).length;
+        document.getElementById(CONFIG.SELECTORS.CORRECT_COUNT).textContent = this.state.correctAnswers;
+        document.getElementById(CONFIG.SELECTORS.WRONG_COUNT).textContent = this.state.wrongAnswers;
         this.showAnswerState(answer, question, false);
         document.getElementById(CONFIG.SELECTORS.NEXT_BTN).disabled = false;
         this.updateNavigator();
@@ -943,7 +949,7 @@ class QuizApp {
         const index = this.state.currentQuestionIndex;
         const answer = this.state.allAnswers[index];
         if (!answer || (!answer.selectedValue || !answer.selectedValue.trim())) {
-            const isItalian = (this.state.currentSubject && this.state.currentSubject.lang === 'IT');
+            const isItalian = this.isItalian();
             const alertMsg = isItalian
                 ? "Per favore, inserisci almeno una lettera prima di confermare."
                 : "Please type at least one letter before confirming.";
@@ -1236,7 +1242,7 @@ class QuizApp {
                 exp.innerHTML = expText;
                 
                 if (isEvaluating) {
-                    const isItalian = (this.state.currentSubject && this.state.currentSubject.lang === 'IT');
+                    const isItalian = this.isItalian();
                     const promptText = isItalian ? 'In base alla spiegazione sopra, come valuti la tua risposta?' : 'Based on the explanation above, how did you do?';
                     const correctLabel = isItalian ? 'Corretta' : 'Correct';
                     const incorrectLabel = isItalian ? 'Errata' : 'Incorrect';
@@ -1328,7 +1334,7 @@ class QuizApp {
         const text = modal.querySelector('.modal-text');
         const unansweredWarning = document.getElementById('modalUnansweredWarning');
         const unansweredText = document.getElementById('modalUnansweredText');
-        const isItalian = (this.state.currentSubject && this.state.currentSubject.lang === 'IT');
+        const isItalian = this.isItalian();
 
         if (action === 'exit') {
             title.textContent = isItalian ? 'Uscire dal quiz?' : 'Exit Quiz?';
@@ -1548,7 +1554,7 @@ class QuizApp {
         const autoEvalText = document.getElementById('resultsAutoEvalText');
 
         if (hasPendingOpen && autoEvalNote && autoEvalText) {
-            const isItalian = (this.state.currentSubject && this.state.currentSubject.lang === 'IT');
+            const isItalian = this.isItalian();
             autoEvalText.textContent = isItalian 
                 ? "Autovaluta le risposte alle domande aperte durante la revisione per aggiornare il tuo punteggio finale."
                 : "Review your open-ended questions to self-evaluate your answers and update your final score.";
@@ -1640,6 +1646,10 @@ class QuizApp {
                 .filter(idx => idx !== -1);
         } else {
             this.state.reviewIndices = this.state.questions.map((_, idx) => idx);
+        }
+        if (!this.state.reviewIndices.length) {
+            this.state.isReviewing = false;
+            return;
         }
         this.state.originalTotalQuestions = this.state.totalQuestions;
         this.state.totalQuestions = this.state.reviewIndices.length;
