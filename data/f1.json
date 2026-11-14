@@ -6,1307 +6,2978 @@
     "color": "#e10600",
     "bg": "#fff1f0",
     "language": "IT",
-    "category": "Motorsport"
+    "category": "Motorsport",
+    "verified_on": "2026-11-14"
   },
   "questions": [
     {
-      "id": 1,
+      "id": 1950,
       "type": "multiple",
-      "question": "Quale pilota ha vinto il maggior numero di Campionati del Mondo di Formula 1?",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1950?",
       "options": [
-        "Ayrton Senna",
-        "Sebastian Vettel",
-        "Lewis Hamilton",
-        "Alain Prost",
-        "Lance Stroll"
+        "Luigi Fagioli",
+        "Louis Rosier",
+        "Nino Farina",
+        "Juan Manuel Fangio"
       ],
       "answer": 2,
-      "explanation": "Lewis Hamilton detiene il record con 7 Campionati del Mondo (a pari merito con Michael Schumacher)."
+      "explanation": "Nino Farina concluse il mondiale piloti 1950 con 30 punti validi per il titolo, davanti a Juan Manuel Fangio (27). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1950/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
-      "id": 2,
+      "id": 1951,
       "type": "multiple",
-      "question": "Quale squadra ha vinto il maggior numero di Campionati Costruttori?",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1951?",
       "options": [
-        "Ferrari",
-        "Mercedes",
-        "McLaren",
-        "Williams"
-      ],
-      "answer": 0,
-      "explanation": "La Ferrari ha vinto 16 Campionati Costruttori, il massimo per qualsiasi squadra nella storia della F1."
-    },
-    {
-      "id": 3,
-      "type": "boolean",
-      "question": "Il Gran Premio di Monaco è il circuito più corto del calendario F1.",
-      "answer": 0,
-      "explanation": "Sebbene Monaco sia uno dei più corti in distanza (3,337 km), non è il più corto. Circuiti come Zandvoort sono più corti."
-    },
-    {
-      "id": 4,
-      "type": "multiple",
-      "question": "Cosa significa DRS in Formula 1?",
-      "options": [
-        "Drag Reduction System",
-        "Downforce Regulation System",
-        "Driver Response System",
-        "Dynamic Racing Setup"
-      ],
-      "answer": 0,
-      "explanation": "Il DRS consente ai piloti di regolare l'ala posteriore per ridurre la resistenza aerodinamica e aumentare la velocità in rettilineo per i sorpassi."
-    },
-    {
-      "id": 5,
-      "type": "multiple",
-      "question": "Quale circuito è conosciuto come 'Il Tempio della Velocità'?",
-      "options": [
-        "Silverstone",
-        "Monza",
-        "Spa-Francorchamps",
-        "Suzuka"
-      ],
-      "answer": 1,
-      "explanation": "Monza, in Italia, è chiamata 'Il Tempio della Velocità' per la sua natura ad alta velocità e i lunghi rettilinei."
-    },
-    {
-      "id": 6,
-      "type": "multiple",
-      "question": "In che anno è iniziata ufficialmente la Formula 1?",
-      "options": [
-        "1947",
-        "1950",
-        "1955",
-        "1960"
-      ],
-      "answer": 1,
-      "explanation": "Il Campionato del Mondo di Formula 1 è iniziato ufficialmente nel 1950, con la prima gara a Silverstone."
-    },
-    {
-      "id": 7,
-      "type": "boolean",
-      "question": "La Red Bull Racing era originariamente il team Jaguar F1.",
-      "answer": 1,
-      "explanation": "La Red Bull acquistò il team Jaguar Racing nel 2004 e lo rinominò Red Bull Racing per la stagione 2005."
-    },
-    {
-      "id": 8,
-      "type": "multiple",
-      "question": "Quale pilota detiene il record per il maggior numero di vittorie nei Grand Prix?",
-      "options": [
-        "Fernando Alonso",
-        "Lewis Hamilton",
-        "Sebastian Vettel",
-        "Alain Prost"
-      ],
-      "answer": 1,
-      "explanation": "Lewis Hamilton detiene il record con oltre 100 vittorie nei Grand Prix."
-    },
-    {
-      "id": 9,
-      "type": "multiple",
-      "question": "Qual è il peso minimo di un'auto di Formula 1 (incluso il pilota) nel 2023?",
-      "options": [
-        "728 kg",
-        "752 kg",
-        "798 kg",
-        "815 kg"
-      ],
-      "answer": 2,
-      "explanation": "Il peso minimo per le auto F1 del 2023 è 798 kg, inclusi pilota e tutti i fluidi."
-    },
-    {
-      "id": 10,
-      "type": "multiple",
-      "question": "Quale paese ospita il maggior numero di Gran Premi di F1 in una singola stagione?",
-      "options": [
-        "Stati Uniti",
-        "Italia",
-        "Germania",
-        "Regno Unito"
-      ],
-      "answer": 0,
-      "explanation": "Gli Stati Uniti ospitano 3 gare nel 2023: Miami, Austin e Las Vegas."
-    },
-    {
-      "id": 11,
-      "type": "multiple",
-      "question": "Quale pilota ha vinto il Campionato del Mondo inaugurale di Formula 1 nel 1950?",
-      "options": [
-        "Giuseppe Farina",
+        "Nino Farina",
         "Juan Manuel Fangio",
         "Alberto Ascari",
+        "Jose Froilan Gonzalez"
+      ],
+      "answer": 1,
+      "explanation": "Juan Manuel Fangio concluse il mondiale piloti 1951 con 31 punti validi per il titolo, davanti a Alberto Ascari (25). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1951/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 118,
+      "type": "multiple",
+      "question": "Chi regalò alla Ferrari la prima vittoria in un GP valido per il mondiale, a Silverstone nel 1951?",
+      "options": [
+        "Juan Manuel Fangio",
+        "Luigi Villoresi",
+        "José Froilán González",
+        "Alberto Ascari"
+      ],
+      "answer": 2,
+      "explanation": "González batté le Alfa Romeo a Silverstone: fu la prima vittoria iridata della Ferrari, non la prima vittoria assoluta di una Ferrari in gara.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/unlikely-wins-heroic-comebacks-and-iconic-championship-victories-the-10.5abnN4HdNv78rPyy0LosT4"
+      ]
+    },
+    {
+      "id": 155,
+      "type": "multiple",
+      "question": "Con chi Juan Manuel Fangio condivise la vittoria del GP di Francia 1951 dopo uno scambio di vetture?",
+      "options": [
+        "José Froilán González",
+        "Luigi Fagioli",
+        "Giuseppe Farina",
+        "Alberto Ascari"
+      ],
+      "answer": 1,
+      "explanation": "Fangio e Fagioli risultano entrambi vincitori con Alfa Romeo. All’epoca era possibile condividere una vettura e dividere i punti della stessa posizione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1951/races",
+        "https://www.formula1.com/en/latest/article/pastor-maldonado-f1-one-win-wonders.5ARTk93U8otcWcF0MQ5nFD.5ARTk93U8otcWcF0MQ5nFD"
+      ]
+    },
+    {
+      "id": 1952,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1952?",
+      "options": [
+        "Alberto Ascari",
+        "Nino Farina",
+        "Piero Taruffi",
+        "Rudi Fischer"
+      ],
+      "answer": 0,
+      "explanation": "Alberto Ascari concluse il mondiale piloti 1952 con 36 punti validi per il titolo, davanti a Nino Farina (24). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1952/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 119,
+      "type": "multiple",
+      "question": "Con quale regolamento tecnico si disputarono i GP europei del mondiale piloti nel 1952 e 1953?",
+      "options": [
+        "Formula Junior",
+        "Formula 2",
+        "Formula 1 da 3 litri",
+        "Formula Libre"
+      ],
+      "answer": 1,
+      "explanation": "Le due stagioni furono dominate dalle Ferrari di Ascari. I GP si corsero con vetture di Formula 2; la 500 Miglia di Indianapolis, inclusa nel mondiale, seguiva un regolamento diverso.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/6-times-the-best-f1-drivers-and-best-cars-combined-to-produce-relentless.1CTkcvRroW9ejeyjnKDTTU",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 1953,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1953?",
+      "options": [
+        "Juan Manuel Fangio",
+        "Nino Farina",
+        "Mike Hawthorn",
+        "Alberto Ascari"
+      ],
+      "answer": 3,
+      "explanation": "Alberto Ascari concluse il mondiale piloti 1953 con 34,5 punti validi per il titolo, davanti a Juan Manuel Fangio (27,5). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1953/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 1954,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1954?",
+      "options": [
+        "Mike Hawthorn",
+        "Maurice Trintignant",
+        "Juan Manuel Fangio",
+        "Jose Froilan Gonzalez"
+      ],
+      "answer": 2,
+      "explanation": "Juan Manuel Fangio concluse il mondiale piloti 1954 con 42 punti validi per il titolo, davanti a Jose Froilan Gonzalez (25,1). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1954/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 120,
+      "type": "multiple",
+      "question": "Con quali due marche Fangio vinse gare valide per il mondiale nella stagione del titolo 1954?",
+      "options": [
+        "Maserati e Mercedes-Benz",
+        "Alfa Romeo e Ferrari",
+        "Ferrari e Maserati",
+        "Mercedes-Benz e Vanwall"
+      ],
+      "answer": 0,
+      "explanation": "Fangio iniziò il 1954 con Maserati e passò alla Mercedes durante la stagione, vincendo con entrambe.",
+      "sources": [
+        "https://www.formula1.com/en/information/drivers-hall-of-fame-juan-manuel-fangio.6SSng3B5E6j6pxPNbyqQIv",
+        "https://www.formula1.com/en/results/1954/races"
+      ]
+    },
+    {
+      "id": 1955,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1955?",
+      "options": [
+        "Maurice Trintignant",
+        "Juan Manuel Fangio",
+        "Stirling Moss",
+        "Eugenio Castellotti"
+      ],
+      "answer": 1,
+      "explanation": "Juan Manuel Fangio concluse il mondiale piloti 1955 con 40 punti validi per il titolo, davanti a Stirling Moss (23). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1955/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 1956,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1956?",
+      "options": [
+        "Juan Manuel Fangio",
+        "Stirling Moss",
+        "Peter Collins",
+        "Jean Behra"
+      ],
+      "answer": 0,
+      "explanation": "Juan Manuel Fangio concluse il mondiale piloti 1956 con 30 punti validi per il titolo, davanti a Stirling Moss (27). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1956/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 156,
+      "type": "multiple",
+      "question": "Chi cedette la propria Ferrari a Fangio durante il GP d’Italia 1956, aiutandolo a conquistare il mondiale?",
+      "options": [
+        "Peter Collins",
+        "Eugenio Castellotti",
+        "Luigi Musso",
         "Stirling Moss"
       ],
       "answer": 0,
-      "explanation": "Giuseppe ‘Nino’ Farina vinse il primissimo Campionato del Mondo FIA F1 nel 1950."
+      "explanation": "Collins era ancora in lotta per il titolo, ma mise la propria vettura a disposizione di Fangio. I due condivisero il secondo posto a Monza; la gara fu vinta da Moss.",
+      "sources": [
+        "https://www.autosport.com/f1/news/how-britains-lost-ferrari-star-epitomised-a-bygone-f1-era/6578440/",
+        "https://www.formula1.com/en/results/1956/races"
+      ]
     },
     {
-      "id": 12,
-      "type": "boolean",
-      "question": "La pole position in F1 garantisce sempre la vittoria in gara.",
-      "answer": 0,
-      "explanation": "Sebbene la pole position sia vantaggiosa, non garantisce la vittoria a causa di vari fattori come strategia, affidabilità o incidenti."
-    },
-    {
-      "id": 13,
+      "id": 1957,
       "type": "multiple",
-      "question": "Quale team ha introdotto il concetto di 'effetto suolo' in Formula 1 alla fine degli anni '70?",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1957?",
       "options": [
-        "Lotus",
-        "McLaren",
-        "Williams",
-        "Ferrari"
+        "Stirling Moss",
+        "Luigi Musso",
+        "Mike Hawthorn",
+        "Juan Manuel Fangio"
       ],
-      "answer": 0,
-      "explanation": "La Lotus 79 nel 1978 è stata pioniera del design completo a effetto suolo, dominando quella stagione."
+      "answer": 3,
+      "explanation": "Juan Manuel Fangio concluse il mondiale piloti 1957 con 40 punti validi per il titolo, davanti a Stirling Moss (25). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1957/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
-      "id": 14,
+      "id": 121,
       "type": "multiple",
-      "question": "Quale pilota detiene il record sul giro più veloce di sempre al Gran Premio di Monaco (in qualifica) nel 2023?",
+      "question": "Nel GP di Germania 1957, con quale vettura Fangio rimontò le Ferrari dopo una sosta problematica?",
       "options": [
-        "Lewis Hamilton",
-        "Sebastian Vettel",
-        "Michael Schumacher",
-        "Yar Maraeri"
+        "Mercedes W196",
+        "Ferrari D50",
+        "Vanwall VW5",
+        "Maserati 250F"
       ],
-      "answer": 0,
-      "explanation": "Lewis Hamilton detiene il record sul giro in qualifica al GP di Monaco con 1:10.166 nel 2019."
+      "answer": 3,
+      "explanation": "Al Nürburgring Fangio recuperò il ritardo del pit stop e superò Collins e Hawthorn: una delle sue vittorie più celebri.",
+      "sources": [
+        "https://www.formula1.com/en/information/drivers-hall-of-fame-juan-manuel-fangio.6SSng3B5E6j6pxPNbyqQIv"
+      ]
     },
     {
-      "id": 15,
-      "type": "boolean",
-      "question": "La stagione F1 2020 è stata accorciata a causa della pandemia di COVID-19.",
+      "id": 157,
+      "type": "multiple",
+      "question": "Quale circuito usato nel mondiale 1957 superava i 25 km per giro, risultando più lungo anche della Nordschleife?",
+      "options": [
+        "Spa-Francorchamps",
+        "Reims-Gueux",
+        "Rouen-les-Essarts",
+        "Pescara"
+      ],
+      "answer": 3,
+      "explanation": "Pescara ospitò un solo GP mondiale, nel 1957. Il suo lunghissimo tracciato stradale univa tratti urbani, colline e rettilinei: non va confuso con le piste permanenti moderne.",
+      "sources": [
+        "https://www.guinnessworldrecords.com/world-records/longest-formula-one-circuit",
+        "https://www.formula1.com/en/results/1957/races/156/pescara/race-result"
+      ]
+    },
+    {
+      "id": 1958,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1958?",
+      "options": [
+        "Tony Brooks",
+        "Roy Salvadori",
+        "Mike Hawthorn",
+        "Stirling Moss"
+      ],
+      "answer": 2,
+      "explanation": "Mike Hawthorn concluse il mondiale piloti 1958 con 42 punti validi per il titolo, davanti a Stirling Moss (41). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1958/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 122,
+      "type": "multiple",
+      "question": "Quale vettura portò Moss alla vittoria in Argentina nel 1958, prima affermazione iridata di un motore posteriore?",
+      "options": [
+        "Ferrari Dino 246",
+        "Maserati 250F",
+        "Cooper T43",
+        "Vanwall VW5"
+      ],
+      "answer": 2,
+      "explanation": "Moss vinse con la Cooper del team privato Rob Walker senza cambiare gomme, battendo le Ferrari a motore anteriore.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/7-incredible-season-openers-from-each-decade-of-f1.1MwMFvzoqBQPYAuVutrzbh"
+      ]
+    },
+    {
+      "id": 123,
+      "type": "multiple",
+      "question": "Chi intervenne in difesa di Hawthorn dopo il GP del Portogallo 1958, aiutandolo a conservare punti poi decisivi?",
+      "options": [
+        "Jack Brabham",
+        "Stirling Moss",
+        "Tony Brooks",
+        "Peter Collins"
+      ],
       "answer": 1,
-      "explanation": "La stagione F1 2020 ha avuto meno gare ed è iniziata più tardi del solito a causa del COVID-19."
+      "explanation": "Moss testimoniò a favore del rivale nell’episodio della ripartenza contromano. A fine stagione Hawthorn lo precedette di un solo punto valido.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/the-king-that-was-never-crowned-sir-stirling-moss-remembered.1hsgcCo24xkLW8APD4Wuy5"
+      ]
     },
     {
-      "id": 16,
+      "id": 124,
       "type": "multiple",
-      "question": "Qual è il significato del termine 'undercut' nella strategia F1?",
+      "question": "Quale scuderia conquistò nel 1958 la prima Coppa Costruttori di Formula 1?",
       "options": [
-        "Fermarsi ai box prima per guadagnare posizione in pista",
-        "Prolungare lo stint per sorpassare più tardi",
-        "Cambiare la direzione delle gomme",
-        "Usare il DRS al primo giro"
+        "Vanwall",
+        "Ferrari",
+        "Cooper",
+        "BRM"
       ],
       "answer": 0,
-      "explanation": "Un 'undercut' si verifica quando un pilota si ferma ai box prima di un rivale in modo che, con gomme fresche, possa sorpassare quando il rivale si fermerà più tardi."
+      "explanation": "Moss e Tony Brooks ottennero tre vittorie ciascuno per Vanwall. Il titolo piloti andò invece a Hawthorn su Ferrari.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/where-do-mercedes-rank-in-the-list-of-constructors-championship-winners.4Cr98XypZEcBtcbsBqOtEB"
+      ]
     },
     {
-      "id": 17,
+      "id": 158,
       "type": "multiple",
-      "question": "Il Gran Premio di quale paese si tiene sul circuito chiamato 'Interlagos'?",
+      "question": "Chi divenne la prima donna a prendere il via in un GP del mondiale, in Belgio nel 1958?",
       "options": [
-        "Brasile",
-        "Argentina",
-        "Cile",
-        "Perù"
+        "Divina Galica",
+        "Desiré Wilson",
+        "Maria Teresa de Filippis",
+        "Lella Lombardi"
+      ],
+      "answer": 2,
+      "explanation": "De Filippis debuttò in gara nel mondiale a Spa con una Maserati. La prima partecipazione femminile precedette quindi di molti anni il mezzo punto di Lombardi nel 1975.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/maria-teresa-de-filippis-first-female-f1-racer-dies-at-89.5fcIizfIRkPl3ulq0W5VyT"
+      ]
+    },
+    {
+      "id": 1959,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1959?",
+      "options": [
+        "Phil Hill",
+        "Jack Brabham",
+        "Tony Brooks",
+        "Stirling Moss"
+      ],
+      "answer": 1,
+      "explanation": "Jack Brabham concluse il mondiale piloti 1959 con 31 punti validi per il titolo, davanti a Tony Brooks (27). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1959/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 125,
+      "type": "multiple",
+      "question": "In quale circuito Brabham spinse la sua Cooper al traguardo nel finale del mondiale 1959?",
+      "options": [
+        "Watkins Glen",
+        "Riverside",
+        "Indianapolis",
+        "Sebring"
+      ],
+      "answer": 3,
+      "explanation": "Rimasto senza carburante all’ultimo giro, Brabham spinse la vettura e conquistò il titolo. La gara fu vinta dal compagno Bruce McLaren, al suo primo successo iridato.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/moments-in-time-united-states-special.2KYqYutdoSJMnSXtrEIuwr"
+      ]
+    },
+    {
+      "id": 1960,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1960?",
+      "options": [
+        "Jack Brabham",
+        "Bruce McLaren",
+        "Stirling Moss",
+        "Innes Ireland"
       ],
       "answer": 0,
-      "explanation": "Interlagos (Autódromo José Carlos Pace) si trova in Brasile e ospita il Gran Premio del Brasile."
+      "explanation": "Jack Brabham concluse il mondiale piloti 1960 con 43 punti validi per il titolo, davanti a Bruce McLaren (34). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1960/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
-      "id": 18,
+      "id": 1961,
       "type": "multiple",
-      "question": "Quale pilota ha vinto il Campionato del Mondo 1996 guidando per la Williams-Renault?",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1961?",
       "options": [
-        "Damon Hill",
-        "Jacques Villeneuve",
-        "Mika Häkkinen",
-        "Michael Schumacher"
+        "Wolfgang von Trips",
+        "Stirling Moss",
+        "Dan Gurney",
+        "Phil Hill"
+      ],
+      "answer": 3,
+      "explanation": "Phil Hill concluse il mondiale piloti 1961 con 34 punti validi per il titolo, davanti a Wolfgang von Trips (33). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1961/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 72,
+      "type": "multiple",
+      "question": "Quale fu l’ultima edizione del GP d’Italia iridato a utilizzare anche la sopraelevata di Monza?",
+      "options": [
+        "1961",
+        "1956",
+        "1965",
+        "1971"
       ],
       "answer": 0,
-      "explanation": "Damon Hill si assicurò il titolo del 1996 per la Williams-Renault."
+      "explanation": "Il tracciato combinato misurava 10 km. La sopraelevata comparve nei GP mondiali del 1955, 1956, 1960 e 1961, non nel normale percorso moderno.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/high-risk-high-interest-a-brief-history-of-italian-banking.6L8HuEEFfOmwpMc5Y555VJ"
+      ]
     },
     {
-      "id": 19,
-      "type": "boolean",
-      "question": "Il fornitore di pneumatici Bridgestone fornisce ancora pneumatici alla Formula 1 nel 2023.",
+      "id": 159,
+      "type": "multiple",
+      "question": "Con quale vettura privata Stirling Moss batté le più potenti Ferrari 156 nel GP di Monaco 1961?",
+      "options": [
+        "Porsche 718",
+        "Lotus 18",
+        "Cooper T53",
+        "BRM P48"
+      ],
+      "answer": 1,
+      "explanation": "Moss correva per Rob Walker con una Lotus 18. A Monaco riuscì a contenere le Ferrari ufficiali nonostante il loro vantaggio di potenza.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/the-top-8-monaco-masters-and-their-greatest-wins-in-the-principality.HXmBf1G8pmqkYLH6DqQMM"
+      ]
+    },
+    {
+      "id": 160,
+      "type": "multiple",
+      "question": "Chi vinse il GP di Francia 1961 alla sua prima partecipazione a una gara del mondiale piloti?",
+      "options": [
+        "Giancarlo Baghetti",
+        "Lorenzo Bandini",
+        "Ricardo Rodríguez",
+        "Tony Brooks"
+      ],
       "answer": 0,
-      "explanation": "Bridgestone ha terminato il suo coinvolgimento in F1 dopo la stagione 2010."
+      "explanation": "Baghetti vinse a Reims su Ferrari schierata dalla FISA. Era il suo debutto nel mondiale, non la sua prima gara di Formula 1 in assoluto: aveva già corso e vinto fuori campionato.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/from-one-off-victors-to-world-champions-the-15-italian-f1-race-winners.7Itail3xoxO69cftQ7VbTf.7Itail3xoxO69cftQ7VbTf"
+      ]
+    },
+    {
+      "id": 1962,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1962?",
+      "options": [
+        "Bruce McLaren",
+        "John Surtees",
+        "Graham Hill",
+        "Jim Clark"
+      ],
+      "answer": 2,
+      "explanation": "Graham Hill concluse il mondiale piloti 1962 con 42 punti validi per il titolo, davanti a Jim Clark (30). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1962/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 126,
+      "type": "multiple",
+      "question": "Quale soluzione strutturale distingueva la Lotus 25 del 1962 dai tradizionali telai tubolari?",
+      "options": [
+        "Un telaio a sei ruote",
+        "Il motore montato anteriormente",
+        "La monoscocca in alluminio",
+        "Il telaio interamente in fibra di carbonio"
+      ],
+      "answer": 2,
+      "explanation": "La Lotus 25 introdusse una monoscocca portante in alluminio, una svolta nella rigidità e nell’architettura delle monoposto.",
+      "sources": [
+        "https://www.lotuscars.com/en-DK/lotus-story/race-cars/type-25"
+      ]
+    },
+    {
+      "id": 161,
+      "type": "multiple",
+      "question": "Quale costruttore vinse il GP di Francia 1962 a Rouen con Dan Gurney e la monoposto 804?",
+      "options": [
+        "Brabham",
+        "Lotus",
+        "Cooper",
+        "Porsche"
+      ],
+      "answer": 3,
+      "explanation": "La Porsche 804 a otto cilindri vinse con Gurney a Rouen. Fu l’unica vittoria mondiale di Porsche come costruttore di una monoposto completa, distinta dai successi come fornitore di motori.",
+      "sources": [
+        "https://newsroom.porsche.com/christophorus/en/2017/383/laptime-dan-gurney-german-grand-prix-nuerburgring-1962.html"
+      ]
+    },
+    {
+      "id": 1963,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1963?",
+      "options": [
+        "John Surtees",
+        "Jim Clark",
+        "Graham Hill",
+        "Richie Ginther"
+      ],
+      "answer": 1,
+      "explanation": "Jim Clark concluse il mondiale piloti 1963 con 54 punti validi per il titolo, davanti a Graham Hill (29). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1963/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 1964,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1964?",
+      "options": [
+        "John Surtees",
+        "Graham Hill",
+        "Jim Clark",
+        "Lorenzo Bandini"
+      ],
+      "answer": 0,
+      "explanation": "John Surtees concluse il mondiale piloti 1964 con 40 punti validi per il titolo, davanti a Graham Hill (39). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1964/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 127,
+      "type": "multiple",
+      "question": "Quale campione F1 del 1964 aveva già conquistato titoli mondiali nel motociclismo?",
+      "options": [
+        "Dan Gurney",
+        "John Surtees",
+        "Jim Clark",
+        "Graham Hill"
+      ],
+      "answer": 1,
+      "explanation": "Surtees portò alla Ferrari il titolo piloti 1964 dopo essere stato iridato sulle due ruote: un percorso unico tra i campioni F1.",
+      "sources": [
+        "https://www.formula1.com/en/information/drivers-hall-of-fame-john-surtees.7a0aXDMmG4DZeRFpzeN4vz"
+      ]
+    },
+    {
+      "id": 1965,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1965?",
+      "options": [
+        "Graham Hill",
+        "Jackie Stewart",
+        "Dan Gurney",
+        "Jim Clark"
+      ],
+      "answer": 3,
+      "explanation": "Jim Clark concluse il mondiale piloti 1965 con 54 punti validi per il titolo, davanti a Graham Hill (40). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1965/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 128,
+      "type": "multiple",
+      "question": "Quale pilota vinse sia la 500 Miglia di Indianapolis sia il mondiale piloti F1 nel 1965?",
+      "options": [
+        "Jim Clark",
+        "Graham Hill",
+        "Jack Brabham",
+        "Dan Gurney"
+      ],
+      "answer": 0,
+      "explanation": "Clark vinse a Indianapolis con Lotus e conquistò il suo secondo mondiale F1 nello stesso anno. La Indy 500 non faceva più parte del mondiale F1.",
+      "sources": [
+        "https://www.formula1.com/en/information/drivers-hall-of-fame-jim-clark.2xXQsIYM7LBHJrP4Gw6rRD"
+      ]
+    },
+    {
+      "id": 1966,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1966?",
+      "options": [
+        "Jochen Rindt",
+        "Denny Hulme",
+        "Jack Brabham",
+        "John Surtees"
+      ],
+      "answer": 2,
+      "explanation": "Jack Brabham concluse il mondiale piloti 1966 con 42 punti validi per il titolo, davanti a John Surtees (28). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1966/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 129,
+      "type": "multiple",
+      "question": "Quale caratteristica rese speciale il terzo titolo mondiale di Jack Brabham, nel 1966?",
+      "options": [
+        "Lo vinse senza ottenere vittorie",
+        "Lo vinse passando da Ferrari a Lotus",
+        "Lo vinse con un motore turbocompresso",
+        "Lo vinse su una vettura della propria marca"
+      ],
+      "answer": 3,
+      "explanation": "Dopo i titoli con Cooper, Brabham divenne campione su una Brabham-Repco, costruita dalla squadra che aveva fondato con Ron Tauranac.",
+      "sources": [
+        "https://www.formula1.com/en/information/drivers-hall-of-fame-jack-brabham.3XK2XWdL0moCmnSC55m84J"
+      ]
+    },
+    {
+      "id": 1967,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1967?",
+      "options": [
+        "John Surtees",
+        "Denny Hulme",
+        "Jack Brabham",
+        "Jim Clark"
+      ],
+      "answer": 1,
+      "explanation": "Denny Hulme concluse il mondiale piloti 1967 con 51 punti validi per il titolo, davanti a Jack Brabham (46). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1967/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 130,
+      "type": "multiple",
+      "question": "Quale motore debuttò vincendo con la Lotus 49 di Jim Clark nel GP d’Olanda 1967?",
+      "options": [
+        "Ferrari V12",
+        "Honda V12",
+        "Ford-Cosworth DFV",
+        "Repco V8"
+      ],
+      "answer": 2,
+      "explanation": "Il DFV vinse subito a Zandvoort sulla Lotus 49: iniziava la carriera di uno dei motori simbolo della F1.",
+      "sources": [
+        "https://www.louwmanmuseum.nl/en/f1-legends"
+      ]
+    },
+    {
+      "id": 162,
+      "type": "multiple",
+      "question": "Con quale marca Dan Gurney vinse a Spa nel 1967, guidando una monoposto della propria squadra?",
+      "options": [
+        "Brabham",
+        "Cooper",
+        "Eagle",
+        "McLaren"
+      ],
+      "answer": 2,
+      "explanation": "L’Eagle-Weslake di Gurney vinse il GP del Belgio sul vecchio circuito di Spa. La vittoria arrivò da un progetto in cui Gurney era insieme pilota e fondatore della squadra.",
+      "sources": [
+        "https://www.formula1.com/en/results/1967/races/247/netherlands/race-result",
+        "https://www.fia.com/news/auto-17-unflappable-mr-gurney"
+      ]
+    },
+    {
+      "id": 1968,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1968?",
+      "options": [
+        "Graham Hill",
+        "Jackie Stewart",
+        "Denny Hulme",
+        "Jacky Ickx"
+      ],
+      "answer": 0,
+      "explanation": "Graham Hill concluse il mondiale piloti 1968 con 48 punti validi per il titolo, davanti a Jackie Stewart (36). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1968/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 163,
+      "type": "multiple",
+      "question": "Chi dominò il GP di Germania 1968 nella pioggia e nella nebbia del Nürburgring, vincendo con oltre quattro minuti di vantaggio?",
+      "options": [
+        "Jochen Rindt",
+        "Jackie Stewart",
+        "Jacky Ickx",
+        "Graham Hill"
+      ],
+      "answer": 1,
+      "explanation": "Stewart vinse con Matra-Ford in condizioni di visibilità e aderenza durissime. Il margine sul secondo fu di oltre quattro minuti: il riferimento è a quella specifica gara.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/50-years-on-remembering-jackie-stewarts-epic-nurburgring-victory.10GBDb9O4aAQUS00sQmAm2.10GBDb9O4aAQUS00sQmAm2"
+      ]
+    },
+    {
+      "id": 1969,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1969?",
+      "options": [
+        "Jacky Ickx",
+        "Bruce McLaren",
+        "Jochen Rindt",
+        "Jackie Stewart"
+      ],
+      "answer": 3,
+      "explanation": "Jackie Stewart concluse il mondiale piloti 1969 con 63 punti validi per il titolo, davanti a Jacky Ickx (37). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1969/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 1970,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1970?",
+      "options": [
+        "Clay Regazzoni",
+        "Denny Hulme",
+        "Jochen Rindt",
+        "Jacky Ickx"
+      ],
+      "answer": 2,
+      "explanation": "Jochen Rindt concluse il mondiale piloti 1970 con 45 punti validi per il titolo, davanti a Jacky Ickx (40). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1970/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 131,
+      "type": "multiple",
+      "question": "Quale pilota conquistò postumo il titolo mondiale F1 del 1970?",
+      "options": [
+        "Bruce McLaren",
+        "Jochen Rindt",
+        "Ronnie Peterson",
+        "François Cevert"
+      ],
+      "answer": 1,
+      "explanation": "Rindt morì durante le prove a Monza. Il vantaggio accumulato con la Lotus rimase sufficiente per il titolo anche senza disputare le gare finali.",
+      "sources": [
+        "https://www.formula1.com/en/information/drivers-hall-of-fame-jochen-rindt.297CPloKgJFry8fsI3oVyx"
+      ]
+    },
+    {
+      "id": 164,
+      "type": "multiple",
+      "question": "Quale errore di Jack Brabham consegnò a Rindt la vittoria del GP di Monaco 1970?",
+      "options": [
+        "Finì contro le barriere all’ultima curva dell’ultimo giro",
+        "Rientrò ai box per rifornire dopo il traguardo",
+        "Saltò la partenza per un guasto elettrico",
+        "Si fermò per una penalità di cinque secondi"
+      ],
+      "answer": 0,
+      "explanation": "Rindt rimontò con la Lotus e mise sotto pressione Brabham fino al finale. L’errore del leader all’ultima curva trasformò l’inseguimento in vittoria.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/f1-six-champions-who-didnt-defend-their-crown.4YWjnkeIptyvEZ1RtQ3cPv"
+      ]
+    },
+    {
+      "id": 1971,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1971?",
+      "options": [
+        "Jacky Ickx",
+        "Jackie Stewart",
+        "Ronnie Peterson",
+        "Francois Cevert"
+      ],
+      "answer": 1,
+      "explanation": "Jackie Stewart concluse il mondiale piloti 1971 con 62 punti validi per il titolo, davanti a Ronnie Peterson (33). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1971/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 132,
+      "type": "multiple",
+      "question": "Chi vinse il GP d’Italia 1971 per appena un centesimo su Ronnie Peterson?",
+      "options": [
+        "Peter Gethin",
+        "Jackie Stewart",
+        "François Cevert",
+        "Chris Amon"
+      ],
+      "answer": 0,
+      "explanation": "Gethin su BRM precedette la March di Peterson di 0,01 secondi nel celebre arrivo in volata di Monza. Il margine riguarda quella gara, non un confronto fra diverse precisioni di cronometraggio.",
+      "sources": [
+        "https://www.fia.com/sites/default/files/media_kit_-_italian_grand_prix_2025.pdf",
+        "https://www.formula1.com/en/latest/article/moments-in-time-the-italian-grand-prix.3WfuWj9h4gs0CufiDZ1ZS9.html"
+      ]
+    },
+    {
+      "id": 1972,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1972?",
+      "options": [
+        "Emerson Fittipaldi",
+        "Jackie Stewart",
+        "Denny Hulme",
+        "Jacky Ickx"
+      ],
+      "answer": 0,
+      "explanation": "Emerson Fittipaldi concluse il mondiale piloti 1972 con 61 punti validi per il titolo, davanti a Jackie Stewart (45). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1972/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
       "id": 20,
       "type": "multiple",
-      "question": "Quale pilota ha ottenuto la 'tripla corona' (vittoria GP Monaco + Indy 500 + Le Mans) nella storia del motorsport?",
+      "question": "Quale vittoria completò nel 1972 la Triple Crown di Graham Hill, intesa come Monaco, Indy 500 e Le Mans?",
       "options": [
-        "Graham Hill",
-        "Jackie Stewart",
-        "Jim Clark",
-        "Jo Siffert"
+        "La 24 Ore di Le Mans",
+        "Il GP di Monaco",
+        "La 500 Miglia di Indianapolis",
+        "Il GP di Gran Bretagna"
       ],
       "answer": 0,
-      "explanation": "Graham Hill è l'unico pilota ad aver vinto il GP di Monaco, la Indy 500 e la 24 Ore di Le Mans."
+      "explanation": "Hill vinse Le Mans su Matra con Henri Pescarolo. Aveva già vinto a Monaco e a Indianapolis: qui Triple Crown indica quelle tre gare, non tre campionati.",
+      "sources": [
+        "https://www.formula1.com/en/information/drivers-hall-of-fame-graham-hill.NUqzbttsJ2gsuGtW9PzNG"
+      ]
     },
     {
-      "id": 21,
+      "id": 1973,
       "type": "multiple",
-      "question": "Quale circuito è stato il primo circuito cittadino utilizzato per un evento del Campionato del Mondo di Formula 1?",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1973?",
       "options": [
-        "Monte Carlo",
-        "Monza",
-        "Spa-Francorchamps",
-        "Silverstone"
-      ],
-      "answer": 0,
-      "explanation": "Monte Carlo (Monaco) è un circuito cittadino fin dai primi giorni e ha ospitato la gara inaugurale del Campionato del Mondo F1 nel 1950."
-    },
-    {
-      "id": 22,
-      "type": "multiple",
-      "question": "Quale pilota ha ottenuto il maggior numero di vittorie consecutive in una stagione (nel 2023)?",
-      "options": [
-        "Sebastian Vettel",
-        "Michael Schumacher",
-        "Lewis Hamilton",
-        "Max Verstappen"
+        "Emerson Fittipaldi",
+        "Ronnie Peterson",
+        "Francois Cevert",
+        "Jackie Stewart"
       ],
       "answer": 3,
-      "explanation": "Max Verstappen ha vinto 10 gare consecutive durante la stagione 2023."
+      "explanation": "Jackie Stewart concluse il mondiale piloti 1973 con 71 punti validi per il titolo, davanti a Emerson Fittipaldi (55). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1973/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
-      "id": 23,
-      "type": "boolean",
-      "question": "In Formula 1, la 'safety car' esce sempre per ogni incidente.",
-      "answer": 0,
-      "explanation": "La safety car viene impiegata a discrezione della direzione gara; non ogni incidente porta al suo impiego."
-    },
-    {
-      "id": 24,
+      "id": 165,
       "type": "multiple",
-      "question": "Quale colore di mescola per pneumatici viene utilizzato per le gomme da asciutto più morbide dalla Pirelli nel 2023?",
+      "question": "Quale pilota aiutò a estrarre Clay Regazzoni dalla sua BRM in fiamme nel GP del Sudafrica 1973?",
       "options": [
-        "Bianco",
-        "Giallo",
-        "Rosso",
-        "Verde"
+        "Jackie Stewart",
+        "Peter Revson",
+        "François Cevert",
+        "Mike Hailwood"
+      ],
+      "answer": 3,
+      "explanation": "A Kyalami Hailwood intervenne nel soccorso di Regazzoni dopo l’incidente. L’episodio è ricordato per il coraggio e la solidarietà fra piloti, oltre il risultato sportivo.",
+      "sources": [
+        "https://www.motorsportmagazine.com/archive/article/april-1973/50/7th-south-african-grand-prix/"
+      ]
+    },
+    {
+      "id": 1974,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1974?",
+      "options": [
+        "Jody Scheckter",
+        "Niki Lauda",
+        "Emerson Fittipaldi",
+        "Clay Regazzoni"
       ],
       "answer": 2,
-      "explanation": "Nel 2023 le gomme Pirelli marchiate di rosso indicano la mescola da asciutto più morbida disponibile."
+      "explanation": "Emerson Fittipaldi concluse il mondiale piloti 1974 con 55 punti validi per il titolo, davanti a Clay Regazzoni (52). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1974/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
-      "id": 25,
+      "id": 1975,
       "type": "multiple",
-      "question": "Il Gran Premio di quale paese è tornato in calendario nel 2022 dopo un'assenza di 15 anni?",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1975?",
       "options": [
-        "Qatar",
-        "Giappone",
-        "Spagna",
-        "Canada"
+        "James Hunt",
+        "Niki Lauda",
+        "Emerson Fittipaldi",
+        "Carlos Reutemann"
+      ],
+      "answer": 1,
+      "explanation": "Niki Lauda concluse il mondiale piloti 1975 con 64,5 punti validi per il titolo, davanti a Emerson Fittipaldi (45). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1975/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 133,
+      "type": "multiple",
+      "question": "Chi ottenne mezzo punto nel GP di Spagna 1975, prima donna a segnare nel mondiale piloti?",
+      "options": [
+        "Maria Teresa de Filippis",
+        "Divina Galica",
+        "Desiré Wilson",
+        "Lella Lombardi"
+      ],
+      "answer": 3,
+      "explanation": "Lombardi fu sesta con la March a Montjuïc. La gara interrotta assegnò punteggi dimezzati, da cui il mezzo punto.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/trailblazing-racer-lella-lombardi-remembered-30-years-on-from-her-death.6zz9pupcxc97yy5SEL1kkR.html"
+      ]
+    },
+    {
+      "id": 166,
+      "type": "multiple",
+      "question": "Per quale squadra James Hunt ottenne la sua prima vittoria mondiale, a Zandvoort nel 1975?",
+      "options": [
+        "March",
+        "Surtees",
+        "Hesketh",
+        "McLaren"
+      ],
+      "answer": 2,
+      "explanation": "Hunt anticipò il passaggio alle slick su una pista che si asciugava e resistette a Lauda. La piccola Hesketh batté la Ferrari prima che Hunt passasse alla McLaren.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/when-the-playboys-beat-the-big-boys-remembering-heskeths-amazi.26hkeCckANdHdMd6YCHbTs"
+      ]
+    },
+    {
+      "id": 167,
+      "type": "multiple",
+      "question": "Quale pilota, a cui è intitolato Interlagos, ottenne lì la sua unica vittoria mondiale nel 1975?",
+      "options": [
+        "Wilson Fittipaldi",
+        "José Carlos Pace",
+        "Emerson Fittipaldi",
+        "Nelson Piquet"
+      ],
+      "answer": 1,
+      "explanation": "Pace vinse il GP del Brasile con Brabham davanti a Emerson Fittipaldi. Il circuito di Interlagos porta il suo nome, legando il luogo alla sua vittoria di casa.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/moments-in-time-the-brazilian-grand-prix.5dr3Egu9lleFLsheSjlkQ0"
+      ]
+    },
+    {
+      "id": 1976,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1976?",
+      "options": [
+        "James Hunt",
+        "Niki Lauda",
+        "Jody Scheckter",
+        "Patrick Depailler"
       ],
       "answer": 0,
-      "explanation": "Il Gran Premio del Qatar è tornato nel 2022 dopo essere stato assente dal 2009."
+      "explanation": "James Hunt concluse il mondiale piloti 1976 con 69 punti validi per il titolo, davanti a Niki Lauda (68). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1976/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
-      "id": 26,
+      "id": 78,
       "type": "multiple",
-      "question": "Quale pilota ha vinto il Campionato del Mondo 2008 in modo drammatico all'ultimo giro dell'ultima gara?",
+      "question": "Chi vinse il GP del Giappone al Fuji nel 1976, mentre Hunt conquistava il titolo arrivando terzo?",
       "options": [
-        "Lewis Hamilton",
-        "Felipe Massa",
-        "Kimi Räikkönen",
-        "Jenson Button"
-      ],
-      "answer": 0,
-      "explanation": "Lewis Hamilton conquistò il titolo 2008 al GP del Brasile superando Timo Glock della Toyota all'ultimo giro."
-    },
-    {
-      "id": 27,
-      "type": "boolean",
-      "question": "Il numero massimo di pit stop consentiti in una gara di F1 è tre.",
-      "answer": 0,
-      "explanation": "Non c'è un limite esplicito al numero di pit stop in F1; la strategia e le gomme decidono quanti stop avvengono."
-    },
-    {
-      "id": 28,
-      "type": "multiple",
-      "question": "Quale team ha ottenuto la prima doppietta (1-2) nella storia della Formula 1?",
-      "options": [
-        "Alfa Romeo",
-        "Ferrari",
-        "Mercedes",
-        "Lotus"
-      ],
-      "answer": 0,
-      "explanation": "L'Alfa Romeo ottenne la prima doppietta 1-2 nella storia del Campionato del Mondo F1 al Gran Premio di Gran Bretagna del 1950."
-    },
-    {
-      "id": 29,
-      "type": "multiple",
-      "question": "Quale pilota guidava l'auto numero 27 per la Ferrari ed è diventato associato a quel numero?",
-      "options": [
-        "Gilles Villeneuve",
-        "Carlos Reutemann",
+        "James Hunt",
         "Patrick Depailler",
-        "Jean-Pierre Jabouille"
+        "Mario Andretti",
+        "Niki Lauda"
+      ],
+      "answer": 2,
+      "explanation": "Andretti vinse con la Lotus; Hunt arrivò terzo con McLaren. Lauda si ritirò dalla gara sul bagnato: la vittoria del GP e la conquista del titolo andarono a piloti diversi.",
+      "sources": [
+        "https://www.formula1.com/en/results/1976/races/373/japan/race-result"
+      ]
+    },
+    {
+      "id": 134,
+      "type": "multiple",
+      "question": "Quale vettura a sei ruote vinse il GP di Svezia 1976 con Jody Scheckter?",
+      "options": [
+        "Williams FW08B",
+        "Brabham BT46B",
+        "Tyrrell P34",
+        "March 2-4-0"
+      ],
+      "answer": 2,
+      "explanation": "La P34 aveva quattro piccole ruote anteriori e due posteriori. Ad Anderstorp Scheckter precedette il compagno Patrick Depailler.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/six-fascinating-facts-tyrrell-p34.5Eqy5lE9SsSLmF9an1Ak5g.5Eqy5lE9SsSLmF9an1Ak5g"
+      ]
+    },
+    {
+      "id": 168,
+      "type": "multiple",
+      "question": "In quale GP Niki Lauda tornò a correre circa sei settimane dopo il grave incidente del Nürburgring del 1976?",
+      "options": [
+        "Il GP d’Italia a Monza",
+        "Il GP d’Olanda a Zandvoort",
+        "Il GP del Canada a Mosport",
+        "Il GP del Giappone al Fuji"
       ],
       "answer": 0,
-      "explanation": "Gilles Villeneuve guidò famosamente l'auto numero 27 con la Ferrari alla fine degli anni '70 e all'inizio degli anni '80."
+      "explanation": "Lauda tornò sulla Ferrari a Monza nonostante le conseguenze delle ustioni. Il suo rientro fu uno degli episodi centrali del duello mondiale con Hunt.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/niki-laudas-1976-comeback-at-monza-f1s-best-drives-7.2unsQDzPIUws9wefP9N27Y.html"
+      ]
     },
     {
-      "id": 30,
+      "id": 1977,
       "type": "multiple",
-      "question": "Quale gara è conosciuta come il 'gioiello della corona' dei circuiti F1 e si tiene alla fine della stagione ad Abu Dhabi?",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1977?",
       "options": [
-        "Gran Premio di Yas Marina",
-        "Gran Premio del Bahrain",
-        "Gran Premio del Qatar",
-        "Gran Premio dell'Arabia Saudita"
+        "Jody Scheckter",
+        "Mario Andretti",
+        "Carlos Reutemann",
+        "Niki Lauda"
+      ],
+      "answer": 3,
+      "explanation": "Niki Lauda concluse il mondiale piloti 1977 con 72 punti validi per il titolo, davanti a Jody Scheckter (55). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1977/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 114,
+      "type": "multiple",
+      "question": "Quale costruttore debuttò con la RS01 turbo al GP di Gran Bretagna 1977?",
+      "options": [
+        "Honda",
+        "Porsche",
+        "Renault",
+        "BMW"
+      ],
+      "answer": 2,
+      "explanation": "Jabouille portò al debutto la Renault RS01 con un V6 turbo da 1,5 litri, alternativa ai motori aspirati da 3 litri.",
+      "sources": [
+        "https://www.fia.com/sites/default/files/auto6.pdf",
+        "https://media.alpinecars.com/renault-pays-homage-to-turbocharged-heritage-at-silverstone/?lang=eng"
+      ]
+    },
+    {
+      "id": 169,
+      "type": "multiple",
+      "question": "Quale innovazione nei pneumatici Michelin accompagnò il debutto della Renault turbo a Silverstone nel 1977?",
+      "options": [
+        "I solchi obbligatori nelle gomme da asciutto",
+        "La mescola unica per tutta la stagione",
+        "Gli pneumatici senza aria",
+        "La struttura radiale"
+      ],
+      "answer": 3,
+      "explanation": "Michelin portò i radiali in Formula 1 con Renault. Era una rivoluzione nella costruzione del pneumatico, non una semplice nuova mescola.",
+      "sources": [
+        "https://au.motorsport.com/f1/news/british-gp-michelin-preview-2004-07-08/1152084/",
+        "https://news.motorsport.michelin.com/en/articles/Michelin-s-first-Formula-1-world-titles"
+      ]
+    },
+    {
+      "id": 1978,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1978?",
+      "options": [
+        "Carlos Reutemann",
+        "Niki Lauda",
+        "Mario Andretti",
+        "Ronnie Peterson"
+      ],
+      "answer": 2,
+      "explanation": "Mario Andretti concluse il mondiale piloti 1978 con 64 punti validi per il titolo, davanti a Ronnie Peterson (51). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1978/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 13,
+      "type": "multiple",
+      "question": "Quale principio aerodinamico fu perfezionato dalla Lotus 79 con cui Andretti vinse il mondiale 1978?",
+      "options": [
+        "L’ala posteriore mobile azionata dal pilota",
+        "Il fondo completamente piatto senza minigonne",
+        "La ventola posteriore azionata dal motore",
+        "L’effetto suolo con condotti Venturi sotto le fiancate"
+      ],
+      "answer": 3,
+      "explanation": "La 79 affinò il lavoro avviato dalla Lotus 78: fondo sagomato e minigonne aiutavano a mantenere una zona di bassa pressione sotto la vettura.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/tech-tuesday-the-lotus-79-f1s-ground-effect-marvel.sAD9PXt7mC8iMSwwe6CCw"
+      ]
+    },
+    {
+      "id": 135,
+      "type": "multiple",
+      "question": "Quale GP mondiale vinse Lauda con la Brabham BT46B, la celebre fan car, nel 1978?",
+      "options": [
+        "Il GP di Gran Bretagna a Brands Hatch",
+        "Il GP di Svezia ad Anderstorp",
+        "Il GP di Francia a Paul Ricard",
+        "Il GP d’Italia a Monza"
+      ],
+      "answer": 1,
+      "explanation": "La BT46B con la ventola posteriore vinse in Svezia. Quella fu la sua unica partecipazione a un GP del mondiale, distinta dalle successive apparizioni fuori campionato.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/formula-one-racings-swedish-connection.3TveNZozvz5xKWy1YcgbRO.3TveNZozvz5xKWy1YcgbRO"
+      ]
+    },
+    {
+      "id": 170,
+      "type": "multiple",
+      "question": "Quale futuro campione vinse con Theodore l’International Trophy di Silverstone 1978, gara di F1 fuori dal mondiale?",
+      "options": [
+        "Alan Jones",
+        "Elio de Angelis",
+        "Keke Rosberg",
+        "Nelson Piquet"
+      ],
+      "answer": 2,
+      "explanation": "Rosberg si mise in luce con Theodore in una corsa non valida per il mondiale. Quella vittoria non va sommata ai suoi successi nei GP iridati.",
+      "sources": [
+        "https://www.mclaren.com/racing/heritage/formula-1/drivers/keke-rosberg/"
+      ]
+    },
+    {
+      "id": 1979,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1979?",
+      "options": [
+        "Jacques Laffite",
+        "Jody Scheckter",
+        "Gilles Villeneuve",
+        "Alan Jones"
+      ],
+      "answer": 1,
+      "explanation": "Jody Scheckter concluse il mondiale piloti 1979 con 51 punti validi per il titolo, davanti a Gilles Villeneuve (47). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1979/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 136,
+      "type": "multiple",
+      "question": "Per quale posizione lottarono Villeneuve e Arnoux nel celebre duello del GP di Francia 1979 a Digione?",
+      "options": [
+        "Il secondo posto",
+        "La vittoria",
+        "Il terzo posto",
+        "Il quarto posto"
       ],
       "answer": 0,
-      "explanation": "Il Gran Premio di Yas Marina ad Abu Dhabi è spesso definito in questo modo per il suo glamour e la sua posizione finale di stagione."
+      "explanation": "Villeneuve su Ferrari difese il secondo posto contro la Renault di Arnoux. La gara fu vinta dall’altra Renault, quella di Jean-Pierre Jabouille.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/beyond-the-grid-rene-arnoux-on-that-french-gp-duel-with-villeneuve-tense.3O2a1jssW9CtfK85rucdsH",
+        "https://www.formula1.com/en/results/1979/races/414/france/race-result"
+      ]
     },
     {
-      "id": 31,
-      "type": "boolean",
-      "question": "L'ultima volta che un motore aspirato ha vinto il Campionato del Mondo F1 è stato prima del 2014.",
-      "answer": 1,
-      "explanation": "Da quando l'era turbo-ibrida è iniziata nel 2014, tutte le auto vincitrici del campionato sono state turbo-ibride."
-    },
-    {
-      "id": 32,
+      "id": 1980,
       "type": "multiple",
-      "question": "Quale pilota detiene il record per il maggior numero di podi nella storia della F1 (nel 2023)?",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1980?",
       "options": [
-        "Michael Schumacher",
-        "Lewis Hamilton",
-        "Sebastian Vettel",
-        "Fernando Alonso"
+        "Alan Jones",
+        "Nelson Piquet",
+        "Carlos Reutemann",
+        "Jacques Laffite"
+      ],
+      "answer": 0,
+      "explanation": "Alan Jones concluse il mondiale piloti 1980 con 67 punti validi per il titolo, davanti a Nelson Piquet (54). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1980/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 1981,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1981?",
+      "options": [
+        "Carlos Reutemann",
+        "Alan Jones",
+        "Jacques Laffite",
+        "Nelson Piquet"
+      ],
+      "answer": 3,
+      "explanation": "Nelson Piquet concluse il mondiale piloti 1981 con 50 punti validi per il titolo, davanti a Carlos Reutemann (49). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1981/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 171,
+      "type": "multiple",
+      "question": "Quale materiale caratterizzava la monoscocca della McLaren MP4/1 introdotta nel 1981?",
+      "options": [
+        "Composito in fibra di carbonio",
+        "Pannelli in alluminio rivettati",
+        "Tubolari in acciaio saldati",
+        "Telaio misto in tubi d’acciaio e pannelli d’alluminio"
+      ],
+      "answer": 0,
+      "explanation": "La MP4/1 portò in gara una monoscocca in composito di carbonio. L’innovazione divenne un riferimento per rigidità, peso e protezione del pilota.",
+      "sources": [
+        "https://www.mclaren.com/racing/heritage/formula-1/cars/1981-formula-1-mclaren-mp4-1/"
+      ]
+    },
+    {
+      "id": 1982,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1982?",
+      "options": [
+        "John Watson",
+        "Alain Prost",
+        "Keke Rosberg",
+        "Didier Pironi"
+      ],
+      "answer": 2,
+      "explanation": "Keke Rosberg concluse il mondiale piloti 1982 con 44 punti validi per il titolo, davanti a Didier Pironi (39). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1982/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 137,
+      "type": "multiple",
+      "question": "Dove vinse Keke Rosberg il GP di Svizzera 1982, sua unica vittoria nell’anno del titolo?",
+      "options": [
+        "A Bremgarten, in Svizzera",
+        "A Paul Ricard, in Francia",
+        "A Zolder, in Belgio",
+        "A Digione, in Francia"
+      ],
+      "answer": 3,
+      "explanation": "Il nome del Gran Premio non coincideva con il paese ospitante: si corse a Dijon-Prenois. Quella vittoria contribuì al titolo di Rosberg con Williams.",
+      "sources": [
+        "https://www.mclaren.com/racing/heritage/formula-1/drivers/keke-rosberg/",
+        "https://www.formula1.com/en/results/1982/races/450/switzerland/race-result"
+      ]
+    },
+    {
+      "id": 172,
+      "type": "multiple",
+      "question": "Chi vinse il GP di Monaco 1982 dopo un finale in cui diversi possibili vincitori persero la loro occasione?",
+      "options": [
+        "Riccardo Patrese",
+        "Didier Pironi",
+        "Andrea de Cesaris",
+        "Derek Daly"
+      ],
+      "answer": 0,
+      "explanation": "Patrese riuscì a ripartire dopo un testacoda e vinse con Brabham. Pioggia e problemi tecnici trasformarono gli ultimi giri in una successione di colpi di scena.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/were-streaming-the-1982-monaco-grand-prix-heres-why-you-should-watch.2WIrjG5qpc0BoK0ERjab6v.2WIrjG5qpc0BoK0ERjab6v"
+      ]
+    },
+    {
+      "id": 173,
+      "type": "multiple",
+      "question": "Quale episodio del GP di San Marino 1982 ruppe il rapporto fra Villeneuve e Pironi?",
+      "options": [
+        "Pironi cedette volontariamente la vittoria a Villeneuve",
+        "Villeneuve rifiutò di schierarsi sulla griglia",
+        "Le due Ferrari furono entrambe squalificate",
+        "Pironi superò Villeneuve nel finale dopo il cartello di rallentare"
+      ],
+      "answer": 3,
+      "explanation": "Villeneuve interpretò l’indicazione di rallentare come un ordine di mantenere le posizioni. Il sorpasso finale di Pironi a Imola fu vissuto dal canadese come un tradimento.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/prost-vs-senna-mansell-vs-piquet-and-more-f1s-fiercest-intra-team-driver.4tOtmPUbldfIvIvY4MmyCQ"
+      ]
+    },
+    {
+      "id": 1983,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1983?",
+      "options": [
+        "Patrick Tambay",
+        "Nelson Piquet",
+        "Alain Prost",
+        "Rene Arnoux"
       ],
       "answer": 1,
-      "explanation": "Lewis Hamilton detiene il record per il maggior numero di podi."
+      "explanation": "Nelson Piquet concluse il mondiale piloti 1983 con 59 punti validi per il titolo, davanti a Alain Prost (57). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1983/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
       "id": 33,
       "type": "multiple",
-      "question": "Quale team ha vinto il primo campionato del mondo con un motore turbo-compresso in F1?",
+      "question": "Con quale combinazione Piquet vinse nel 1983 il primo mondiale piloti conquistato con un motore turbo?",
       "options": [
-        "McLaren",
-        "Brabham",
-        "Williams",
-        "Ferrari"
-      ],
-      "answer": 1,
-      "explanation": "Nel 1981 Nelson Piquet vinse il titolo per la Brabham con un motore turbo-compresso."
-    },
-    {
-      "id": 34,
-      "type": "boolean",
-      "question": "Il sistema di riduzione della resistenza (DRS) è stato utilizzato per la prima volta in F1 nel 2011.",
-      "answer": 1,
-      "explanation": "Il DRS è stato introdotto nella stagione F1 2011."
-    },
-    {
-      "id": 35,
-      "type": "multiple",
-      "question": "Quale circuito del Gran Premio è anche conosciuto come 'l'Inferno Verde'?",
-      "options": [
-        "Nürburgring Nordschleife",
-        "Spa-Francorchamps",
-        "Suzuka",
-        "Interlagos"
-      ],
-      "answer": 0,
-      "explanation": "Il Nürburgring Nordschleife è famosamente chiamato 'l'Inferno Verde' per la sua natura impegnativa."
-    },
-    {
-      "id": 36,
-      "type": "multiple",
-      "question": "Chi è stato il pilota più giovane a iniziare una gara di Formula 1 (nel 2023)?",
-      "options": [
-        "Max Verstappen",
-        "Sebastian Vettel",
-        "Jacques Villeneuve",
-        "Andrea Kimi Antonelli"
+        "Brabham-Ford Cosworth",
+        "Renault-Renault",
+        "Ferrari-Ferrari",
+        "Brabham-BMW"
       ],
       "answer": 3,
-      "explanation": "Andrea Kimi Antonelli ha debuttato a 17 anni nel 2023, stabilendo il record."
+      "explanation": "La Brabham BT52 montava il BMW turbo. Il titolo di Piquet del 1981 era invece arrivato con il Ford Cosworth aspirato: i due anni non vanno confusi.",
+      "sources": [
+        "https://www.formula1.com/en/information/drivers-hall-of-fame-nelson-piquet.7EkDuZAxJN03b0kgFksCzf",
+        "https://www.press.bmwgroup.com/usa/article/detail/T0222943EN_US/legends-parade-at-the-austrian-grand-prix%3A-bmw-group-classic-brings-the-brabham-bmw-bt52-back-to-the-race-track?language=en_US",
+        "https://www.formula1.com/en/results/1981/drivers"
+      ]
+    },
+    {
+      "id": 138,
+      "type": "multiple",
+      "question": "Quale prescrizione del 1983 contrastò le wing car a effetto suolo sviluppate negli anni precedenti?",
+      "options": [
+        "Il divieto di tutti i motori turbo",
+        "L’obbligo delle sospensioni attive",
+        "Il fondo piatto fra le ruote anteriori e posteriori",
+        "L’obbligo del DRS"
+      ],
+      "answer": 2,
+      "explanation": "Il fondo piatto ridusse lo sfruttamento dei grandi tunnel Venturi delle wing car, imponendo una revisione aerodinamica delle monoposto.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/re-writing-the-f1-rule-book-part-1-from-wing-cars-to-flat-bottoms.EJZ73Lnn0c6EgcMKMAWOU"
+      ]
+    },
+    {
+      "id": 1984,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1984?",
+      "options": [
+        "Niki Lauda",
+        "Alain Prost",
+        "Elio de Angelis",
+        "Michele Alboreto"
+      ],
+      "answer": 0,
+      "explanation": "Niki Lauda concluse il mondiale piloti 1984 con 72 punti validi per il titolo, davanti a Alain Prost (71,5). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1984/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 139,
+      "type": "multiple",
+      "question": "Quale fu il distacco finale fra Lauda e Prost nel mondiale piloti 1984?",
+      "options": [
+        "Tre punti",
+        "Mezzo punto",
+        "Un punto",
+        "Due punti"
+      ],
+      "answer": 1,
+      "explanation": "Lauda chiuse a 72 punti contro i 71,5 di Prost. La vittoria di Prost nella gara accorciata di Monaco aveva assegnato 4,5 punti.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/how-niki-laudas-final-title-winning-car-the-1984-mclaren-mp4-2-changed-f1.7vGiQXahtUbaKo70ZJ8OGQ"
+      ]
+    },
+    {
+      "id": 174,
+      "type": "multiple",
+      "question": "Con quale scuderia Senna arrivò secondo sotto la pioggia nel GP di Monaco 1984?",
+      "options": [
+        "Tyrrell",
+        "Brabham",
+        "Toleman",
+        "Lotus"
+      ],
+      "answer": 2,
+      "explanation": "La Toleman di Senna inseguiva la McLaren di Prost quando la gara fu interrotta. Quel secondo posto mostrò il potenziale del brasiliano già nella sua stagione d’esordio.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/underdog-tales-when-senna-took-the-f1-paddock-by-storm-with-toleman-and-made.7AS8DQwR5FpGa2ZUu2kiUk"
+      ]
+    },
+    {
+      "id": 1985,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1985?",
+      "options": [
+        "Michele Alboreto",
+        "Keke Rosberg",
+        "Ayrton Senna",
+        "Alain Prost"
+      ],
+      "answer": 3,
+      "explanation": "Alain Prost concluse il mondiale piloti 1985 con 73 punti validi per il titolo, davanti a Michele Alboreto (53). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1985/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 175,
+      "type": "multiple",
+      "question": "Su quale circuito Ayrton Senna vinse il suo primo GP mondiale, sotto una pioggia battente nel 1985?",
+      "options": [
+        "Jacarepaguá",
+        "Estoril",
+        "Spa-Francorchamps",
+        "Monte Carlo"
+      ],
+      "answer": 1,
+      "explanation": "Senna vinse il GP del Portogallo con Lotus. Era soltanto la sua seconda gara con la squadra, dopo la stagione di debutto trascorsa in Toleman.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/ayrton-senna-10-moments-of-brilliance-f1.5IhUxFnCQEJEXjLTqwUUg0"
+      ]
+    },
+    {
+      "id": 1986,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1986?",
+      "options": [
+        "Nelson Piquet",
+        "Ayrton Senna",
+        "Alain Prost",
+        "Nigel Mansell"
+      ],
+      "answer": 2,
+      "explanation": "Alain Prost concluse il mondiale piloti 1986 con 72 punti validi per il titolo, davanti a Nigel Mansell (70). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1986/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 140,
+      "type": "multiple",
+      "question": "Quale episodio compromise il titolo di Nigel Mansell nel GP d’Australia 1986 ad Adelaide?",
+      "options": [
+        "Lo scoppio di uno pneumatico mentre era in corsa per il titolo",
+        "Una squalifica per carburante irregolare",
+        "Una collisione al primo giro con Prost",
+        "Un cambio vettura vietato ai box"
+      ],
+      "answer": 0,
+      "explanation": "Il cedimento dello pneumatico mise fuori gara la Williams di Mansell nel finale di stagione. Il mondiale andò ad Alain Prost.",
+      "sources": [
+        "https://www.formula1.com/en/information/drivers-hall-of-fame-nigel-mansell.3mLYxotFMTyLgIRxilGObS"
+      ]
+    },
+    {
+      "id": 176,
+      "type": "multiple",
+      "question": "Quale squadra ottenne la prima vittoria mondiale con Gerhard Berger nel GP del Messico 1986?",
+      "options": [
+        "Benetton",
+        "Arrows",
+        "Ligier",
+        "Tyrrell"
+      ],
+      "answer": 0,
+      "explanation": "Berger vinse con la Benetton-BMW grazie anche a una strategia senza cambio gomme. Fu il primo successo della squadra con il nome Benetton.",
+      "sources": [
+        "https://www.pirelli.com/global/en-ww/race/legacy-of-speed-episode-39-181702/",
+        "https://www.formula1.com/en/results/1986/races/512/mexico/race-result"
+      ]
+    },
+    {
+      "id": 1987,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1987?",
+      "options": [
+        "Alain Prost",
+        "Nelson Piquet",
+        "Nigel Mansell",
+        "Ayrton Senna"
+      ],
+      "answer": 1,
+      "explanation": "Nelson Piquet concluse il mondiale piloti 1987 con 73 punti validi per il titolo, davanti a Nigel Mansell (61). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1987/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 1988,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1988?",
+      "options": [
+        "Ayrton Senna",
+        "Alain Prost",
+        "Gerhard Berger",
+        "Thierry Boutsen"
+      ],
+      "answer": 0,
+      "explanation": "Ayrton Senna concluse il mondiale piloti 1988 con 90 punti validi per il titolo, davanti a Alain Prost (87). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1988/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 141,
+      "type": "multiple",
+      "question": "Quale coppia firmò la doppietta Ferrari a Monza nel 1988, nell’unico GP stagionale non vinto da McLaren?",
+      "options": [
+        "Michele Alboreto e Stefan Johansson",
+        "Gerhard Berger e Nigel Mansell",
+        "Nigel Mansell e Alain Prost",
+        "Gerhard Berger e Michele Alboreto"
+      ],
+      "answer": 3,
+      "explanation": "Berger precedette Alboreto nel GP d’Italia. Fu l’eccezione in una stagione in cui McLaren-Honda vinse gli altri quindici GP.",
+      "sources": [
+        "https://www.formula1.com/en/results/1988/races/538/italy/race-result"
+      ]
+    },
+    {
+      "id": 177,
+      "type": "multiple",
+      "question": "Perché nel 1988 Prost perse il titolo contro Senna pur avendo raccolto più punti lordi nell’arco della stagione?",
+      "options": [
+        "Senna ricevette punti doppi in Brasile",
+        "Prost perse tutti i punti per una squalifica stagionale",
+        "I punti delle gare europee valevano la metà",
+        "Per il mondiale piloti contavano soltanto gli undici migliori risultati"
+      ],
+      "answer": 3,
+      "explanation": "Il sistema degli scarti trasformò i 105 punti lordi di Prost in 87 validi, contro i 90 di Senna. Confrontare soltanto la somma dei risultati dà quindi un albo d’oro sbagliato.",
+      "sources": [
+        "https://media.goodwood.com/globalassets/press--media/2025/fos/alain-prost/alain-prost-to-join-goodwood-festival-of-speeds-formula-1-celebration.pdf",
+        "https://www.formula1.com/en/results/1988/drivers"
+      ]
+    },
+    {
+      "id": 1989,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1989?",
+      "options": [
+        "Ayrton Senna",
+        "Riccardo Patrese",
+        "Nigel Mansell",
+        "Alain Prost"
+      ],
+      "answer": 3,
+      "explanation": "Alain Prost concluse il mondiale piloti 1989 con 76 punti validi per il titolo, davanti a Ayrton Senna (60). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1989/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 178,
+      "type": "multiple",
+      "question": "Quale innovazione della Ferrari 640 accompagnò la vittoria di Mansell al GP del Brasile 1989?",
+      "options": [
+        "La trazione integrale permanente",
+        "Il fondo con doppio diffusore",
+        "Il cambio semiautomatico comandato dal volante",
+        "Il recupero di energia KERS"
+      ],
+      "answer": 2,
+      "explanation": "Il cambio progettato da John Barnard consentiva di cambiare marcia senza togliere le mani dal volante. La 640 vinse al debutto in Brasile nonostante i dubbi sull’affidabilità.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/the-75-best-drivers-cars-innovations-teams-and-key-figures-in-f1-history.6VcYXd7l9aI6fysNWtxFja.html"
+      ]
+    },
+    {
+      "id": 179,
+      "type": "multiple",
+      "question": "Quale decisione tolse a Senna la vittoria del GP del Giappone 1989 dopo il contatto con Prost?",
+      "options": [
+        "Una penalità per eccesso di velocità ai box",
+        "La squalifica per aver saltato la chicane nel rientro in pista",
+        "Una penalità per partenza anticipata",
+        "L’annullamento della gara per pioggia"
+      ],
+      "answer": 1,
+      "explanation": "Senna ripartì dopo il contatto e tagliò il traguardo per primo, ma fu squalificato. La vittoria passò a Nannini e il verdetto sancì il titolo di Prost.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/from-infamous-title-deciders-to-home-race-heartbreaks-7-of-the-most-dramatic.3gUysRekRcxhLJ1MgzvFDZ"
+      ]
+    },
+    {
+      "id": 1990,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1990?",
+      "options": [
+        "Nelson Piquet",
+        "Gerhard Berger",
+        "Ayrton Senna",
+        "Alain Prost"
+      ],
+      "answer": 2,
+      "explanation": "Ayrton Senna concluse il mondiale piloti 1990 con 78 punti validi per il titolo, davanti a Alain Prost (71). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1990/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 180,
+      "type": "multiple",
+      "question": "Dove Mansell superò Berger all’esterno per il secondo posto nel finale del GP del Messico 1990?",
+      "options": [
+        "Alla Peraltada",
+        "Alla curva Tarzan",
+        "Alla curva 130R",
+        "Alla Parabolica di Monza"
+      ],
+      "answer": 0,
+      "explanation": "La manovra alla velocissima Peraltada divenne uno dei sorpassi simbolo di Mansell. Non fu un sorpasso per la vittoria: davanti c’era l’altra Ferrari, quella di Prost.",
+      "sources": [
+        "https://www.formula1.com/en/video/classic-overtake-mansells-bold-last-lap-pass-at-mexico-1990.1687523839469137483",
+        "https://www.formula1.com/en/results/1990/races"
+      ]
+    },
+    {
+      "id": 1991,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1991?",
+      "options": [
+        "Gerhard Berger",
+        "Ayrton Senna",
+        "Nigel Mansell",
+        "Riccardo Patrese"
+      ],
+      "answer": 1,
+      "explanation": "Ayrton Senna concluse il mondiale piloti 1991 con 96 punti validi per il titolo, davanti a Nigel Mansell (72). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1991/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 142,
+      "type": "multiple",
+      "question": "Con quale scuderia Michael Schumacher disputò il suo primo GP mondiale, a Spa nel 1991?",
+      "options": [
+        "Sauber",
+        "Tyrrell",
+        "Jordan",
+        "Benetton"
+      ],
+      "answer": 2,
+      "explanation": "Schumacher debuttò con la Jordan 191 qualificandosi settimo. Tornò a Spa nel 1992 per ottenere la prima vittoria, questa volta con Benetton.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/schumacher-looking-to-put-my-mark-on-spa-track-where-father-debuted-30-years.7shjBCqs44wA8gRjLVdAYK"
+      ]
+    },
+    {
+      "id": 181,
+      "type": "multiple",
+      "question": "Quale problema dovette gestire Senna nel finale della sua prima vittoria in Brasile, a Interlagos nel 1991?",
+      "options": [
+        "La rottura completa dell’ala anteriore",
+        "Un pit stop obbligatorio all’ultimo giro",
+        "La perdita di una ruota posteriore",
+        "Il cambio rimase bloccato in sesta marcia"
+      ],
+      "answer": 3,
+      "explanation": "Senna portò al traguardo la McLaren nonostante i rapporti del cambio cedessero progressivamente. Resistette al recupero di Patrese e conquistò la vittoria di casa.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/from-mansell-mania-to-senna-in-sao-paulo-the-most-emotional-home-wins-in-f1.35DuMXCpWFukDHWqZGaJdB"
+      ]
+    },
+    {
+      "id": 1992,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1992?",
+      "options": [
+        "Nigel Mansell",
+        "Riccardo Patrese",
+        "Michael Schumacher",
+        "Ayrton Senna"
+      ],
+      "answer": 0,
+      "explanation": "Nigel Mansell concluse il mondiale piloti 1992 con 108 punti validi per il titolo, davanti a Riccardo Patrese (56). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1992/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 143,
+      "type": "multiple",
+      "question": "Quale sistema era centrale nel vantaggio tecnico della Williams FW14B del 1992?",
+      "options": [
+        "Il doppio diffusore",
+        "Le sospensioni attive",
+        "Un motore V6 turbo",
+        "La trazione integrale"
+      ],
+      "answer": 1,
+      "explanation": "Le sospensioni attive controllavano l’assetto della FW14B, aiutando a sfruttarne l’aerodinamica. Mansell conquistò il titolo piloti con quella Williams-Renault.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/insight-a-closer-look-at-the-12-constructors-title-winning-cars-adrian-newey.1QAwEdYMG8hAz76kEHGefF"
+      ]
+    },
+    {
+      "id": 1993,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1993?",
+      "options": [
+        "Ayrton Senna",
+        "Damon Hill",
+        "Michael Schumacher",
+        "Alain Prost"
+      ],
+      "answer": 3,
+      "explanation": "Alain Prost concluse il mondiale piloti 1993 con 99 punti validi per il titolo, davanti a Ayrton Senna (73). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1993/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 144,
+      "type": "multiple",
+      "question": "Su quale circuito Senna compì il celebre primo giro sul bagnato del GP d’Europa 1993?",
+      "options": [
+        "Donington Park",
+        "Brands Hatch",
+        "Jerez",
+        "Nürburgring"
+      ],
+      "answer": 0,
+      "explanation": "A Donington Senna rimontò fino alla testa nel giro iniziale: una dimostrazione di sensibilità sul bagnato diventata simbolo della sua carriera.",
+      "sources": [
+        "https://www.formula1.com/en/video/sennas-incredible-opening-lap-at-europe-1993.1687513479548620344"
+      ]
+    },
+    {
+      "id": 1994,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1994?",
+      "options": [
+        "Gerhard Berger",
+        "Mika Häkkinen",
+        "Michael Schumacher",
+        "Damon Hill"
+      ],
+      "answer": 2,
+      "explanation": "Michael Schumacher concluse il mondiale piloti 1994 con 92 punti validi per il titolo, davanti a Damon Hill (91). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1994/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 182,
+      "type": "multiple",
+      "question": "Con quale limitazione Michael Schumacher riuscì ad arrivare secondo nel GP di Spagna 1994?",
+      "options": [
+        "Aveva percorso l’intera gara senza ala posteriore",
+        "Aveva un motore limitato a quattro cilindri",
+        "Il cambio della Benetton era rimasto in quinta marcia",
+        "Aveva dovuto saltare tutte le prove libere"
+      ],
+      "answer": 2,
+      "explanation": "Schumacher adattò traiettorie e uso del motore alla quinta marcia bloccata. Non vinse: il GP fu conquistato da Damon Hill.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/top-10-moments-of-michael-schumacher-brilliance.1r4cJET4PaUsysIG8oqgS0.1r4cJET4PaUsysIG8oqgS0",
+        "https://www.formula1.com/en/results/1994/races"
+      ]
+    },
+    {
+      "id": 1995,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1995?",
+      "options": [
+        "Johnny Herbert",
+        "Michael Schumacher",
+        "Damon Hill",
+        "David Coulthard"
+      ],
+      "answer": 1,
+      "explanation": "Michael Schumacher concluse il mondiale piloti 1995 con 102 punti validi per il titolo, davanti a Damon Hill (69). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1995/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 183,
+      "type": "multiple",
+      "question": "Chi ottenne la sua unica vittoria mondiale nel GP del Canada 1995, proprio il giorno del compleanno?",
+      "options": [
+        "Rubens Barrichello",
+        "Jean Alesi",
+        "Gerhard Berger",
+        "Eddie Irvine"
+      ],
+      "answer": 1,
+      "explanation": "Alesi vinse con Ferrari a Montréal l’11 giugno 1995, nel giorno in cui compiva 31 anni. Per lui fu il solo successo in un GP del mondiale.",
+      "sources": [
+        "https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/on-this-week-24-jean-alesi-s-best-ever-birthday-133396/"
+      ]
+    },
+    {
+      "id": 1996,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1996?",
+      "options": [
+        "Damon Hill",
+        "Jacques Villeneuve",
+        "Michael Schumacher",
+        "Jean Alesi"
+      ],
+      "answer": 0,
+      "explanation": "Damon Hill concluse il mondiale piloti 1996 con 97 punti validi per il titolo, davanti a Jacques Villeneuve (78). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1996/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 145,
+      "type": "multiple",
+      "question": "Chi ottenne a Monaco nel 1996 una vittoria inattesa per Ligier, partendo quattordicesimo?",
+      "options": [
+        "Jean Alesi",
+        "Heinz-Harald Frentzen",
+        "Johnny Herbert",
+        "Olivier Panis"
+      ],
+      "answer": 3,
+      "explanation": "Panis vinse una gara di fortissima selezione: soltanto tre vetture erano ancora in corsa al termine. Fu il suo unico successo in un GP mondiale.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/olivier-panis-on-that-1996-monaco-grand-prix-victory.3ssD41qZZk0IiGkCdA6j0Z"
+      ]
+    },
+    {
+      "id": 1997,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1997?",
+      "options": [
+        "Michael Schumacher",
+        "Heinz-Harald Frentzen",
+        "David Coulthard",
+        "Jacques Villeneuve"
+      ],
+      "answer": 3,
+      "explanation": "Jacques Villeneuve concluse il mondiale piloti 1997 con 81 punti validi per il titolo, davanti a Michael Schumacher (78). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1997/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 146,
+      "type": "multiple",
+      "question": "Perché Villeneuve ebbe la pole a Jerez nel 1997 pur con lo stesso tempo di Schumacher e Frentzen?",
+      "options": [
+        "Era davanti nel mondiale prima della gara",
+        "La Williams aveva vinto il titolo costruttori",
+        "Aveva ottenuto per primo il tempo identico",
+        "Aveva il numero di gara più basso"
+      ],
+      "answer": 2,
+      "explanation": "Tutti e tre segnarono 1:21.072. La precedenza dipese dall’ordine in cui i tempi erano stati realizzati: Villeneuve, Schumacher, Frentzen.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/how-i-beat-schumacher-to-the-title-at-jerez-97-by-jacques-villeneuve.2cerUxDqRaYUsoQi2KGSQW"
+      ]
+    },
+    {
+      "id": 184,
+      "type": "multiple",
+      "question": "Con quale scuderia Damon Hill sfiorò la vittoria nel GP d’Ungheria 1997 prima di essere superato da Villeneuve nel finale?",
+      "options": [
+        "Arrows",
+        "Jordan",
+        "Sauber",
+        "Prost"
+      ],
+      "answer": 0,
+      "explanation": "Hill portò l’Arrows-Yamaha in testa, sfruttando anche l’efficacia delle Bridgestone. Un problema idraulico nel finale lo rallentò e lo lasciò secondo.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/moments-in-time-the-hungarian-grand-prix.7i07Dy2yeZ3H1JeMfgeMnM"
+      ]
+    },
+    {
+      "id": 1998,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1998?",
+      "options": [
+        "David Coulthard",
+        "Eddie Irvine",
+        "Mika Häkkinen",
+        "Michael Schumacher"
+      ],
+      "answer": 2,
+      "explanation": "Mika Häkkinen concluse il mondiale piloti 1998 con 100 punti validi per il titolo, davanti a Michael Schumacher (86). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1998/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 147,
+      "type": "multiple",
+      "question": "Quale coppia regalò alla Jordan la prima vittoria e una doppietta nel GP del Belgio 1998?",
+      "options": [
+        "Giancarlo Fisichella e Ralf Schumacher",
+        "Damon Hill e Ralf Schumacher",
+        "Heinz-Harald Frentzen e Jarno Trulli",
+        "Eddie Irvine e Rubens Barrichello"
+      ],
+      "answer": 1,
+      "explanation": "Hill vinse davanti al compagno Ralf Schumacher nella caotica gara di Spa. Era il primo successo iridato della scuderia di Eddie Jordan.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/from-memorable-debuts-to-unexpected-victories-jordan-grand-prixs-10-greatest.6CY81a5nTpky7ECfgfr138"
+      ]
+    },
+    {
+      "id": 185,
+      "type": "multiple",
+      "question": "Che cosa consentiva il brake-steer usato da McLaren fra il 1997 e l’inizio del 1998?",
+      "options": [
+        "Sterzare entrambe le ruote posteriori con un secondo volante",
+        "Azionare un’ala mobile premendo il freno",
+        "Recuperare energia elettrica dalla frenata",
+        "Frenare selettivamente una ruota posteriore per aiutare la vettura a girare"
+      ],
+      "answer": 3,
+      "explanation": "Il sistema impiegava un comando supplementare di frenata per controllare il comportamento in curva. Fu poi vietato: non era uno sterzo posteriore né un sistema ibrido.",
+      "sources": [
+        "https://www.mclaren.com/racing/latest-news/mclarenracing/article/mclaren-extra-pedal-3153421/",
+        "https://www.mclaren.com/racing/heritage/papaya-mirror-mclarens-greatest-what-ifs/"
+      ]
+    },
+    {
+      "id": 1999,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 1999?",
+      "options": [
+        "David Coulthard",
+        "Mika Häkkinen",
+        "Eddie Irvine",
+        "Heinz-Harald Frentzen"
+      ],
+      "answer": 1,
+      "explanation": "Mika Häkkinen concluse il mondiale piloti 1999 con 76 punti validi per il titolo, davanti a Eddie Irvine (74). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/1999/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 148,
+      "type": "multiple",
+      "question": "Quale team ottenne con Johnny Herbert la vittoria nel GP d’Europa 1999 al Nürburgring?",
+      "options": [
+        "Stewart",
+        "Prost",
+        "Jordan",
+        "Arrows"
+      ],
+      "answer": 0,
+      "explanation": "Herbert portò la Stewart-Ford alla vittoria in una gara dalle condizioni mutevoli. Sul podio salì anche il compagno Rubens Barrichello.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/were-streaming-the-1999-european-grand-prix-heres-why-you-should-watch.55U0v5JlHyeXLHIx8lJIWB"
+      ]
+    },
+    {
+      "id": 186,
+      "type": "multiple",
+      "question": "Quale titolo conquistò Ferrari nel 1999, mentre il mondiale piloti andava a Häkkinen?",
+      "options": [
+        "Soltanto il mondiale piloti",
+        "Nessuno dei due mondiali",
+        "Il mondiale costruttori",
+        "Entrambi i mondiali"
+      ],
+      "answer": 2,
+      "explanation": "Ferrari vinse il titolo costruttori con i punti di Schumacher, Irvine e Salo. Il titolo piloti rimase invece alla McLaren di Häkkinen: i due campionati premiavano risultati diversi.",
+      "sources": [
+        "https://www.formula1.com/en/information/ferrari-year-by-year.61yfcjhl05vSlmNJB1SIJ0",
+        "https://www.formula1.com/en/results/1999/drivers"
+      ]
+    },
+    {
+      "id": 2000,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2000?",
+      "options": [
+        "Michael Schumacher",
+        "Mika Häkkinen",
+        "David Coulthard",
+        "Rubens Barrichello"
+      ],
+      "answer": 0,
+      "explanation": "Michael Schumacher concluse il mondiale piloti 2000 con 108 punti validi per il titolo, davanti a Mika Häkkinen (89). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2000/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 187,
+      "type": "multiple",
+      "question": "Quale doppiato si trovò fra Häkkinen e Schumacher durante il celebre sorpasso decisivo di Spa 2000?",
+      "options": [
+        "Pedro de la Rosa",
+        "Ricardo Zonta",
+        "Marc Gené",
+        "Jos Verstappen"
+      ],
+      "answer": 1,
+      "explanation": "Häkkinen e Schumacher superarono la BAR di Zonta da lati opposti. Il finlandese completò la manovra per la testa della gara e andò a vincere.",
+      "sources": [
+        "https://www.youtube.com/watch?v=hyW1aT2utc0"
+      ]
+    },
+    {
+      "id": 2001,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2001?",
+      "options": [
+        "David Coulthard",
+        "Rubens Barrichello",
+        "Ralf Schumacher",
+        "Michael Schumacher"
+      ],
+      "answer": 3,
+      "explanation": "Michael Schumacher concluse il mondiale piloti 2001 con 123 punti validi per il titolo, davanti a David Coulthard (65). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2001/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 2002,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2002?",
+      "options": [
+        "Juan Pablo Montoya",
+        "Ralf Schumacher",
+        "Michael Schumacher",
+        "Rubens Barrichello"
+      ],
+      "answer": 2,
+      "explanation": "Michael Schumacher concluse il mondiale piloti 2002 con 144 punti validi per il titolo, davanti a Rubens Barrichello (77). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2002/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 188,
+      "type": "multiple",
+      "question": "Quale risultato ottenne Michael Schumacher in ognuno dei diciassette GP del mondiale 2002?",
+      "options": [
+        "Salì sul podio",
+        "Ottenne la pole position",
+        "Vinse la gara",
+        "Segnò il giro più veloce"
+      ],
+      "answer": 0,
+      "explanation": "Nel 2002 Schumacher terminò tutte le diciassette gare fra i primi tre, vincendone undici. Alla velocità della Ferrari si aggiunse così una regolarità eccezionale lungo l’intero campionato.",
+      "sources": [
+        "https://www.formula1.com/en/information/drivers-hall-of-fame-michael-schumacher.7KdX5nJlTG55vR5JQSbZ21"
+      ]
+    },
+    {
+      "id": 2003,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2003?",
+      "options": [
+        "Rubens Barrichello",
+        "Michael Schumacher",
+        "Kimi Räikkönen",
+        "Juan Pablo Montoya"
+      ],
+      "answer": 1,
+      "explanation": "Michael Schumacher concluse il mondiale piloti 2003 con 93 punti validi per il titolo, davanti a Kimi Räikkönen (91). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2003/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 149,
+      "type": "multiple",
+      "question": "A chi fu attribuita la vittoria del GP del Brasile 2003 dopo la revisione del conteggio dei giri?",
+      "options": [
+        "Kimi Räikkönen",
+        "Fernando Alonso",
+        "Rubens Barrichello",
+        "Giancarlo Fisichella"
+      ],
+      "answer": 3,
+      "explanation": "Inizialmente la vittoria era stata attribuita a Räikkönen. La revisione dopo la bandiera rossa premiò Fisichella su Jordan; il trofeo gli fu consegnato a Imola.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/from-memorable-debuts-to-unexpected-victories-jordan-grand-prixs-10-greatest.6CY81a5nTpky7ECfgfr138"
+      ]
+    },
+    {
+      "id": 2004,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2004?",
+      "options": [
+        "Michael Schumacher",
+        "Rubens Barrichello",
+        "Jenson Button",
+        "Fernando Alonso"
+      ],
+      "answer": 0,
+      "explanation": "Michael Schumacher concluse il mondiale piloti 2004 con 148 punti validi per il titolo, davanti a Rubens Barrichello (114). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2004/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 189,
+      "type": "multiple",
+      "question": "Quante soste programmò infine Ferrari per battere Alonso con Schumacher nel GP di Francia 2004?",
+      "options": [
+        "Due",
+        "Tre",
+        "Cinque",
+        "Quattro"
+      ],
+      "answer": 3,
+      "explanation": "A Magny-Cours Ferrari convertì la strategia di Schumacher da tre a quattro soste. Stint brevi e veloci permisero di rientrare davanti alla Renault di Alonso.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/france-2004-how-ferrari-stole-victory-from-renault-with-a-secret-4-stop-plan.7yXeHIzXx8e8JEyBC401ET.7yXeHIzXx8e8JEyBC401ET"
+      ]
+    },
+    {
+      "id": 2005,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2005?",
+      "options": [
+        "Kimi Räikkönen",
+        "Michael Schumacher",
+        "Juan Pablo Montoya",
+        "Fernando Alonso"
+      ],
+      "answer": 3,
+      "explanation": "Fernando Alonso concluse il mondiale piloti 2005 con 133 punti validi per il titolo, davanti a Kimi Räikkönen (112). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2005/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
       "id": 37,
       "type": "boolean",
       "question": "Il Gran Premio degli Stati Uniti del 2005 a Indianapolis vide gareggiare solo sei auto a causa di problemi di sicurezza dei pneumatici.",
       "answer": 1,
-      "explanation": "Nel GP degli Stati Uniti del 2005 solo le sei auto che utilizzavano pneumatici Bridgestone gareggiarono dopo che Michelin avvertì di problemi di sicurezza."
+      "explanation": "Nel GP degli Stati Uniti del 2005 solo le sei auto che utilizzavano pneumatici Bridgestone gareggiarono dopo che Michelin avvertì di problemi di sicurezza.",
+      "sources": [
+        "https://imsdotcom.azureedge.net/history/formula-one"
+      ]
     },
     {
-      "id": 38,
+      "id": 190,
       "type": "multiple",
-      "question": "Quale fornitore di motori ha fornito il maggior numero di Campionati Costruttori F1 nel 2023?",
+      "question": "Chi resistette agli attacchi di Michael Schumacher negli ultimi giri del GP di San Marino 2005 a Imola?",
       "options": [
-        "Renault",
-        "Ferrari",
-        "Mercedes",
-        "Honda"
+        "Jenson Button",
+        "Juan Pablo Montoya",
+        "Fernando Alonso",
+        "Kimi Räikkönen"
       ],
       "answer": 2,
-      "explanation": "I motori Mercedes hanno alimentato molte auto vincitrici del campionato nell'era ibrida."
+      "explanation": "Alonso difese la testa con Renault contro una Ferrari molto più veloce nel finale. La vittoria di Imola divenne un episodio simbolo del passaggio di testimone al vertice.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/watch-fernando-alonso-relives-his-epic-2005-imola-battle-with-michael.2eKUG2HHc63dbUULVVzQqb"
+      ]
     },
     {
-      "id": 39,
+      "id": 2006,
       "type": "multiple",
-      "question": "Con quale team Fernando Alonso ha vinto il suo primo Campionato del Mondo?",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2006?",
       "options": [
-        "McLaren",
-        "Renault",
-        "Minardi",
-        "Ferrari"
-      ],
-      "answer": 1,
-      "explanation": "Fernando Alonso ha vinto il suo primo e secondo titolo con la Renault nel 2005 e 2006."
-    },
-    {
-      "id": 40,
-      "type": "boolean",
-      "question": "In F1, un pilota deve sempre finire la gara per segnare punti.",
-      "answer": 0,
-      "explanation": "In alcuni casi (ad esempio, se viene completato il 90% della distanza di gara) un pilota che si ritira può comunque essere classificato e segnare punti."
-    },
-    {
-      "id": 41,
-      "type": "multiple",
-      "question": "Quale pilota ha ottenuto il maggior numero di vittorie in una singola stagione (nel 2023)?",
-      "options": [
-        "Sebastian Vettel",
-        "Michael Schumacher",
-        "Lewis Hamilton",
-        "Max Verstappen"
-      ],
-      "answer": 3,
-      "explanation": "Max Verstappen ha stabilito il record nel 2023 con 19 vittorie in una stagione."
-    },
-    {
-      "id": 42,
-      "type": "multiple",
-      "question": "Quale circuito ha ospitato la prima gara notturna del Campionato del Mondo di Formula 1?",
-      "options": [
-        "Singapore",
-        "Bahrain",
-        "Abu Dhabi",
-        "Qatar"
-      ],
-      "answer": 0,
-      "explanation": "Il Gran Premio di Singapore nel 2008 è stata la prima gara notturna in F1."
-    },
-    {
-      "id": 43,
-      "type": "boolean",
-      "question": "Un pilota può utilizzare solo tre mescole di pneumatici in un weekend di gara asciutta (due per la domenica e una per le qualifiche del sabato).",
-      "answer": 1,
-      "explanation": "Nelle recenti regole F1, vengono nominate tre distinte mescole da asciutto e i piloti devono usarne due diverse durante la gara."
-    },
-    {
-      "id": 44,
-      "type": "multiple",
-      "question": "Quale pilota è tornato famoso in F1 nel 2019 con il team con cui originariamente non era riuscito a garantirsi un volante nel 2016 (Ferrari) e ha vinto titoli mondiali dopo di ciò?",
-      "options": [
-        "Sebastian Vettel",
-        "Kimi Räikkönen",
-        "Lewis Hamilton",
-        "Charles Leclerc"
-      ],
-      "answer": 0,
-      "explanation": "Sebastian Vettel è tornato in Ferrari nel 2015 e successivamente... (la formulazione della domanda è leggermente fuori strada ma intende il suo periodo in Ferrari)."
-    },
-    {
-      "id": 45,
-      "type": "multiple",
-      "question": "Quale team è stato il primo a vincere un Campionato del Mondo di Formula 1 con un motore V10?",
-      "options": [
-        "Ferrari",
-        "McLaren",
-        "Williams",
-        "Benetton"
-      ],
-      "answer": 2,
-      "explanation": "La Williams vinse il titolo nel 1987 (Nelson Piquet) con il motore Honda V10."
-    },
-    {
-      "id": 46,
-      "type": "boolean",
-      "question": "L'unico pilota a vincere il Campionato del Mondo, la 500 Miglia di Indianapolis e la 24 Ore di Le Mans è Graham Hill.",
-      "answer": 1,
-      "explanation": "Graham Hill è l'unico ad aver completato la cosiddetta 'tripla corona' del motorsport."
-    },
-    {
-      "id": 47,
-      "type": "multiple",
-      "question": "Con quale team Ayrton Senna ha vinto il suo primo Campionato del Mondo?",
-      "options": [
-        "Lotus",
-        "McLaren",
-        "Williams",
-        "Benetton"
-      ],
-      "answer": 1,
-      "explanation": "Ayrton Senna vinse il suo primo campionato con la McLaren nel 1988."
-    },
-    {
-      "id": 48,
-      "type": "multiple",
-      "question": "Quale circuito è attualmente il più lungo (nel calendario nel 2023) in termini di lunghezza del giro?",
-      "options": [
-        "Spa-Francorchamps",
-        "Silverstone",
-        "Suzuka",
-        "Bahrain International Circuit"
-      ],
-      "answer": 0,
-      "explanation": "Spa-Francorchamps è lungo circa 7,004 km, il più lungo attualmente in uso."
-    },
-    {
-      "id": 49,
-      "type": "boolean",
-      "question": "Il sistema di punti F1 (25-18-15-12...) è stato introdotto nel 2010.",
-      "answer": 0,
-      "explanation": "Il sistema di punti che assegna 25 punti per una vittoria è stato introdotto nel 2010."
-    },
-    {
-      "id": 50,
-      "type": "multiple",
-      "question": "Qual è il numero massimo di motori che un pilota può utilizzare in una stagione senza penalità (secondo le regole 2023)?",
-      "options": [
-        "3",
-        "4",
-        "5",
-        "6"
-      ],
-      "answer": 1,
-      "explanation": "Secondo i regolamenti attuali, a ciascun pilota è consentito utilizzare 4 power unit a stagione senza penalità."
-    },
-    {
-      "id": 51,
-      "type": "multiple",
-      "question": "Quale pilota ha segnato il primo giro più veloce nella storia del Campionato del Mondo F1?",
-      "options": [
-        "Giuseppe Farina",
-        "Nino Farina",
-        "Juan Manuel Fangio",
-        "Alberto Ascari"
-      ],
-      "answer": 0,
-      "explanation": "Nel 1950 Giuseppe Farina segnò il primo giro più veloce nella storia del Campionato del Mondo F1."
-    },
-    {
-      "id": 52,
-      "type": "boolean",
-      "question": "Il concetto 'flag-to-pole' (qualifiche al sabato) è stato standard dal 1980 senza modifiche.",
-      "answer": 0,
-      "explanation": "I formati delle qualifiche sono cambiati molte volte dal 1980."
-    },
-    {
-      "id": 53,
-      "type": "multiple",
-      "question": "Quale pilota ha vinto il maggior numero di gare per il team Red Bull Racing nel 2023?",
-      "options": [
-        "Sebastian Vettel",
-        "Mark Webber",
-        "Max Verstappen",
-        "Daniel Ricciardo"
-      ],
-      "answer": 2,
-      "explanation": "Max Verstappen ha vinto il maggior numero di gare per la Red Bull Racing."
-    },
-    {
-      "id": 54,
-      "type": "multiple",
-      "question": "Quale Gran Premio si tiene sul Circuito Gilles Villeneuve a Montréal?",
-      "options": [
-        "Gran Premio del Canada",
-        "Gran Premio degli Stati Uniti",
-        "Gran Premio del Messico",
-        "Gran Premio del Brasile"
-      ],
-      "answer": 0,
-      "explanation": "Il GP del Canada si tiene al Circuito Gilles Villeneuve a Montréal."
-    },
-    {
-      "id": 55,
-      "type": "boolean",
-      "question": "Il rifornimento di carburante delle auto durante le gare di F1 è stato vietato a partire dal 2010.",
-      "answer": 1,
-      "explanation": "Il rifornimento durante le gare è stato vietato dalla stagione 2010 in poi."
-    },
-    {
-      "id": 56,
-      "type": "multiple",
-      "question": "Quale pilota ha il maggior numero di pole position nella storia della F1 (nel 2023)?",
-      "options": [
-        "Michael Schumacher",
-        "Lewis Hamilton",
-        "Sebastian Vettel",
-        "Ayrton Senna"
-      ],
-      "answer": 1,
-      "explanation": "Lewis Hamilton detiene il record per il maggior numero di pole position."
-    },
-    {
-      "id": 57,
-      "type": "multiple",
-      "question": "Quale circuito ha ospitato il primo Gran Premio di F1 in Germania nel 1951?",
-      "options": [
-        "Nürburgring",
-        "Hockenheimring",
-        "AVUS",
-        "Solitudering"
-      ],
-      "answer": 0,
-      "explanation": "Il Gran Premio di Germania del 1951 si tenne al Nürburgring."
-    },
-    {
-      "id": 58,
-      "type": "boolean",
-      "question": "In Formula 1, il casco del pilota deve includere il suo nome sul retro secondo i regolamenti attuali.",
-      "answer": 0,
-      "explanation": "Non esiste un regolamento che richieda il nome del pilota sul retro del casco, sebbene molti scelgano di farlo."
-    },
-    {
-      "id": 59,
-      "type": "multiple",
-      "question": "Quale pilota ha debuttato in F1 alla più giovane età di 17 anni e 166 giorni?",
-      "options": [
-        "Max Verstappen",
-        "Lando Norris",
-        "Jake Dennis",
-        "Andrea Kimi Antonelli"
-      ],
-      "answer": 0,
-      "explanation": "Max Verstappen ha debuttato a 17 anni e 166 giorni nel 2015."
-    },
-    {
-      "id": 60,
-      "type": "multiple",
-      "question": "Con quale team Nigel Mansell ha vinto il suo Campionato del Mondo 1992?",
-      "options": [
-        "Williams",
-        "Ferrari",
-        "McLaren",
-        "Lotus"
-      ],
-      "answer": 0,
-      "explanation": "Nigel Mansell vinse il titolo del 1992 guidando per la Williams-Renault."
-    },
-    {
-      "id": 61,
-      "type": "boolean",
-      "question": "I limitatori di coppia (governors) sono utilizzati sulle auto F1 per ridurre la velocità massima per sicurezza.",
-      "answer": 0,
-      "explanation": "Non ci sono 'limitatori di coppia' separati per la velocità massima; la velocità è gestita tramite regolamenti aerodinamici/motore."
-    },
-    {
-      "id": 62,
-      "type": "multiple",
-      "question": "Quale pista è stata la prima ad ospitare un Gran Premio di Formula 1 in Medio Oriente?",
-      "options": [
-        "Bahrain International Circuit",
-        "Dubai Autodrome",
-        "Yas Marina Circuit",
-        "Qatar Motor & Circuit"
-      ],
-      "answer": 0,
-      "explanation": "Il Gran Premio del Bahrain del 2004 è stata la prima gara di F1 tenutasi in Medio Oriente."
-    },
-    {
-      "id": 63,
-      "type": "multiple",
-      "question": "Quale pilota ha il maggior numero di vittorie al Gran Premio di Monaco (nel 2023)?",
-      "options": [
-        "Ayrton Senna",
-        "Michael Schumacher",
-        "Lewis Hamilton",
-        "Max Verstappen"
-      ],
-      "answer": 0,
-      "explanation": "Ayrton Senna detiene il record per il maggior numero di vittorie a Monaco con sei vittorie."
-    },
-    {
-      "id": 64,
-      "type": "boolean",
-      "question": "In F1, i piloti possono cambiare motore una volta per gara senza penalità.",
-      "answer": 0,
-      "explanation": "I cambi di motore al di fuori dell'allocazione consentita comportano penalità in griglia."
-    },
-    {
-      "id": 65,
-      "type": "multiple",
-      "question": "Quale pilota ha segnato la prima tripletta (pole, giro veloce, vittoria) in F1 nel 1951?",
-      "options": [
-        "Juan Manuel Fangio",
-        "Alberto Ascari",
-        "Giuseppe Farina",
-        "Stirling Moss"
-      ],
-      "answer": 0,
-      "explanation": "Nel Gran Premio di Francia del 1951 Fangio ottenne pole, giro veloce e vittoria."
-    },
-    {
-      "id": 66,
-      "type": "multiple",
-      "question": "Quale team ha ottenuto il maggior margine di vittoria (in punti) in una stagione del Campionato Costruttori (nel 2023)?",
-      "options": [
-        "Mercedes 2016",
-        "Ferrari 2002",
-        "Red Bull 2013",
-        "McLaren 1988"
-      ],
-      "answer": 2,
-      "explanation": "La Red Bull ottenne un enorme margine nel 2013 sui suoi rivali."
-    },
-    {
-      "id": 67,
-      "type": "boolean",
-      "question": "Il formato 'sprint' in F1 consente gare di lunghezza completa al sabato con punti pieni.",
-      "answer": 0,
-      "explanation": "La sprint è una gara più breve con punti ridotti, non un Gran Premio completo."
-    },
-    {
-      "id": 68,
-      "type": "multiple",
-      "question": "Quale pilota ha vinto il maggior numero di gare nella stagione 1988?",
-      "options": [
-        "Ayrton Senna",
-        "Alain Prost",
-        "Nigel Mansell",
-        "Gerhard Berger"
-      ],
-      "answer": 0,
-      "explanation": "Senna vinse 8 gare nel 1988, il massimo per qualsiasi pilota in quella stagione."
-    },
-    {
-      "id": 69,
-      "type": "multiple",
-      "question": "Con quale team Kimi Räikkönen ha vinto il suo Campionato del Mondo 2007?",
-      "options": [
-        "Ferrari",
-        "McLaren",
-        "Lotus",
-        "Williams"
-      ],
-      "answer": 0,
-      "explanation": "Kimi Räikkönen vinse nel 2007 guidando per la Ferrari."
-    },
-    {
-      "id": 70,
-      "type": "boolean",
-      "question": "Ai piloti è richiesto di utilizzare almeno un set di pneumatici intermedi o da bagnato in una gara asciutta.",
-      "answer": 0,
-      "explanation": "Non c'è alcun requisito di utilizzare intermedie o da bagnato in una gara asciutta."
-    },
-    {
-      "id": 71,
-      "type": "multiple",
-      "question": "Quale pilota detiene il record per il maggior numero di giri veloci nella storia della F1 (nel 2023)?",
-      "options": [
-        "Michael Schumacher",
-        "Lewis Hamilton",
-        "Sebastian Vettel",
-        "Fernando Alonso"
-      ],
-      "answer": 0,
-      "explanation": "Michael Schumacher detiene il record per i giri veloci."
-    },
-    {
-      "id": 72,
-      "type": "multiple",
-      "question": "Quale circuito del Gran Premio utilizza la sezione 'sopraelevata' (banked) ovale tra le curve 1 e 2 per un giro di F1?",
-      "options": [
-        "Indianapolis Motor Speedway",
-        "Monza",
-        "Silverstone",
-        "Suzuka"
-      ],
-      "answer": 1,
-      "explanation": "La sopraelevata di Monza è utilizzata nella configurazione completa del Gran Premio."
-    },
-    {
-      "id": 73,
-      "type": "boolean",
-      "question": "Il team Williams ha vinto un Campionato Costruttori dal 1997.",
-      "answer": 0,
-      "explanation": "La Williams ha vinto l'ultima volta il Campionato Costruttori nel 1997."
-    },
-    {
-      "id": 74,
-      "type": "multiple",
-      "question": "Quale pilota detiene il record per il maggior numero di partenze in F1 (nel 2023)?",
-      "options": [
-        "Rubens Barrichello",
-        "Kimi Räikkönen",
+        "Felipe Massa",
+        "Giancarlo Fisichella",
         "Fernando Alonso",
         "Michael Schumacher"
       ],
       "answer": 2,
-      "explanation": "Fernando Alonso detiene il record per il maggior numero di partenze in gara nella storia della F1."
+      "explanation": "Fernando Alonso concluse il mondiale piloti 2006 con 134 punti validi per il titolo, davanti a Michael Schumacher (121). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2006/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
-      "id": 75,
+      "id": 191,
       "type": "multiple",
-      "question": "Quale circuito è rientrato nel calendario F1 nel 2021 dopo essere stato assente dal 2007?",
+      "question": "Con quale squadra Jenson Button vinse il suo primo GP mondiale, in Ungheria nel 2006?",
       "options": [
-        "Turchia (Istanbul)",
-        "Portogallo (Porto)",
-        "Francia (Paul Ricard)",
-        "Germania (Hockenheim)"
+        "McLaren",
+        "Honda",
+        "BAR",
+        "Brawn"
+      ],
+      "answer": 1,
+      "explanation": "Button conquistò la sua prima vittoria al termine di una gara dalle condizioni variabili. Il successo arrivò con Honda, tre anni prima del titolo mondiale con Brawn.",
+      "sources": [
+        "https://global.honda/en/F1/driver/JensonButton/first-victory/"
+      ]
+    },
+    {
+      "id": 2007,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2007?",
+      "options": [
+        "Felipe Massa",
+        "Kimi Räikkönen",
+        "Lewis Hamilton",
+        "Fernando Alonso"
+      ],
+      "answer": 1,
+      "explanation": "Kimi Räikkönen concluse il mondiale piloti 2007 con 110 punti validi per il titolo, davanti a Lewis Hamilton (109). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2007/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 2008,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2008?",
+      "options": [
+        "Lewis Hamilton",
+        "Felipe Massa",
+        "Kimi Räikkönen",
+        "Robert Kubica"
       ],
       "answer": 0,
-      "explanation": "Il Gran Premio di Turchia è tornato nel 2021 a Istanbul Park."
+      "explanation": "Lewis Hamilton concluse il mondiale piloti 2008 con 98 punti validi per il titolo, davanti a Felipe Massa (97). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2008/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
-      "id": 76,
-      "type": "boolean",
-      "question": "L'ala posteriore dell'auto F1 è l'unica superficie aerodinamica che può essere regolata durante la gara dal pilota.",
+      "id": 42,
+      "type": "multiple",
+      "question": "Quale sede ospitò nel 2008 il primo GP notturno del mondiale di Formula 1?",
+      "options": [
+        "Yas Marina, Abu Dhabi",
+        "Losail, Qatar",
+        "Marina Bay, Singapore",
+        "Sakhir, Bahrain"
+      ],
+      "answer": 2,
+      "explanation": "La prima gara mondiale interamente notturna si corse a Marina Bay nel 2008. Non va confusa con i successivi GP al tramonto o sotto i riflettori.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/do-you-remember-f1s-first-ever-night-race.40aylFbXcPZSJRGiQv5Dgh"
+      ]
+    },
+    {
+      "id": 150,
+      "type": "multiple",
+      "question": "Quale pilota su gomme slick Hamilton superò nel giro finale di Interlagos 2008 per ottenere il quinto posto decisivo?",
+      "options": [
+        "Sebastian Vettel",
+        "Heikki Kovalainen",
+        "Timo Glock",
+        "Jarno Trulli"
+      ],
+      "answer": 2,
+      "explanation": "La Toyota di Glock era rimasta su gomme da asciutto mentre aumentava la pioggia. Hamilton, su intermedie, lo passò e vinse il titolo per un punto su Massa.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/f1-classic-onboard-glock-brazil-2008-final-lap.4LNMAO7WxtLnE38uvEURtg.4LNMAO7WxtLnE38uvEURtg"
+      ]
+    },
+    {
+      "id": 192,
+      "type": "multiple",
+      "question": "Con quale squadra Vettel ottenne a Monza nel 2008 la prima vittoria mondiale sia per sé sia per il team?",
+      "options": [
+        "Toro Rosso",
+        "Red Bull Racing",
+        "BMW Sauber",
+        "Force India"
+      ],
       "answer": 0,
-      "explanation": "I piloti possono regolare molteplici sistemi aerodinamici e meccanici (ad es. DRS, bilanciamento dei freni) durante la gara."
+      "explanation": "La vittoria sul bagnato a Monza fu la prima sia per Vettel sia per Toro Rosso. Il team di Faenza precedette così la prima vittoria della squadra Red Bull Racing.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/toro-rosso-from-a-z.94qRWgpnalObzkOr0UNGX"
+      ]
+    },
+    {
+      "id": 2009,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2009?",
+      "options": [
+        "Sebastian Vettel",
+        "Rubens Barrichello",
+        "Mark Webber",
+        "Jenson Button"
+      ],
+      "answer": 3,
+      "explanation": "Jenson Button concluse il mondiale piloti 2009 con 95 punti validi per il titolo, davanti a Sebastian Vettel (84). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2009/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 100,
+      "type": "multiple",
+      "question": "Quale GP fu vinto nel 2009 dalla McLaren di Hamilton dotata di KERS, prima vittoria iridata di una F1 ibrida?",
+      "options": [
+        "Il GP d’Ungheria",
+        "Il GP d’Australia",
+        "Il GP del Bahrain",
+        "Il GP di Gran Bretagna"
+      ],
+      "answer": 0,
+      "explanation": "Il KERS recuperava energia cinetica in frenata e la restituiva in accelerazione. L’ibrido vinse dunque già nel 2009, prima delle power unit V6 turbo del 2014.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/moments-in-time-the-hungarian-grand-prix.7i07Dy2yeZ3H1JeMfgeMnM.7i07Dy2yeZ3H1JeMfgeMnM"
+      ]
+    },
+    {
+      "id": 151,
+      "type": "multiple",
+      "question": "Quale soluzione aerodinamica caratterizzò la Brawn BGP001 campione nel 2009?",
+      "options": [
+        "La ventola posteriore",
+        "Il doppio diffusore",
+        "Il sistema DAS",
+        "Il fondo piatto privo di diffusore"
+      ],
+      "answer": 1,
+      "explanation": "Il doppio diffusore sfruttava un’interpretazione del regolamento 2009. Brawn ne trasse grande vantaggio, ma non fu l’unica squadra a utilizzarlo.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/5-times-f1-teams-got-the-new-regulations-right.U6LMtEfhPHHRe37e3WXET.U6LMtEfhPHHRe37e3WXET"
+      ]
+    },
+    {
+      "id": 193,
+      "type": "multiple",
+      "question": "Perché nel GP della Malesia 2009 furono assegnati punti dimezzati?",
+      "options": [
+        "Tutti i piloti avevano superato il limite di motori",
+        "Il GP faceva parte di un weekend Sprint",
+        "Una protesta annullò i risultati delle qualifiche",
+        "La pioggia interruppe la gara prima della distanza necessaria per i punti pieni"
+      ],
+      "answer": 3,
+      "explanation": "La gara di Sepang fu fermata per la pioggia e non raggiunse la soglia prevista dal regolamento dell’epoca. Button vinse, ma ricevette metà del punteggio ordinario.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/f1-malaysia-grand-prix-in-numbers.2maUcmzDITGF9f6dkAuQh",
+        "https://www.formula1.com/en/results/2009/races"
+      ]
+    },
+    {
+      "id": 2010,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2010?",
+      "options": [
+        "Mark Webber",
+        "Lewis Hamilton",
+        "Sebastian Vettel",
+        "Fernando Alonso"
+      ],
+      "answer": 2,
+      "explanation": "Sebastian Vettel concluse il mondiale piloti 2010 con 256 punti validi per il titolo, davanti a Fernando Alonso (252). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2010/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 49,
+      "type": "multiple",
+      "question": "Quale cambiamento al punteggio fu introdotto nel mondiale 2010?",
+      "options": [
+        "10 punti al vincitore e punti ai primi otto",
+        "12 punti al vincitore e punti ai primi sei",
+        "Punteggio doppio in tutti i GP",
+        "25 punti al vincitore e punti ai primi dieci"
+      ],
+      "answer": 3,
+      "explanation": "La scala 25-18-15-12-10-8-6-4-2-1 sostituì quella precedente, che assegnava dieci punti al vincitore e premiava i primi otto.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/how-many-world-championship-titles-would-f1-drivers-have-won-using-the.182RC42vohx8STIpJR5o26.182RC42vohx8STIpJR5o26",
+        "https://www.formula1.com/en/results/2009/drivers"
+      ]
+    },
+    {
+      "id": 55,
+      "type": "multiple",
+      "question": "Quale operazione ai box fu vietata nuovamente dalla stagione 2010, dopo il periodo 1994–2009?",
+      "options": [
+        "Il cambio del volante",
+        "Il rifornimento di carburante durante la gara",
+        "La sostituzione delle gomme",
+        "La regolazione dell’ala anteriore"
+      ],
+      "answer": 1,
+      "explanation": "Il divieto di rifornire impose di partire con il carburante per la gara. Le soste cambiarono natura, concentrandosi soprattutto sui pneumatici.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/refuelling-set-to-return-in-2017.2l3aCUxdRhtycev934MHzd"
+      ]
+    },
+    {
+      "id": 194,
+      "type": "multiple",
+      "question": "Qual era lo scopo principale dell’F-duct della McLaren MP4-25 del 2010?",
+      "options": [
+        "Recuperare elettricità dalla turbina",
+        "Aumentare il carico mediante una ventola posteriore",
+        "Mandare in stallo l’ala posteriore per ridurre la resistenza in rettilineo",
+        "Soffiare aria calda sugli pneumatici anteriori"
+      ],
+      "answer": 2,
+      "explanation": "L’F-duct modificava il flusso d’aria all’ala posteriore senza aprirne un elemento. Non era il DRS, che sarebbe stato introdotto nel 2011.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/from-a-six-wheeled-car-to-the-flip-flop-wing-8-of-the-wildest-tech.1GRhOeOV4saRcrbvxWYMtG.1GRhOeOV4saRcrbvxWYMtG"
+      ]
+    },
+    {
+      "id": 2011,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2011?",
+      "options": [
+        "Fernando Alonso",
+        "Sebastian Vettel",
+        "Jenson Button",
+        "Mark Webber"
+      ],
+      "answer": 1,
+      "explanation": "Sebastian Vettel concluse il mondiale piloti 2011 con 392 punti validi per il titolo, davanti a Jenson Button (270). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2011/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 152,
+      "type": "multiple",
+      "question": "Chi vinse il GP del Canada 2011 superando Vettel nell’ultimo giro dopo una lunga rimonta?",
+      "options": [
+        "Jenson Button",
+        "Lewis Hamilton",
+        "Michael Schumacher",
+        "Mark Webber"
+      ],
+      "answer": 0,
+      "explanation": "Button vinse con McLaren una gara segnata da pioggia, interruzioni e molte soste. Il sorpasso decisivo su Vettel arrivò proprio nell’ultimo giro.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/f1s-best-drives-9-buttons-against-the-odds-canadian-comeback.5KWCMW2CEMQwbtzJcAA8Jh"
+      ]
+    },
+    {
+      "id": 2012,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2012?",
+      "options": [
+        "Sebastian Vettel",
+        "Fernando Alonso",
+        "Kimi Räikkönen",
+        "Lewis Hamilton"
+      ],
+      "answer": 0,
+      "explanation": "Sebastian Vettel concluse il mondiale piloti 2012 con 281 punti validi per il titolo, davanti a Fernando Alonso (278). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2012/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 83,
+      "type": "multiple",
+      "question": "Quale risultato permise a Vettel di difendere il titolo nel GP del Brasile 2012, nonostante Alonso fosse secondo?",
+      "options": [
+        "Il decimo posto",
+        "Il sesto posto",
+        "La vittoria",
+        "Il terzo posto"
+      ],
+      "answer": 1,
+      "explanation": "Vettel concluse sesto a Interlagos e conservò tre punti di vantaggio su Alonso. Button vinse la gara, mentre Alonso arrivò secondo.",
+      "sources": [
+        "https://www.fia.com/news/button-wins-vettel-world-champion"
+      ]
+    },
+    {
+      "id": 195,
+      "type": "multiple",
+      "question": "Quale pilota riportò Williams alla vittoria nel GP di Spagna 2012, resistendo ad Alonso?",
+      "options": [
+        "Valtteri Bottas",
+        "Pastor Maldonado",
+        "Bruno Senna",
+        "Nico Hülkenberg"
+      ],
+      "answer": 1,
+      "explanation": "Maldonado vinse a Barcellona davanti alla Ferrari di Alonso. Williams ritrovò un successo che mancava dal GP del Brasile 2004.",
+      "sources": [
+        "https://www.williamsf1.com/articles/8104aa86-31f3-4201-a41a-9e55695ce4af/interview-pastor-maldonado-spanish-grand-prix-win"
+      ]
+    },
+    {
+      "id": 2013,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2013?",
+      "options": [
+        "Fernando Alonso",
+        "Mark Webber",
+        "Lewis Hamilton",
+        "Sebastian Vettel"
+      ],
+      "answer": 3,
+      "explanation": "Sebastian Vettel concluse il mondiale piloti 2013 con 397 punti validi per il titolo, davanti a Fernando Alonso (242). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2013/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 2014,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2014?",
+      "options": [
+        "Daniel Ricciardo",
+        "Valtteri Bottas",
+        "Lewis Hamilton",
+        "Nico Rosberg"
+      ],
+      "answer": 2,
+      "explanation": "Lewis Hamilton concluse il mondiale piloti 2014 con 384 punti validi per il titolo, davanti a Nico Rosberg (317). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2014/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
       "id": 77,
       "type": "multiple",
-      "question": "Quale configurazione del motore è utilizzata nelle auto F1 dal 2014?",
+      "question": "Quale architettura di motore termico accompagnò la nuova era turbo-ibrida F1 del 2014?",
       "options": [
-        "V8 aspirato",
-        "V6 turbo-ibrido",
-        "V10 turbo",
-        "V12 aspirato"
+        "V8 aspirato da 2,4 litri",
+        "V10 aspirato da 3 litri",
+        "V12 turbo da 1,5 litri",
+        "V6 turbo da 1,6 litri"
       ],
-      "answer": 1,
-      "explanation": "Dal 2014 le power unit F1 sono V6 turbo-ibride da 1.6L."
+      "answer": 3,
+      "explanation": "Nel 2014 il V6 turbo da 1,6 litri prese il posto del V8 aspirato. La tecnologia ibrida aveva già fatto la sua comparsa con il KERS nel 2009.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/5-times-f1-teams-got-the-new-regulations-right.U6LMtEfhPHHRe37e3WXET.U6LMtEfhPHHRe37e3WXET",
+        "https://www.formula1.com/en/latest/article/moments-in-time-the-hungarian-grand-prix.7i07Dy2yeZ3H1JeMfgeMnM.7i07Dy2yeZ3H1JeMfgeMnM"
+      ]
     },
     {
-      "id": 78,
+      "id": 153,
       "type": "multiple",
-      "question": "Quale pilota vinse il Campionato del Mondo 1976 nonostante non avesse vinto l'ultima gara della stagione?",
+      "question": "Quale particolarità del punteggio distingueva il GP di Abu Dhabi 2014 dagli altri GP di quella stagione?",
       "options": [
-        "James Hunt",
-        "Niki Lauda",
-        "Emerson Fittipaldi",
-        "Jackie Stewart"
+        "Assegnava metà punti",
+        "Assegnava punti soltanto ai primi sei",
+        "Assegnava un bonus di dieci punti alla pole",
+        "Assegnava punti doppi"
+      ],
+      "answer": 3,
+      "explanation": "Il finale di Yas Marina metteva in palio 50 punti per la vittoria anziché 25. Fu una regola del 2014, non una caratteristica permanente del circuito.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/abu-dhabi-preview-a-showdown-like-no-other.11urhdHh7D8wEFXm1wcOFh.11urhdHh7D8wEFXm1wcOFh"
+      ]
+    },
+    {
+      "id": 196,
+      "type": "multiple",
+      "question": "Chi interruppe nel GP del Canada 2014 la serie di vittorie Mercedes iniziata con la nuova era turbo-ibrida?",
+      "options": [
+        "Daniel Ricciardo",
+        "Sebastian Vettel",
+        "Fernando Alonso",
+        "Valtteri Bottas"
       ],
       "answer": 0,
-      "explanation": "James Hunt vinse il titolo del 1976 per un punto nonostante Niki Lauda avesse vinto il finale."
+      "explanation": "Ricciardo vinse con Red Bull-Renault a Montréal e ottenne il primo successo della sua carriera. Fu anche la prima vittoria di Renault nell’era turbo-ibrida.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/canada-analysis-ricciardo-and-rosberg-both-winners.7rBsCx58G50377ynbBJgEC.7rBsCx58G50377ynbBJgEC"
+      ]
+    },
+    {
+      "id": 2015,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2015?",
+      "options": [
+        "Kimi Räikkönen",
+        "Lewis Hamilton",
+        "Nico Rosberg",
+        "Sebastian Vettel"
+      ],
+      "answer": 1,
+      "explanation": "Lewis Hamilton concluse il mondiale piloti 2015 con 381 punti validi per il titolo, davanti a Nico Rosberg (322). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2015/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 2016,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2016?",
+      "options": [
+        "Nico Rosberg",
+        "Lewis Hamilton",
+        "Daniel Ricciardo",
+        "Sebastian Vettel"
+      ],
+      "answer": 0,
+      "explanation": "Nico Rosberg concluse il mondiale piloti 2016 con 385 punti validi per il titolo, davanti a Lewis Hamilton (380). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2016/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 197,
+      "type": "multiple",
+      "question": "Quale pilota vinse il GP di Spagna 2016 alla sua prima gara con Red Bull Racing?",
+      "options": [
+        "Daniel Ricciardo",
+        "Carlos Sainz",
+        "Daniil Kvyat",
+        "Max Verstappen"
+      ],
+      "answer": 3,
+      "explanation": "Appena promosso dalla Toro Rosso, Verstappen vinse a Barcellona davanti a Räikkönen. I due piloti Mercedes erano usciti di gara dopo essersi scontrati nel primo giro.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/verstappen-stuns-with-maiden-win-in-spain.5fOZ6lEa2nGeQCXgG5VD2x"
+      ]
+    },
+    {
+      "id": 2017,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2017?",
+      "options": [
+        "Sebastian Vettel",
+        "Valtteri Bottas",
+        "Kimi Räikkönen",
+        "Lewis Hamilton"
+      ],
+      "answer": 3,
+      "explanation": "Lewis Hamilton concluse il mondiale piloti 2017 con 363 punti validi per il titolo, davanti a Sebastian Vettel (317). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2017/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 2018,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2018?",
+      "options": [
+        "Kimi Räikkönen",
+        "Max Verstappen",
+        "Lewis Hamilton",
+        "Sebastian Vettel"
+      ],
+      "answer": 2,
+      "explanation": "Lewis Hamilton concluse il mondiale piloti 2018 con 408 punti validi per il titolo, davanti a Sebastian Vettel (320). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2018/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
       "id": 79,
       "type": "boolean",
       "question": "La FIA ha introdotto il dispositivo di protezione dell'abitacolo 'halo' in F1 a partire dal 2018.",
       "answer": 1,
-      "explanation": "L'halo è stato reso obbligatorio dalla stagione 2018 in poi."
+      "explanation": "L'halo è stato reso obbligatorio dalla stagione 2018 in poi.",
+      "sources": [
+        "https://www.fia.com/news/f1-strategy-group-meeting-fia-confirms-halo-system-use-2018-fia-formula-one-world-championship"
+      ]
     },
     {
-      "id": 80,
+      "id": 198,
       "type": "multiple",
-      "question": "Quale pilota ha detto notoriamente \"Leave me alone, I know what I’m doing\" (Lasciami in pace, so cosa sto facendo) al suo ingegnere durante una trasmissione di gara?",
+      "question": "Da quale posizione in griglia Hamilton vinse il GP di Germania 2018 a Hockenheim?",
+      "options": [
+        "Decimo",
+        "Ventesimo",
+        "Quattordicesimo",
+        "Settimo"
+      ],
+      "answer": 2,
+      "explanation": "Hamilton rimontò dopo un problema idraulico in qualifica. Vettel, partito dalla pole, uscì di pista mentre era in testa in una gara condizionata dalla pioggia.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/miracle-german-gp-win-a-dream-for-hamilton.6TkJ2DMU5GiuyU8CU8AIAe"
+      ]
+    },
+    {
+      "id": 2019,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2019?",
+      "options": [
+        "Charles Leclerc",
+        "Lewis Hamilton",
+        "Valtteri Bottas",
+        "Max Verstappen"
+      ],
+      "answer": 1,
+      "explanation": "Lewis Hamilton concluse il mondiale piloti 2019 con 413 punti validi per il titolo, davanti a Valtteri Bottas (326). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2019/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 2020,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2020?",
       "options": [
         "Lewis Hamilton",
+        "Valtteri Bottas",
         "Max Verstappen",
-        "Sebastian Vettel",
-        "Michael Schumacher"
+        "Sergio Perez"
+      ],
+      "answer": 0,
+      "explanation": "Lewis Hamilton concluse il mondiale piloti 2020 con 347 punti validi per il titolo, davanti a Valtteri Bottas (223). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2020/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 154,
+      "type": "multiple",
+      "question": "Chi vinse con AlphaTauri il GP d’Italia 2020 davanti a Carlos Sainz?",
+      "options": [
+        "Lance Stroll",
+        "Sergio Pérez",
+        "Pierre Gasly",
+        "Daniil Kvyat"
+      ],
+      "answer": 2,
+      "explanation": "Gasly portò l’AlphaTauri-Honda al successo a Monza. Sainz su McLaren arrivò secondo a soli 0,415 secondi.",
+      "sources": [
+        "https://www.formula1.com/en/results/2020/races/1052/italian/race-result"
+      ]
+    },
+    {
+      "id": 199,
+      "type": "multiple",
+      "question": "Che cosa variava il sistema DAS della Mercedes W11 del 2020 quando il pilota spostava longitudinalmente il volante?",
+      "options": [
+        "La distanza fra i due assi",
+        "La convergenza delle ruote anteriori",
+        "L’inclinazione dell’ala posteriore",
+        "Il rapporto finale del cambio"
       ],
       "answer": 1,
-      "explanation": "Max Verstappen lo disse durante il Gran Premio dell'Azerbaigian 2018."
+      "explanation": "Il Dual Axis Steering aggiungeva un movimento avanti-indietro del volante per variare l’allineamento delle ruote anteriori. Era distinto dalla normale rotazione usata per sterzare.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/das-explained-what-we-know-so-far-about-mercedes-trick-new-steering-system.4vgDQ6cc20xUfhdZGT0ejB",
+        "https://www.fia.com/sites/default/files/decision-document/2020%20Austrian%20Grand%20Prix%20-%20Corrected%20Decision%20-%20Protest%20-%20Car%2077.pdf"
+      ]
     },
     {
-      "id": 81,
+      "id": 200,
       "type": "multiple",
-      "question": "Quale team utilizza un logo 'Toro da Corsa' rosso e bianco e ha sede a Milton Keynes?",
+      "question": "Chi vinse il GP di Sakhir 2020 dopo essere precipitato in ultima posizione nel primo giro?",
       "options": [
-        "Red Bull Racing",
-        "Toro Rosso/AlphaTauri",
-        "Williams",
-        "McLaren"
+        "Sergio Pérez",
+        "Esteban Ocon",
+        "Lance Stroll",
+        "George Russell"
       ],
       "answer": 0,
-      "explanation": "La Red Bull Racing ha sede a Milton Keynes e utilizza il logo del toro da corsa."
+      "explanation": "Pérez rimontò con Racing Point dopo il contatto iniziale e conquistò la prima vittoria mondiale. Si corse sul tracciato esterno di Sakhir, diverso dal percorso del GP del Bahrain.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/sergio-perez-takes-sensational-maiden-win-in-sakhir-gp-as-tyre-issues-ruin.2TBf7rg5wpgELNALXJLRHV"
+      ]
     },
     {
-      "id": 82,
-      "type": "boolean",
-      "question": "La prima team principal donna in F1 è apparsa negli anni 2020.",
-      "answer": 0,
-      "explanation": "Ci sono state donne in ruoli dirigenziali senior nei team prima degli anni 2020 (sebbene nessuna ancora come team principal a pieno titolo)."
-    },
-    {
-      "id": 83,
+      "id": 2021,
       "type": "multiple",
-      "question": "Quale pilota ha vinto il Campionato del Mondo 2012 con solo 4 vittorie (il totale di vittorie più basso per un campione dal 1984)?",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2021?",
       "options": [
-        "Sebastian Vettel",
-        "Fernando Alonso",
-        "Jenson Button",
-        "Kimi Räikkönen"
-      ],
-      "answer": 0,
-      "explanation": "Sebastian Vettel vinse il titolo 2012 con solo 5 vittorie (non 4); errore mio. Correggiamo: Il fatto corretto è che vinse con solo 5 vittorie, quindi la formulazione della domanda è leggermente errata. Ma sì, Vettel nel 2012."
-    },
-    {
-      "id": 84,
-      "type": "multiple",
-      "question": "Quale circuito ospita il Gran Premio dell'Arabia Saudita (nel 2023)?",
-      "options": [
-        "Jeddah Corniche Circuit",
-        "Yas Marina Circuit",
-        "Bahrain International Circuit",
-        "Losail International Circuit"
-      ],
-      "answer": 0,
-      "explanation": "Il Gran Premio dell'Arabia Saudita si tiene sul Jeddah Corniche Circuit."
-    },
-    {
-      "id": 85,
-      "type": "boolean",
-      "question": "I caschi dei piloti devono superare un crash test (drop test) approvato dalla FIA prima di ogni weekend di gara.",
-      "answer": 1,
-      "explanation": "I caschi devono soddisfare gli standard FIA, inclusi i crash test (drop test)."
-    },
-    {
-      "id": 86,
-      "type": "multiple",
-      "question": "Quale team ha vinto il suo primo Campionato Costruttori Mondiale nel 2010?",
-      "options": [
-        "Red Bull Racing",
-        "Mercedes",
-        "Lotus",
-        "Force India"
-      ],
-      "answer": 0,
-      "explanation": "La Red Bull si assicurò il titolo Costruttori per la prima volta nel 2010."
-    },
-    {
-      "id": 87,
-      "type": "multiple",
-      "question": "Quale pilota detiene il record per il maggior numero di pole position in una singola stagione (nel 2023)?",
-      "options": [
-        "Sebastian Vettel",
         "Lewis Hamilton",
-        "Michael Schumacher",
-        "Ayrton Senna"
-      ],
-      "answer": 0,
-      "explanation": "Sebastian Vettel si assicurò 15 pole position nel 2011 – il record."
-    },
-    {
-      "id": 88,
-      "type": "boolean",
-      "question": "Le partenze delle gare in F1 sono sempre partenze da fermo (piloti fermi sulla griglia).",
-      "answer": 0,
-      "explanation": "La F1 ha utilizzato partenze lanciate (rolling start) in rare circostanze (ad es. partenze accorciate dietro safety car)."
-    },
-    {
-      "id": 89,
-      "type": "multiple",
-      "question": "Quale fornitore di motori è uscito dalla F1 alla fine della stagione 2023?",
-      "options": [
-        "Honda",
-        "Renault",
-        "Ferrari",
-        "Mercedes"
-      ],
-      "answer": 0,
-      "explanation": "Honda si è ritirata ufficialmente dalla fornitura di motori F1 dopo la stagione 2023."
-    },
-    {
-      "id": 90,
-      "type": "multiple",
-      "question": "Quale pilota ha il soprannome 'Iceman'?",
-      "options": [
-        "Kimi Räikkönen",
-        "Sebastian Vettel",
-        "Mika Häkkinen",
-        "Valtteri Bottas"
-      ],
-      "answer": 0,
-      "explanation": "Kimi Räikkönen è ampiamente conosciuto come 'L'Iceman'."
-    },
-    {
-      "id": 91,
-      "type": "boolean",
-      "question": "La velocità massima mai registrata in una gara di F1 supera i 400 km/h.",
-      "answer": 1,
-      "explanation": "La velocità ufficiale più alta in gara in F1 è appena sotto i 400 km/h."
-    },
-    {
-      "id": 92,
-      "type": "multiple",
-      "question": "Quale Gran Premio si tiene sul Circuit de Barcelona-Catalunya?",
-      "options": [
-        "Gran Premio di Spagna",
-        "Gran Premio d'Italia",
-        "Gran Premio di Francia",
-        "Gran Premio del Portogallo"
-      ],
-      "answer": 0,
-      "explanation": "Il Gran Premio di Spagna si tiene sul circuito di Barcellona."
-    },
-    {
-      "id": 93,
-      "type": "multiple",
-      "question": "Quale pilota è diventato il primo a vincere 80 gare di F1?",
-      "options": [
-        "Michael Schumacher",
-        "Lewis Hamilton",
-        "Sebastian Vettel",
-        "Ayrton Senna"
-      ],
-      "answer": 1,
-      "explanation": "Lewis Hamilton ha superato le 80 vittorie nella sua carriera."
-    },
-    {
-      "id": 94,
-      "type": "boolean",
-      "question": "Le penalità in griglia per il superamento dell'allocazione dei motori significano che il pilota è squalificato dalla gara.",
-      "answer": 0,
-      "explanation": "Di solito comportano una retrocessione in griglia, non la squalifica."
-    },
-    {
-      "id": 95,
-      "type": "multiple",
-      "question": "Quale pilota ha registrato il maggior numero di podi in una singola stagione (nel 2023)?",
-      "options": [
-        "Michael Schumacher",
-        "Sebastian Vettel",
-        "Lewis Hamilton",
+        "Valtteri Bottas",
+        "Sergio Perez",
         "Max Verstappen"
       ],
       "answer": 3,
-      "explanation": "Nel 2023 Max Verstappen ha ottenuto 19 podi in una stagione da 23 gare."
-    },
-    {
-      "id": 96,
-      "type": "multiple",
-      "question": "Quale team utilizza il prefisso del numero di telaio 'AMR'?",
-      "options": [
-        "Aston Martin",
-        "Alpine",
-        "AlphaTauri",
-        "Williams"
-      ],
-      "answer": 0,
-      "explanation": "I telai dell'Aston Martin sono stati etichettati AMR negli ultimi anni."
+      "explanation": "Max Verstappen concluse il mondiale piloti 2021 con 395,5 punti validi per il titolo, davanti a Lewis Hamilton (387,5). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2021/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
       "id": 97,
-      "type": "boolean",
-      "question": "In F1, il 'budget cap' (tetto di spesa) è stato introdotto a partire dalla stagione 2021.",
-      "answer": 1,
-      "explanation": "Il budget cap è stato introdotto per il 2021 per migliorare la competitività."
-    },
-    {
-      "id": 98,
       "type": "multiple",
-      "question": "Quale pilota ha vinto il Campionato del Mondo 1998 con la McLaren?",
+      "question": "Quale novità regolamentare entrò in vigore nel 2021 per limitare alcune spese delle squadre F1?",
       "options": [
-        "Mika Häkkinen",
-        "David Coulthard",
-        "Michael Schumacher",
-        "Jacques Villeneuve"
+        "Un tetto agli stipendi di tutti i piloti",
+        "Un limite al prezzo dei biglietti dei GP",
+        "L’obbligo di usare un telaio identico per tutti",
+        "Il primo tetto ai costi regolato dalla FIA"
       ],
-      "answer": 0,
-      "explanation": "Mika Häkkinen vinse nel 1998 e 1999 per la McLaren."
+      "answer": 3,
+      "explanation": "Il cost cap aveva una base di 145 milioni di dollari nel 2021, con adeguamenti previsti. Non comprendeva ogni spesa: per esempio gli stipendi dei piloti erano esclusi.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/aero-tweaks-new-tyres-and-the-cost-cap-the-2021-f1-rules-and-regulation.r1cq36aI6bvzMeZtiFru3"
+      ]
     },
     {
-      "id": 99,
+      "id": 201,
       "type": "multiple",
-      "question": "Quale circuito si trova nella città di Silverstone?",
+      "question": "Quale circostanza rese particolare il GP del Belgio 2021, concluso con punti dimezzati?",
       "options": [
-        "Silverstone Circuit",
-        "Brands Hatch",
-        "Donington Park",
-        "Goodwood Circuit"
+        "La gara fu divisa in due Sprint a punti pieni",
+        "Tutti i sorpassi furono cancellati per un errore di cronometraggio",
+        "Corsero soltanto sei vetture per un problema di gomme",
+        "Si percorsero soltanto pochi giri dietro la Safety Car a causa della pioggia"
       ],
-      "answer": 0,
-      "explanation": "Il Silverstone Circuit ospita il Gran Premio di Gran Bretagna."
+      "answer": 3,
+      "explanation": "La pioggia impedì un normale svolgimento a Spa. La breve procedura dietro la Safety Car bastò per assegnare metà punti secondo le regole allora in vigore.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/2021-belgian-grand-prix-report.4AqGhiKQfFaqr7KZjyDjPZ"
+      ]
     },
     {
-      "id": 100,
-      "type": "boolean",
-      "question": "La prima volta che le auto F1 hanno utilizzato motori ibridi è stato nel 2014.",
-      "answer": 1,
-      "explanation": "L'era turbo-ibrida è iniziata nel 2014 con la power unit V6 turbo-ibrida."
-    },
-    {
-      "id": 101,
+      "id": 202,
       "type": "multiple",
-      "question": "Quale pilota deteneva il record per il maggior numero di vittorie in una stagione fino al 2013 (prima di essere battuto in seguito)?",
+      "question": "Quale coppia firmò la doppietta McLaren nel GP d’Italia 2021 a Monza?",
       "options": [
-        "Sebastian Vettel",
-        "Michael Schumacher",
-        "Nigel Mansell",
+        "Daniel Ricciardo e Oscar Piastri",
+        "Jenson Button e Fernando Alonso",
+        "Daniel Ricciardo e Lando Norris",
+        "Lando Norris e Carlos Sainz"
+      ],
+      "answer": 2,
+      "explanation": "Ricciardo vinse davanti a Norris. McLaren ritrovò una vittoria che mancava dal Brasile 2012 e una doppietta che mancava dal 2010.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/ricciardo-leads-stunning-mclaren-1-2-at-monza-after-verstappen-and-hamilton.2BH4g9dpznux3HTK3SXj9B",
+        "https://www.fia.com/news/f1-ricciardo-heads-mclaren-one-two-monza-title-contenders-exit-collision"
+      ]
+    },
+    {
+      "id": 2022,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2022?",
+      "options": [
+        "Sergio Perez",
+        "George Russell",
+        "Max Verstappen",
+        "Charles Leclerc"
+      ],
+      "answer": 2,
+      "explanation": "Max Verstappen concluse il mondiale piloti 2022 con 454 punti validi per il titolo, davanti a Charles Leclerc (308). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2022/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
+    },
+    {
+      "id": 203,
+      "type": "multiple",
+      "question": "Chi ottenne con Haas il miglior tempo nelle qualifiche del venerdì a San Paolo nel 2022, guadagnando la partenza davanti a tutti nella Sprint?",
+      "options": [
+        "Romain Grosjean",
+        "Kevin Magnussen",
+        "Mick Schumacher",
+        "Nico Hülkenberg"
+      ],
+      "answer": 1,
+      "explanation": "Magnussen e Haas conquistarono la loro prima pole. Quel venerdì stabiliva la griglia della Sprint; il risultato della Sprint avrebbe determinato la griglia del GP domenicale.",
+      "sources": [
+        "https://www.haasf1team.com/news/kevin-magnussen-lands-maiden-formula-1-pole-position"
+      ]
+    },
+    {
+      "id": 2023,
+      "type": "multiple",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2023?",
+      "options": [
+        "Fernando Alonso",
+        "Max Verstappen",
+        "Sergio Perez",
         "Lewis Hamilton"
       ],
-      "answer": 0,
-      "explanation": "Sebastian Vettel deteneva il record con 13 vittorie nel 2013."
+      "answer": 1,
+      "explanation": "Max Verstappen concluse il mondiale piloti 2023 con 575 punti validi per il titolo, davanti a Sergio Perez (285). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2023/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
-      "id": 102,
+      "id": 22,
       "type": "multiple",
-      "question": "Quale team era precedentemente noto come Toleman e alla fine è diventato Alpine F1 Team?",
+      "question": "Chi vinse il GP di Singapore 2023, unica vittoria stagionale di una squadra diversa da Red Bull?",
       "options": [
-        "Alpine F1 Team",
-        "Haas",
-        "Renault",
-        "Toro Rosso"
+        "Lando Norris",
+        "Lewis Hamilton",
+        "Carlos Sainz",
+        "Charles Leclerc"
       ],
-      "answer": 0,
-      "explanation": "L'Alpine F1 Team affonda le sue radici nella Toleman attraverso molteplici trasformazioni."
+      "answer": 2,
+      "explanation": "Sainz vinse con Ferrari davanti a Norris. Singapore fu l’unica eccezione al dominio Red Bull nei ventidue GP del mondiale 2023.",
+      "sources": [
+        "https://www.youtube.com/watch?v=XoySvvcugeM"
+      ]
     },
     {
-      "id": 103,
-      "type": "boolean",
-      "question": "Un weekend di Gran Premio consiste sempre in tre sessioni di prove libere, una qualifica e una gara.",
-      "answer": 0,
-      "explanation": "Dal 2021 alcuni weekend utilizzano formati sprint; a volte si tengono solo due sessioni di prove libere."
-    },
-    {
-      "id": 104,
+      "id": 2024,
       "type": "multiple",
-      "question": "Quale pilota ha vinto il Campionato del Mondo 2021?",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2024?",
       "options": [
         "Max Verstappen",
-        "Lewis Hamilton",
-        "Sergio Pérez",
-        "Valtteri Bottas"
+        "Lando Norris",
+        "Charles Leclerc",
+        "Oscar Piastri"
       ],
       "answer": 0,
-      "explanation": "Max Verstappen ha conquistato il suo primo titolo nel 2021."
+      "explanation": "Max Verstappen concluse il mondiale piloti 2024 con 437 punti validi per il titolo, davanti a Lando Norris (374). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2024/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
-      "id": 105,
+      "id": 204,
       "type": "multiple",
-      "question": "Quale circuito nel calendario F1 nel 2023 si percorre in senso antiorario?",
+      "question": "Chi vinse per la prima volta il proprio GP di casa a Monaco nel 2024?",
       "options": [
-        "Interlagos",
-        "Monaco",
-        "Spa-Francorchamps",
-        "Suzuka"
+        "Charles Leclerc",
+        "Oscar Piastri",
+        "Carlos Sainz",
+        "Lando Norris"
       ],
       "answer": 0,
-      "explanation": "Interlagos in Brasile si percorre in senso antiorario."
+      "explanation": "Leclerc vinse con Ferrari davanti a Piastri e Sainz. Dopo le occasioni sfumate nelle edizioni precedenti, conquistò finalmente il GP delle strade in cui era cresciuto.",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/leclerc-clinches-long-awaited-home-win-in-monaco-ahead-of-piastri-and-sainz.4EmeQeb2P27aS8yGIVMOEO"
+      ]
     },
     {
-      "id": 106,
-      "type": "boolean",
-      "question": "La FIA ha permesso auto 'halo-clear' (senza halo) in alcune gare per motivi storici.",
-      "answer": 0,
-      "explanation": "Tutte le attuali auto F1 devono avere l'halo o un equivalente approvato; nessuna eccezione per gare storiche."
-    },
-    {
-      "id": 107,
+      "id": 2025,
       "type": "multiple",
-      "question": "Quale pilota ha vinto tre Campionati del Mondo consecutivi dal 2000 al 2002?",
+      "question": "Chi vinse il campionato mondiale piloti di Formula 1 nella stagione 2025?",
       "options": [
-        "Michael Schumacher",
-        "Sebastian Vettel",
-        "Lewis Hamilton",
-        "Alain Prost"
+        "Max Verstappen",
+        "Oscar Piastri",
+        "George Russell",
+        "Lando Norris"
       ],
-      "answer": 0,
-      "explanation": "Michael Schumacher vinse i titoli nel 2000, 2001 e 2002."
+      "answer": 3,
+      "explanation": "Lando Norris concluse il mondiale piloti 2025 con 423 punti validi per il titolo, davanti a Max Verstappen (421). Si tratta dei punti conteggiati secondo il regolamento di quella stagione.",
+      "sources": [
+        "https://www.formula1.com/en/results/2025/drivers",
+        "https://it.wikipedia.org/wiki/Campionato_mondiale_piloti_di_Formula_1"
+      ]
     },
     {
-      "id": 108,
+      "id": 2026,
       "type": "multiple",
-      "question": "Il GP di quale paese si tiene sul circuito di Monza?",
+      "question": "Chi ha conquistato il campionato mondiale piloti di Formula 1 della stagione 2026?",
       "options": [
-        "Italia",
-        "Spagna",
-        "Germania",
-        "Austria"
-      ],
-      "answer": 0,
-      "explanation": "Monza ospita il Gran Premio d'Italia."
-    },
-    {
-      "id": 109,
-      "type": "boolean",
-      "question": "Il numero di gara 1 è sempre riservato al Campione del Mondo in carica in F1.",
-      "answer": 0,
-      "explanation": "Dal 2014 i piloti scelgono i numeri; il campione può scegliere di usare l'1 ma non è obbligato."
-    },
-    {
-      "id": 110,
-      "type": "multiple",
-      "question": "Con quale team il pilota Sebastian Vettel ha vinto i suoi quattro titoli consecutivi dal 2010 al 2013?",
-      "options": [
-        "Red Bull Racing",
-        "Ferrari",
-        "McLaren",
-        "Williams"
-      ],
-      "answer": 0,
-      "explanation": "Sebastian Vettel vinse i quattro titoli con la Red Bull dal 2010 al 2013."
-    },
-    {
-      "id": 111,
-      "type": "multiple",
-      "question": "Quale pilota vinse il Campionato del Mondo 1967 guidando per la Lotus?",
-      "options": [
-        "Jim Clark",
-        "Jackie Stewart",
-        "Graham Hill",
-        "Denny Hulme"
-      ],
-      "answer": 0,
-      "explanation": "Jim Clark vinse il suo secondo titolo nel 1967 per la Lotus-Ford."
-    },
-    {
-      "id": 112,
-      "type": "boolean",
-      "question": "Le auto di Formula 1 devono completare almeno il 90% della distanza di gara per essere classificate.",
-      "answer": 1,
-      "explanation": "I piloti devono completare il 90% della distanza del vincitore per essere classificati."
-    },
-    {
-      "id": 113,
-      "type": "multiple",
-      "question": "Quale pilota detiene il maggior numero di vittorie al Gran Premio di Gran Bretagna (nel 2023)?",
-      "options": [
-        "Jim Clark",
-        "Lewis Hamilton",
-        "David Coulthard",
-        "Michael Schumacher"
-      ],
-      "answer": 1,
-      "explanation": "Lewis Hamilton ha il maggior numero di vittorie al GP di Gran Bretagna."
-    },
-    {
-      "id": 114,
-      "type": "multiple",
-      "question": "Quale team è stato il primo a utilizzare un motore turbo-compresso in F1?",
-      "options": [
-        "Renault",
-        "Ferrari",
-        "BMW",
-        "McLaren"
-      ],
-      "answer": 0,
-      "explanation": "La Renault introdusse la prima auto F1 turbo nel 1977."
-    },
-    {
-      "id": 115,
-      "type": "boolean",
-      "question": "Un pilota può guadagnare un punto per il giro più veloce anche se finisce 11° o peggio.",
-      "answer": 0,
-      "explanation": "Per guadagnare il punto del giro più veloce, il pilota deve finire tra i primi dieci."
-    },
-    {
-      "id": 116,
-      "type": "multiple",
-      "question": "Quale pilota ha vinto il Campionato del Mondo 2010 guidando per la Red Bull?",
-      "options": [
-        "Sebastian Vettel",
-        "Mark Webber",
-        "Fernando Alonso",
+        "Lando Norris",
+        "George Russell",
+        "Kimi Antonelli",
         "Lewis Hamilton"
       ],
-      "answer": 0,
-      "explanation": "Sebastian Vettel vinse il suo primo titolo nel 2010 con la Red Bull."
-    },
-    {
-      "id": 117,
-      "type": "open",
-      "question": "Qual'è il pilota più forte di tutti i tempi",
-      "explanation": "Ayrton Senna"
+      "answer": 2,
+      "explanation": "Kimi Antonelli ha conquistato il titolo con Mercedes arrivando terzo nel GP di Città del Messico del 1º novembre 2026. FIA e F1 lo confermano campione: non è un pronostico sulla stagione ancora in corso.",
+      "sources": [
+        "https://www.fia.com/news/f1-antonelli-crowned-f1s-youngest-world-champion-verstappen-wins-mexico-city",
+        "https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-city-grand-prix.xpMMeef0KmRURs9IDs3LH"
+      ]
     }
   ]
 }
