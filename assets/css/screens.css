@@ -78,7 +78,9 @@
     align-items: center;
     justify-content: space-between;
     padding: 0 32px;
-    height: 64px;
+    min-height: 64px;
+    flex-wrap: wrap;
+    padding-block: 10px;
     background: rgba(248, 250, 252, 0.85);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
@@ -114,7 +116,12 @@
     gap: 8px;
     padding: 10px 18px;
     font-size: 0.9rem;
-    height: 40px;
+    min-height: 44px;
+    white-space: nowrap;
+}
+
+.app-name-short {
+    display: none;
 }
 
 .navbar-btn-icon {
@@ -994,8 +1001,9 @@
 /* Home screen mobile: tighter navbar, stacked grid */
 @media (max-width: 600px) {
     .home-navbar {
-        padding: 0 16px;
-        height: 56px;
+        padding: 8px 16px;
+        min-height: 60px;
+        gap: 8px 16px;
     }
 
     .navbar-btn-label {
@@ -1004,7 +1012,7 @@
 
     .navbar-action-btn {
         padding: 8px 12px;
-        height: 36px;
+        min-height: 44px;
         min-width: 36px;
         justify-content: center;
     }
@@ -1147,7 +1155,8 @@
     /* --- Inner Screens Mobile --- */
     .inner-navbar {
         padding: 0 16px;
-        height: 56px;
+        min-height: 60px;
+        height: auto;
     }
 
     .inner-navbar .navbar-btn-label {
@@ -1162,7 +1171,7 @@
 
     .inner-navbar .navbar-action-btn {
         padding: 0;
-        width: 40px;
+        width: 44px;
         justify-content: center;
         border-radius: 50%;
     }
@@ -1636,4 +1645,21 @@
         filter: brightness(1.05);
         box-shadow: none;
     }
+}
+/* Measured full brand + actions + gap + padding need about 552px.
+   Keep a little room for font rendering differences at the transition. */
+@media (max-width: 560px) {
+    .app-name-full { display: none; }
+    .app-name-short { display: inline; }
+}
+
+/* Let the action group move together to a second row at narrow widths. */
+.home-navbar-actions {
+    flex-wrap: wrap;
+    max-width: 100%;
+}
+
+.inner-navbar .btn-icon-back {
+    min-width: 44px;
+    min-height: 44px;
 }
