@@ -1,6 +1,6 @@
 # Active Recall Hub
 
-A dynamic and interactive multi-quiz web application for active recall learning. It hosts multiple quizzes across diverse topics and categories within a single platform, featuring customizable question sets, stopwatch and timer modes, instant vs. final correction feedback, a desktop quiz grill navigation sidebar, keyboard shortcuts, and detailed post-quiz answer reviews.
+A dynamic and interactive multi-quiz web application for active recall learning. It hosts multiple quizzes across diverse topics and categories within a single platform, featuring customizable question sets, stopwatch and timer modes, instant vs. final correction feedback, a desktop quiz grill navigation sidebar, keyboard shortcuts, and detailed post-quiz answer reviews, a mixed-catalog Shuffle mode, and a Quiz Workshop for editing and exporting quizzes.
 
 ## How the App Works
 
@@ -9,6 +9,14 @@ The application loads subject data dynamically from JSON files located in the `d
 2. **Dynamic Metadata**: For each quiz, the app fetches the JSON file and extracts metadata (name, category, icon, color) directly from the file's content.
 3. **Home Screen**: Quizzes are automatically grouped by the `category` field defined in their metadata.
 4. **Configuration & Mode**: Users can select question count (which defaults automatically to the total maximum available), time modes, and correction modes before starting.
+
+## Shuffle
+
+Use **Shuffle** in the dedicated banner above the Home categories to practice across the catalog. It opens the usual setup screen: choose the number of questions, time mode and correction mode, then start.
+
+Each session randomly samples individual questions from all successfully loaded catalog quizzes. Sampling is without replacement within a session; it is not balanced by subject, so larger datasets have more weight. Shuffle always samples randomly, even if the ordinary **Shuffle Questions** toggle is off. Each question displays its source quiz name, and results and review use the same flow as a regular quiz.
+
+The Home screen already downloads the catalog datasets to discover their metadata and counts. Shuffle reuses that in-memory cache without additional requests, creates an independent mixed pool when opened, and selects the requested count when starting. Local file uploads and unsaved Workshop quizzes are not automatically included. The mixed pool uses fresh unique IDs and preserves the original quiz ID, quiz name and question ID in `origin`; these additional fields survive Workshop export.
 
 ## Time Modes
 

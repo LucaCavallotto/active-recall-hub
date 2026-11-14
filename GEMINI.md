@@ -1,11 +1,12 @@
 # Project Overview
 
-**Active Recall Hub** is a high-performance, dynamic quiz application built with vanilla JavaScript. It offers a premium, interactive experience for testing knowledge across various subjects without the overhead of heavy frameworks. The app features real-time feedback, multiple timing modes (Stopwatch/Timer), an interactive **Review Mode** with open-ended self-assessment, a resizable desktop **Quiz Grill**, and a specialized **Quiz Workshop** for seamless content creation and validation.
+**Active Recall Hub** is a high-performance, dynamic quiz application built with vanilla JavaScript. It offers a premium, interactive experience for testing knowledge across various subjects without the overhead of heavy frameworks. The app features real-time feedback, multiple timing modes (Stopwatch/Timer), an interactive **Review Mode** with open-ended self-assessment, a resizable desktop **Quiz Grill**, and a specialized **Quiz Workshop** for seamless content creation and validation. A dedicated **Shuffle** banner offers practice across the loaded catalog.
 
 ---
 
 # Key Features
 
+- **Catalog & Shuffle**: Metadata-driven category shelves and a separate Home banner for mixed practice. Shuffle opens the standard setup, samples individual questions across all successfully loaded catalog quizzes, and displays their source names.
 - **Multiple Question Types**: Single Choice (`multiple`), Multiple Choice (`multiselect`), True/False (`boolean`), Matching Pairs (`match`), and Open-Ended (`open`).
 - **Flexible Modes**:
   - **Correction Modes**: *Instant* (immediate feedback & explanations) vs. *Final* (changeable answers, deferred scoring).
@@ -14,7 +15,7 @@
 - **Finish Confirmation Modal**: Smart submission alert with dynamic unanswered question counter (`#modalUnansweredWarning`) tailored for light & dark modes.
 - **Open-Ended Self-Assessment**: Integrated self-grading UI (**Incorrect** `✗` on left, **Correct** `✓` on right) active during Review Mode in *Final* correction mode.
 - **Review Mode & Score Syncing**: Real-time review progress tracking (`x / N`), hidden clock during review, and automatic score/stat recalculation on review exit.
-- **Quiz Workshop**: Built-in content editor and validator for creating, testing, and reordering quiz JSON files.
+- **Quiz Workshop**: Built-in text/JSON editor and validator for all five question types. Supports lossless imports, metadata and extra fields, visual preview, Play, Copy and Save. Imported IDs are preserved; reordering is explicit.
 
 ---
 
@@ -34,9 +35,10 @@
 # Workflow & Rules
 
 ### Commands & Development
-- **Local Dev**: Run via any local HTTP server (e.g., `live-server`, `python -m http.server`, or VS Code Live Server extension).
+- **Local Dev**: Run `python3 -m http.server 8000` and open `http://localhost:8000`. No build or package installation is required.
+- **Validation**: Run `node --test tests/workshop.test.mjs` with Node 22+. The suite checks production parsing, README examples, all catalog datasets, invalid inputs and lossless round trips.
 - **Deployment**: Static hosting (GitHub Pages). No build step required.
-- **Data Updates**: Add JSON quiz files to `/data/` and update `data/quizzes.json` manifest.
+- **Data Updates**: Add JSON quiz files to `/data/` and update `data/quizzes.json`. Prefer `{metadata, questions}` with an ID matching the filename, name, icon, color, bg, language (`IT` or `EN`) and category. Use supported types only and unique non-negative integer question IDs. Preserve explanations, sources and additional metadata. See README for the complete schema and Workshop syntax.
 
 ### Coding standards
 - **Patterns**:
@@ -45,11 +47,12 @@
     - **Global Mapping**: Explicitly bind class methods to the `window` object via `bindGlobalEvents()` for access from the HTML.
 - **Naming**: Use `camelCase` for JavaScript variables/functions and `kebab-case` for CSS classes.
 - **State Management**: Access all session-specific data via `this.state` within the class instance.
-- **Performance**: Use `async/await` for all IO operations (fetching JSON, file system access).
+- **Performance**: Use `async/await` for IO. Home already fetches full catalog files; `QuizApp.catalogQuestions` caches them for Shuffle. Do not refetch the catalog when starting mixed practice.
 
 ### Documentation & Commits
 - **Commits**: Concise, imperative, and descriptive (e.g., `feat: add open-ended question type`).
 - **Comments**: Focus on the *why*, not the *how*. Preserve existing JSDoc-style documentation.
+- **Context Guides**: Keep CLAUDE.md and GEMINI.md identical. Describe current behavior rather than a change log. Preserve unrelated working-tree changes and stage only task-related files.
 
 ---
 
@@ -74,8 +77,8 @@ The project uses **pure CSS variables** defined in `variables.css` for theme con
 /
 ├── index.html              # Main application shell (multi-screen container)
 ├── README.md               # User-facing documentation
-├── GEMINI.md               # AI collaborator context guide [THIS FILE]
-├── CLAUDE.md               # Claude collaborator context guide
+├── GEMINI.md               # AI collaborator context guide (identical to CLAUDE.md)
+├── CLAUDE.md               # AI collaborator context guide (identical to GEMINI.md)
 ├── data/
 │   ├── quizzes.json        # Discovery manifest
 │   └── [id].json           # Self-describing quiz data (metadata + questions)
@@ -89,7 +92,8 @@ The project uses **pure CSS variables** defined in `variables.css` for theme con
     │       ├── ui.js       # DOM manipulation & screen management
     │       ├── events.js   # Event listeners & global bindings
     │       ├── dataLoader.js # Fetching & parsing logic
-    │       └── utils.js    # Helper functions
+    │       ├── workshopFormat.js # Shared schema validation and lossless text parsing
+│       └── utils.js    # Helper functions
     └── css/                # Styling layer (Design System)
         ├── variables.css   # Single source of truth for design tokens
         ├── layout.css      # Core grid and container definitions
@@ -105,6 +109,8 @@ The project uses **pure CSS variables** defined in `variables.css` for theme con
 
 - **Navigation Protection**: The `beforeunload` listener prevents data loss during active quizzes or unsaved workshop sessions.
 - **Dynamic Discovery**: Quizzes are self-describing; the app reads `metadata` directly from quiz JSONs, allowing for zero-code subject additions.
+- **Shuffle Sampling**: `startShuffle()` clones cached catalog questions and removes cached option order. Fresh IDs avoid collisions; `origin` retains quiz ID, quiz name and original question ID. Sampling occurs in `startQuiz()` and remains random even with the ordinary shuffle toggle off. Larger datasets contribute proportionally more questions; local uploads and unsaved Workshop content are excluded.
+- **Workshop Preservation**: Keep explicit IDs, metadata and extra question fields through edit/export/reload. Validate all questions before Play or export; invalid edits must not export stale valid content.
 - **State Separation**: Isolating `allQuestions` (pool) from `questions` (current session) ensures sampling and shuffling don't mutate source data.
 - **Grill Resizing Specificity**: Controlling the Quiz Grill width via a CSS variable (`--grill-width`) prevents inline styles from overriding `.grill-hidden` collapse rules.
 - **Open-Ended Review Self-Evaluation**: In *Final Correction* mode, open questions defer self-assessment (`evaluating`) to Review Mode, allowing users to self-grade answers and update final scores upon exiting review.
