@@ -3,6 +3,25 @@
    ========================================= */
 
 /* --- Full Screen Containers --- */
+.shuffle-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 24px;
+    margin-bottom: 32px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: var(--bg-card);
+}
+.shuffle-banner h2 { margin: 0 0 8px; }
+.shuffle-banner p { margin: 0; color: var(--text-secondary); line-height: 1.5; }
+.shuffle-banner .btn { flex-shrink: 0; }
+.question-origin { color: var(--text-secondary); font-size: 0.8rem; margin-bottom: 8px; font-weight: 500; }
+@media (max-width: 600px) {
+    .shuffle-banner { align-items: stretch; flex-direction: column; gap: 16px; padding: 20px; }
+}
+
 #quizScreen {
     display: block;
     position: fixed;

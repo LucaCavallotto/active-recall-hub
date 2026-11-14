@@ -11,6 +11,7 @@ import { setupNavigationProtection, initGrillResizer, setupKeyboardSupport } fro
 class QuizApp {
     constructor() {
         this.state = getInitialAppState();
+        this.catalogQuestions = new Map();
         this.init();
     }
 
@@ -220,6 +221,7 @@ class QuizApp {
             const data = await fetchQuiz(fileId);
             if (data) {
                 const { metadata, questions } = parseQuizData(data, fileId);
+                this.catalogQuestions.set(fileId, { metadata, questions });
 
                 // Add to state if not already there
                 if (!this.state.subjects.find(s => s.id === metadata.id)) {
@@ -232,6 +234,8 @@ class QuizApp {
         }
 
         container.innerHTML = '';
+        const shuffleButton = document.getElementById('btn-shuffle');
+        if (shuffleButton) shuffleButton.disabled = this.catalogQuestions.size === 0;
 
         // Group subjects by category
         const categoryMap = {};
@@ -259,6 +263,28 @@ class QuizApp {
             section.appendChild(grid);
             container.appendChild(section);
         }
+    }
+
+    startShuffle() {
+        if (!this.catalogQuestions.size) return;
+        const questions = [];
+        for (const [fileId, quiz] of this.catalogQuestions) {
+            for (const original of quiz.questions) {
+                const question = structuredClone(original);
+                delete question._shuffledOptions;
+                question.origin = { quiz_id: fileId, quiz_name: quiz.metadata.name, question_id: original.id };
+                question.id = questions.length + 1;
+                questions.push(question);
+            }
+        }
+        this.state.currentSubject = { id: 'shuffle', name: 'Shuffle', icon: '🔀', language: 'EN', lang: 'EN', category: 'Mixed' };
+        this.state.allQuestions = questions;
+        this.state.questions = [...questions];
+        this.state.flaggedQuestions.clear();
+        document.getElementById(CONFIG.SELECTORS.SELECTED_SUBJECT_TITLE).textContent = 'Shuffle';
+        document.getElementById(CONFIG.SELECTORS.QUIZ_SUBJECT_TITLE).textContent = 'Shuffle';
+        this.setupSlider();
+        this.showScreen(CONFIG.SCREENS.COUNT);
     }
 
     async selectSubject(subjectId) {
@@ -520,7 +546,7 @@ class QuizApp {
             ? [...this.state.allQuestions]
             : [...this.state.questions];
 
-        const shuffled = this.state.shuffleQuestions ? shuffleArray(questionsToUse) : questionsToUse;
+        const shuffled = (this.state.shuffleQuestions || this.state.currentSubject?.id === 'shuffle') ? shuffleArray(questionsToUse) : questionsToUse;
         this.state.totalQuestions = Math.min(count, shuffled.length);
         this.state.questions = shuffled.slice(0, this.state.totalQuestions);
 
@@ -664,6 +690,12 @@ class QuizApp {
         }
 
         document.getElementById(CONFIG.SELECTORS.QUESTION_TEXT).innerHTML = qText;
+        if (question.origin) {
+            const origin = document.createElement('div');
+            origin.className = 'question-origin';
+            origin.textContent = question.origin.quiz_name;
+            document.getElementById(CONFIG.SELECTORS.QUESTION_TEXT).prepend(origin);
+        }
 
         this.renderOptions(question);
 

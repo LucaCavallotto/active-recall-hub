@@ -44,6 +44,15 @@
 
             <!-- Content Area -->
             <div class="home-content">
+                <section class="shuffle-banner" aria-labelledby="shuffle-title">
+                    <div>
+                        <h2 id="shuffle-title">Mix it up.</h2>
+                        <p>Questions from every quiz. Choose your count and explore something different.</p>
+                    </div>
+                    <button id="btn-shuffle" class="btn btn-primary" onclick="quizApp.startShuffle()" disabled>
+                        <span aria-hidden="true">🔀</span> Shuffle
+                    </button>
+                </section>
                 <div id="subjectContainer"></div>
             </div>
         </div>
