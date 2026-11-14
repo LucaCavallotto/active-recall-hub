@@ -1,0 +1,2397 @@
+{
+  "metadata": {
+    "id": "james-bond",
+    "name": "James Bond",
+    "icon": "🍸",
+    "color": "#a16207",
+    "bg": "#fef9c3",
+    "language": "IT",
+    "category": "Hobbies",
+    "verified_on": "2026-11-14",
+    "scope": "100 domande con spoiler sui 25 film EON usciti dal 1962 al 2021: quattro per film. Tutti i sei interpreti. Escluse le produzioni non EON; i confronti letterari sono esplicitamente indicati. Perimetro verificato al 14 novembre 2026.",
+    "source_policy": "Fonti associate a ogni domanda nel campo sources, preservato dal Workshop. Video ufficiali James Bond 007, materiali Toyota, AFI, Academy Museum, ASC e interviste documentate per le curiosità; schede e sinossi cinematografiche per riscontro narrativo. Alcune pagine storiche di 007.com non erano accessibili alla verifica: non sono usate come riferimenti. Anni delle prime uscite originali; titoli italiani con prefissi distributivi, normalizzati nella punteggiatura. Nessun primato attuale o indiscrezione di casting.",
+    "sections": [
+      {
+        "id": "dr-no",
+        "name": "Dr. No",
+        "title_it": "Agente 007 - Licenza di uccidere",
+        "year": 1962,
+        "bond_actor": "Sean Connery",
+        "question_ids": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "from-russia-with-love",
+        "name": "From Russia with Love",
+        "title_it": "A 007, dalla Russia con amore",
+        "year": 1963,
+        "bond_actor": "Sean Connery",
+        "question_ids": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "goldfinger",
+        "name": "Goldfinger",
+        "title_it": "Agente 007 - Missione Goldfinger",
+        "year": 1964,
+        "bond_actor": "Sean Connery",
+        "question_ids": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "thunderball",
+        "name": "Thunderball",
+        "title_it": "Agente 007 - Thunderball (Operazione tuono)",
+        "year": 1965,
+        "bond_actor": "Sean Connery",
+        "question_ids": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "you-only-live-twice",
+        "name": "You Only Live Twice",
+        "title_it": "Agente 007 - Si vive solo due volte",
+        "year": 1967,
+        "bond_actor": "Sean Connery",
+        "question_ids": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "on-her-majestys-secret-service",
+        "name": "On Her Majesty’s Secret Service",
+        "title_it": "Agente 007 - Al servizio segreto di Sua Maestà",
+        "year": 1969,
+        "bond_actor": "George Lazenby",
+        "question_ids": [
+          21,
+          22,
+          23,
+          24
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "diamonds-are-forever",
+        "name": "Diamonds Are Forever",
+        "title_it": "Agente 007 - Una cascata di diamanti",
+        "year": 1971,
+        "bond_actor": "Sean Connery",
+        "question_ids": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "live-and-let-die",
+        "name": "Live and Let Die",
+        "title_it": "Agente 007 - Vivi e lascia morire",
+        "year": 1973,
+        "bond_actor": "Roger Moore",
+        "question_ids": [
+          29,
+          30,
+          31,
+          32
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "the-man-with-the-golden-gun",
+        "name": "The Man with the Golden Gun",
+        "title_it": "Agente 007 - L’uomo dalla pistola d’oro",
+        "year": 1974,
+        "bond_actor": "Roger Moore",
+        "question_ids": [
+          33,
+          34,
+          35,
+          36
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "the-spy-who-loved-me",
+        "name": "The Spy Who Loved Me",
+        "title_it": "La spia che mi amava",
+        "year": 1977,
+        "bond_actor": "Roger Moore",
+        "question_ids": [
+          37,
+          38,
+          39,
+          40
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "moonraker",
+        "name": "Moonraker",
+        "title_it": "Moonraker - Operazione spazio",
+        "year": 1979,
+        "bond_actor": "Roger Moore",
+        "question_ids": [
+          41,
+          42,
+          43,
+          44
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "for-your-eyes-only",
+        "name": "For Your Eyes Only",
+        "title_it": "Solo per i tuoi occhi",
+        "year": 1981,
+        "bond_actor": "Roger Moore",
+        "question_ids": [
+          45,
+          46,
+          47,
+          48
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "octopussy",
+        "name": "Octopussy",
+        "title_it": "Octopussy - Operazione piovra",
+        "year": 1983,
+        "bond_actor": "Roger Moore",
+        "question_ids": [
+          49,
+          50,
+          51,
+          52
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "a-view-to-a-kill",
+        "name": "A View to a Kill",
+        "title_it": "007 - Bersaglio mobile",
+        "year": 1985,
+        "bond_actor": "Roger Moore",
+        "question_ids": [
+          53,
+          54,
+          55,
+          56
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "the-living-daylights",
+        "name": "The Living Daylights",
+        "title_it": "007 - Zona pericolo",
+        "year": 1987,
+        "bond_actor": "Timothy Dalton",
+        "question_ids": [
+          57,
+          58,
+          59,
+          60
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "licence-to-kill",
+        "name": "Licence to Kill",
+        "title_it": "007 - Vendetta privata",
+        "year": 1989,
+        "bond_actor": "Timothy Dalton",
+        "question_ids": [
+          61,
+          62,
+          63,
+          64
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "goldeneye",
+        "name": "GoldenEye",
+        "title_it": "GoldenEye",
+        "year": 1995,
+        "bond_actor": "Pierce Brosnan",
+        "question_ids": [
+          65,
+          66,
+          67,
+          68
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "tomorrow-never-dies",
+        "name": "Tomorrow Never Dies",
+        "title_it": "Il domani non muore mai",
+        "year": 1997,
+        "bond_actor": "Pierce Brosnan",
+        "question_ids": [
+          69,
+          70,
+          71,
+          72
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "the-world-is-not-enough",
+        "name": "The World Is Not Enough",
+        "title_it": "Il mondo non basta",
+        "year": 1999,
+        "bond_actor": "Pierce Brosnan",
+        "question_ids": [
+          73,
+          74,
+          75,
+          76
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "die-another-day",
+        "name": "Die Another Day",
+        "title_it": "La morte può attendere",
+        "year": 2002,
+        "bond_actor": "Pierce Brosnan",
+        "question_ids": [
+          77,
+          78,
+          79,
+          80
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "casino-royale",
+        "name": "Casino Royale",
+        "title_it": "Casino Royale",
+        "year": 2006,
+        "bond_actor": "Daniel Craig",
+        "question_ids": [
+          81,
+          82,
+          83,
+          84
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "quantum-of-solace",
+        "name": "Quantum of Solace",
+        "title_it": "Quantum of Solace",
+        "year": 2008,
+        "bond_actor": "Daniel Craig",
+        "question_ids": [
+          85,
+          86,
+          87,
+          88
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "skyfall",
+        "name": "Skyfall",
+        "title_it": "Skyfall",
+        "year": 2012,
+        "bond_actor": "Daniel Craig",
+        "question_ids": [
+          89,
+          90,
+          91,
+          92
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "spectre",
+        "name": "Spectre",
+        "title_it": "Spectre",
+        "year": 2015,
+        "bond_actor": "Daniel Craig",
+        "question_ids": [
+          93,
+          94,
+          95,
+          96
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      },
+      {
+        "id": "no-time-to-die",
+        "name": "No Time to Die",
+        "title_it": "No Time to Die",
+        "year": 2021,
+        "bond_actor": "Daniel Craig",
+        "question_ids": [
+          97,
+          98,
+          99,
+          100
+        ],
+        "title_sources": [
+          "https://www.comingsoon.it/film/collezioni/tutti-i-film-su-007-james-bond-in-ordine-cronologico/230/",
+          "https://it.wikipedia.org/wiki/James_Bond_(serie_di_film)"
+        ]
+      }
+    ],
+    "distribution": {
+      "by_actor": {
+        "Sean Connery": 24,
+        "George Lazenby": 4,
+        "Roger Moore": 28,
+        "Timothy Dalton": 8,
+        "Pierce Brosnan": 16,
+        "Daniel Craig": 20
+      },
+      "by_topic": {
+        "Trama e scene": 10,
+        "Gadget e veicoli": 16,
+        "Antagonisti e organizzazioni": 23,
+        "Musica": 10,
+        "Alleati e personaggi": 22,
+        "Produzione e stunt": 15,
+        "Romanzi e adattamenti": 1,
+        "Località": 3
+      },
+      "by_difficulty": {
+        "media": 55,
+        "alta": 45
+      }
+    },
+    "scope_sources": [
+      "https://www.aboutamazon.com/news/entertainment/james-bond-movies-watch-prime-video"
+    ]
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple",
+      "question": "Dr. No (1962) — Quale evento provoca l’invio di Bond in Giamaica?",
+      "options": [
+        "Il furto di un bombardiere con armi nucleari",
+        "La scomparsa del capostazione Strangways e della sua segretaria",
+        "Il rapimento di Felix Leiter durante una missione",
+        "L’assassinio di un diplomatico britannico a Istanbul"
+      ],
+      "answer": 1,
+      "explanation": "Strangways e la segretaria vengono uccisi. L’interruzione dei contatti radio con la stazione di Kingston fa scattare l’indagine di Bond.",
+      "film_id": "dr-no",
+      "topic": "Trama e scene",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dr._No_(film)"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "multiple",
+      "question": "Dr. No (1962) — Che cosa si rivela essere il «drago» temuto da Quarrel a Crab Key?",
+      "options": [
+        "Un elicottero con proiettori e mitragliatrici",
+        "Un mezzo corazzato dotato di lanciafiamme",
+        "Un motoscafo con lanciarazzi",
+        "Un escavatore usato per estrarre materiale radioattivo"
+      ],
+      "answer": 1,
+      "explanation": "Il drago è un veicolo dei guardiani dell’isola: il suo lanciafiamme uccide Quarrel.",
+      "film_id": "dr-no",
+      "topic": "Gadget e veicoli",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dr._No_(film)"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "multiple",
+      "question": "Dr. No (1962) — A quale scopo il dottor No interferisce con le trasmissioni di Cape Canaveral?",
+      "options": [
+        "Sabotare un lancio spaziale statunitense",
+        "Guidare un bombardiere verso la Giamaica",
+        "Impadronirsi dei codici dei sottomarini britannici",
+        "Far precipitare un satellite sovietico su Londra"
+      ],
+      "answer": 0,
+      "explanation": "La base di Crab Key usa il disturbo radio contro il programma spaziale americano; No dichiara di lavorare per SPECTRE.",
+      "film_id": "dr-no",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dr._No_(film)"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "multiple",
+      "question": "Dr. No (1962) — Chi è accreditato come autore del James Bond Theme introdotto nel film?",
+      "options": [
+        "Leslie Bricusse",
+        "Lionel Bart",
+        "John Barry",
+        "Monty Norman"
+      ],
+      "answer": 3,
+      "explanation": "Il tema è composto da Monty Norman. L’arrangiamento di John Barry contribuì al suono della registrazione: autore e arrangiatore sono ruoli distinti.",
+      "film_id": "dr-no",
+      "topic": "Musica",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dr._No_(film)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "multiple",
+      "question": "From Russia with Love (1963) — Quale organizzazione dirige la trappola di Rosa Klebb nel film, diversamente dal romanzo di Fleming?",
+      "options": [
+        "SPECTRE",
+        "SMERSH",
+        "Il KGB",
+        "La rete Quantum"
+      ],
+      "answer": 0,
+      "explanation": "Nel film Klebb è passata a SPECTRE e nasconde il cambio a Tatiana. Nel romanzo del 1957 il complotto è di SMERSH.",
+      "film_id": "from-russia-with-love",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "alta",
+      "sources": [
+        "https://ianfleming.com/book/from-russia-with-love/",
+        "https://www.criterion.com/current/posts/889-from-russia-with-love",
+        "https://en.wikipedia.org/wiki/From_Russia_with_Love_(film)"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "multiple",
+      "question": "From Russia with Love (1963) — Chi dirige la rete britannica a Istanbul e aiuta Bond a impadronirsi del Lektor?",
+      "options": [
+        "Vijay",
+        "Ali Kerim Bey",
+        "René Mathis",
+        "Luigi Ferrara"
+      ],
+      "answer": 1,
+      "explanation": "Kerim Bey organizza l’operazione al consolato sovietico e accompagna Bond e Tatiana sull’Orient Express.",
+      "film_id": "from-russia-with-love",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://catalog.afi.com/Film/22487-FROM-RUSSIA-WITH-LOVE?cxt=filmography",
+        "https://en.wikipedia.org/wiki/From_Russia_with_Love_(film)"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "multiple",
+      "question": "From Russia with Love (1963) — Quale dispositivo nella valigetta permette a Bond di sorprendere Grant sull’Orient Express?",
+      "options": [
+        "Una lama retrattile azionata dal manico",
+        "Una pistola che spara attraverso la serratura",
+        "Una carica di gas lacrimogeno attivata dall’apertura scorretta",
+        "Un trasmettitore che richiama Kerim Bey"
+      ],
+      "answer": 2,
+      "explanation": "Bond induce Grant ad aprire la valigetta senza disinnescare il meccanismo; il gas gli consente di reagire e iniziare il corpo a corpo.",
+      "film_id": "from-russia-with-love",
+      "topic": "Gadget e veicoli",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/From_Russia_with_Love_(film)"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "multiple",
+      "question": "From Russia with Love (1963) — Chi canta la versione vocale di From Russia with Love, ascoltata anche nel finale?",
+      "options": [
+        "Matt Monro",
+        "Louis Armstrong",
+        "Scott Walker",
+        "Tom Jones"
+      ],
+      "answer": 0,
+      "explanation": "La canzone di Lionel Bart è cantata da Matt Monro; i titoli iniziali usano invece un arrangiamento strumentale.",
+      "film_id": "from-russia-with-love",
+      "topic": "Musica",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/From_Russia_with_Love_(film)"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "multiple",
+      "question": "Goldfinger (1964) — Qual è il vero obiettivo di Operazione Grand Slam?",
+      "options": [
+        "Sostituire i lingotti con copie placcate",
+        "Far crollare la quotazione dell’oro vendendo la riserva americana",
+        "Trasferire l’intera riserva aurea su un treno privato",
+        "Rendere radioattivo l’oro di Fort Knox per aumentare il valore dell’oro di Goldfinger"
+      ],
+      "answer": 3,
+      "explanation": "Goldfinger conta sull’esplosione di un ordigno che renda l’oro inutilizzabile, arricchendosi grazie alle proprie riserve.",
+      "film_id": "goldfinger",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Goldfinger_(film)"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "multiple",
+      "question": "Goldfinger (1964) — In che modo Pussy Galore fa fallire la parte iniziale dell’attacco a Fort Knox?",
+      "options": [
+        "Distrugge il trasmettitore dell’ordigno",
+        "Fa atterrare le pilote in una base sbagliata",
+        "Consegna a Goldfinger mappe false del deposito",
+        "Fa sostituire il gas letale con una sostanza innocua"
+      ],
+      "answer": 3,
+      "explanation": "Pussy avverte le autorità e il gas viene sostituito. I soldati simulano lo svenimento, consentendo di preparare la controffensiva.",
+      "film_id": "goldfinger",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Goldfinger_(film)"
+      ]
+    },
+    {
+      "id": 11,
+      "type": "multiple",
+      "question": "Goldfinger (1964) — Come Bond riesce a uccidere Oddjob nel caveau?",
+      "options": [
+        "Lo fa precipitare attraverso una botola",
+        "Lo colpisce con il sedile eiettabile della DB5",
+        "Elettrifica le sbarre mentre Oddjob recupera il cappello",
+        "Lo chiude nella cassaforte con l’ordigno"
+      ],
+      "answer": 2,
+      "explanation": "Bond sfrutta il cavo elettrico reciso e il cappello incastrato nelle sbarre per fulminare Oddjob.",
+      "film_id": "goldfinger",
+      "topic": "Trama e scene",
+      "difficulty": "media",
+      "sources": [
+        "https://www.youtube.com/watch?v=Yfl3DKbQ73E",
+        "https://en.wikipedia.org/wiki/Goldfinger_(film)"
+      ]
+    },
+    {
+      "id": 12,
+      "type": "multiple",
+      "question": "Goldfinger (1964) — Come venne realizzato l’interno del deposito di Fort Knox visto nel film?",
+      "options": [
+        "Venne adattata una cassaforte della Banca d’Inghilterra",
+        "Ken Adam progettò un set, senza poter riprendere l’interno del vero deposito",
+        "Si usarono soltanto fotografie militari con attori sovrapposti",
+        "La troupe filmò il vero caveau sotto supervisione militare"
+      ],
+      "answer": 1,
+      "explanation": "La produzione non ottenne l’accesso al vero deposito: l’interno monumentale è una creazione scenografica di Ken Adam.",
+      "film_id": "goldfinger",
+      "topic": "Produzione e stunt",
+      "difficulty": "alta",
+      "sources": [
+        "https://www.youtube.com/watch?v=Yfl3DKbQ73E",
+        "https://en.wikipedia.org/wiki/Goldfinger_(film)"
+      ]
+    },
+    {
+      "id": 13,
+      "type": "multiple",
+      "question": "Thunderball (1965) — Da quale tipo di aereo SPECTRE sottrae le due bombe atomiche?",
+      "options": [
+        "Boeing B-52",
+        "Handley Page Victor",
+        "English Electric Canberra",
+        "Avro Vulcan"
+      ],
+      "answer": 3,
+      "explanation": "Il Vulcan viene dirottato durante un’esercitazione NATO e ammarato nelle Bahamas per recuperare gli ordigni.",
+      "film_id": "thunderball",
+      "topic": "Gadget e veicoli",
+      "difficulty": "media",
+      "sources": [
+        "https://catalog.afi.com/Film/23722-THUNDERBALL",
+        "https://en.wikipedia.org/wiki/Thunderball_(film)"
+      ]
+    },
+    {
+      "id": 14,
+      "type": "multiple",
+      "question": "Thunderball (1965) — Per quale ragione Domino si rivolta contro Emilio Largo?",
+      "options": [
+        "Viene a sapere che Largo ha tradito Blofeld",
+        "Scopre che Largo ha fatto uccidere suo fratello François Derval",
+        "Apprende che Largo ha consegnato Felix Leiter ai sovietici",
+        "Scopre che Largo ha ordinato l’omicidio di suo padre"
+      ],
+      "answer": 1,
+      "explanation": "Bond rivela a Domino la sorte del fratello; lei aiuta a cercare le bombe e infine uccide Largo con un fucile subacqueo.",
+      "film_id": "thunderball",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thunderball_(film)"
+      ]
+    },
+    {
+      "id": 15,
+      "type": "multiple",
+      "question": "Thunderball (1965) — Quale caratteristica permette alla Disco Volante di accelerare durante la fuga finale?",
+      "options": [
+        "La poppa rilascia un motoscafo telecomandato",
+        "La sezione anteriore si separa e procede come aliscafo",
+        "Lo scafo si immerge e diventa un sottomarino",
+        "Due razzi laterali sollevano lo scafo dall’acqua"
+      ],
+      "answer": 1,
+      "explanation": "Largo abbandona la parte posteriore dello yacht; la sezione anteriore continua la corsa sulle ali dell’aliscafo.",
+      "film_id": "thunderball",
+      "topic": "Gadget e veicoli",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thunderball_(film)"
+      ]
+    },
+    {
+      "id": 16,
+      "type": "multiple",
+      "question": "Thunderball (1965) — A chi fu assegnato l’Oscar per gli effetti visivi di Thunderball alla cerimonia del 1966?",
+      "options": [
+        "John Stears",
+        "John Richardson",
+        "Roy Field",
+        "Derek Meddings"
+      ],
+      "answer": 0,
+      "explanation": "Il premio per gli effetti visivi fu assegnato a John Stears, il cui lavoro comprendeva miniature ed effetti pirotecnici; alla cerimonia lo ritirò per lui Ivan Tors.",
+      "film_id": "thunderball",
+      "topic": "Produzione e stunt",
+      "difficulty": "alta",
+      "sources": [
+        "https://www.academymuseum.org/programs/detail/thunderball-01961264-a68f-60c8-30bf-4deff0a8892c",
+        "https://www.007magazine.co.uk/archive/john_stears_interview3.htm",
+        "https://en.wikipedia.org/wiki/Thunderball_(film)"
+      ]
+    },
+    {
+      "id": 17,
+      "type": "multiple",
+      "question": "You Only Live Twice (1967) — Quale risultato cerca Blofeld catturando capsule spaziali americane e sovietiche?",
+      "options": [
+        "Vendere gli astronauti a una compagnia aerospaziale",
+        "Sostituire le testate dei missili con carichi d’oro",
+        "Provocare una guerra tra Stati Uniti e Unione Sovietica",
+        "Impedire la costruzione di una stazione spaziale britannica"
+      ],
+      "answer": 2,
+      "explanation": "SPECTRE fa apparire ciascun sequestro come opera della potenza rivale, alimentando il rischio di guerra.",
+      "film_id": "you-only-live-twice",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/You_Only_Live_Twice_(film)"
+      ]
+    },
+    {
+      "id": 18,
+      "type": "multiple",
+      "question": "You Only Live Twice (1967) — Che tipo di velivolo è Little Nellie?",
+      "options": [
+        "Un convertiplano monoposto",
+        "Un autogiro armato",
+        "Un ultraleggero a reazione",
+        "Un elicottero anfibio"
+      ],
+      "answer": 1,
+      "explanation": "Little Nellie è un autogiro portato da Q in casse e assemblato per la ricognizione sulle isole giapponesi.",
+      "film_id": "you-only-live-twice",
+      "topic": "Gadget e veicoli",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/You_Only_Live_Twice_(film)"
+      ]
+    },
+    {
+      "id": 19,
+      "type": "multiple",
+      "question": "You Only Live Twice (1967) — Quale modifica distingue le Toyota 2000GT preparate per il film dal modello di serie?",
+      "options": [
+        "La conversione in veicoli anfibi",
+        "La trasformazione in vetture aperte senza tetto",
+        "L’installazione di un motore posteriore",
+        "L’adozione di portiere ad ali di gabbiano"
+      ],
+      "answer": 1,
+      "explanation": "Le due vetture del film furono realizzate come roadster, mentre la 2000GT di serie era una coupé.",
+      "film_id": "you-only-live-twice",
+      "topic": "Produzione e stunt",
+      "difficulty": "alta",
+      "sources": [
+        "https://pressroom.toyota.com/?generate_pdf=52660",
+        "https://mag.toyota.co.uk/toyota-and-james-bond-the-names-2000gt/?pubDate=20250506",
+        "https://en.wikipedia.org/wiki/You_Only_Live_Twice_(film)"
+      ]
+    },
+    {
+      "id": 20,
+      "type": "multiple",
+      "question": "You Only Live Twice (1967) — Quale scrittore firmò la sceneggiatura accreditata del film?",
+      "options": [
+        "John le Carré",
+        "Roald Dahl",
+        "Kingsley Amis",
+        "Anthony Burgess"
+      ],
+      "answer": 1,
+      "explanation": "Roald Dahl adattò il materiale di Fleming per il film diretto da Lewis Gilbert, con una trama molto diversa dal romanzo.",
+      "film_id": "you-only-live-twice",
+      "topic": "Produzione e stunt",
+      "difficulty": "alta",
+      "sources": [
+        "https://catalog.afi.com/Catalog/moviedetails/23251",
+        "https://en.wikipedia.org/wiki/You_Only_Live_Twice_(film)"
+      ]
+    },
+    {
+      "id": 21,
+      "type": "multiple",
+      "question": "On Her Majesty’s Secret Service (1969) — Quale identità assume Bond per essere ricevuto da Blofeld a Piz Gloria?",
+      "options": [
+        "Robert Sterling, biologo marino",
+        "Sir Godfrey Tibbett, esperto di cavalli",
+        "Peter Franks, contrabbandiere",
+        "Sir Hilary Bray, esperto di araldica e genealogia"
+      ],
+      "answer": 3,
+      "explanation": "Blofeld vuole far riconoscere il proprio titolo nobiliare. Bond sfrutta la corrispondenza con il College of Arms per avvicinarlo.",
+      "film_id": "on-her-majestys-secret-service",
+      "topic": "Trama e scene",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/On_Her_Majesty%27s_Secret_Service_(film)"
+      ]
+    },
+    {
+      "id": 22,
+      "type": "multiple",
+      "question": "On Her Majesty’s Secret Service (1969) — Che cosa nasconde il programma di cura delle allergie di Blofeld?",
+      "options": [
+        "L’addestramento di pilote per bombardare Fort Knox",
+        "La creazione di sosia di agenti britannici",
+        "Una selezione di astronaute per colonizzare lo spazio",
+        "Il condizionamento di pazienti da usare contro le risorse alimentari mondiali"
+      ],
+      "answer": 3,
+      "explanation": "Le pazienti vengono ipnotizzate per diffondere agenti biologici. La clinica è la copertura del ricatto di Blofeld.",
+      "film_id": "on-her-majestys-secret-service",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/On_Her_Majesty%27s_Secret_Service_(film)"
+      ]
+    },
+    {
+      "id": 23,
+      "type": "multiple",
+      "question": "On Her Majesty’s Secret Service (1969) — Chi presta la voce a Bond nella versione originale inglese quando impersona Sir Hilary Bray?",
+      "options": [
+        "George Baker",
+        "George Lazenby",
+        "Telly Savalas",
+        "David de Keyser"
+      ],
+      "answer": 0,
+      "explanation": "Baker interpreta il vero Bray e doppia Lazenby nelle scene in cui Bond ne assume l’identità. Non si tratta del doppiaggio italiano.",
+      "film_id": "on-her-majestys-secret-service",
+      "topic": "Produzione e stunt",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/On_Her_Majesty%27s_Secret_Service_(film)"
+      ]
+    },
+    {
+      "id": 24,
+      "type": "multiple",
+      "question": "On Her Majesty’s Secret Service (1969) — Chi interpreta We Have All the Time in the World, legata alla storia d’amore tra Bond e Tracy?",
+      "options": [
+        "Johnny Mathis",
+        "Louis Armstrong",
+        "Matt Monro",
+        "Nat King Cole"
+      ],
+      "answer": 1,
+      "explanation": "Armstrong canta il brano di John Barry e Hal David. I titoli iniziali sono accompagnati dal tema strumentale del film.",
+      "film_id": "on-her-majestys-secret-service",
+      "topic": "Musica",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/On_Her_Majesty%27s_Secret_Service_(film)"
+      ]
+    },
+    {
+      "id": 25,
+      "type": "multiple",
+      "question": "Diamonds Are Forever (1971) — Quale identità prende Bond per inserirsi nel traffico di diamanti ad Amsterdam?",
+      "options": [
+        "Willard Whyte",
+        "Klaus Hergersheimer",
+        "Peter Franks",
+        "Bert Saxby"
+      ],
+      "answer": 2,
+      "explanation": "Bond si presenta a Tiffany Case come il contrabbandiere Peter Franks; l’arrivo del vero Franks provoca lo scontro nell’ascensore.",
+      "film_id": "diamonds-are-forever",
+      "topic": "Trama e scene",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Diamonds_Are_Forever_(film)"
+      ]
+    },
+    {
+      "id": 26,
+      "type": "multiple",
+      "question": "Diamonds Are Forever (1971) — Qual è la vera situazione del miliardario Willard Whyte?",
+      "options": [
+        "È morto e viene sostituito da un fratello gemello",
+        "È il capo segreto di SPECTRE e controlla Blofeld",
+        "È tenuto prigioniero mentre Blofeld ne sfrutta l’identità",
+        "È un agente CIA che si finge industriale"
+      ],
+      "answer": 2,
+      "explanation": "Blofeld usa un sintetizzatore vocale per impartire ordini al posto di Whyte. Bond trova e libera il vero miliardario.",
+      "film_id": "diamonds-are-forever",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Diamonds_Are_Forever_(film)"
+      ]
+    },
+    {
+      "id": 27,
+      "type": "multiple",
+      "question": "Diamonds Are Forever (1971) — A cosa servono i diamanti raccolti dalla rete di contrabbando?",
+      "options": [
+        "A schermare le radiazioni di un reattore",
+        "A costruire un’arma laser orbitale",
+        "A pagare il riscatto di due testate nucleari",
+        "A finanziare una rete di satelliti meteorologici"
+      ],
+      "answer": 1,
+      "explanation": "I diamanti sono parte del sistema laser del satellite con cui Blofeld distrugge installazioni nucleari e ricatta le potenze.",
+      "film_id": "diamonds-are-forever",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Diamonds_Are_Forever_(film)"
+      ]
+    },
+    {
+      "id": 28,
+      "type": "multiple",
+      "question": "Diamonds Are Forever (1971) — Quale coppia affronta Bond nella casa in cui è prigioniero Whyte?",
+      "options": [
+        "Krilencu e Morzeny",
+        "Mischka e Grischka",
+        "Bambi e Thumper",
+        "Wint e Kidd"
+      ],
+      "answer": 2,
+      "explanation": "Bambi e Thumper sono le due combattenti che sorvegliano Whyte. Wint e Kidd sono invece gli assassini che eliminano i membri della filiera dei diamanti.",
+      "film_id": "diamonds-are-forever",
+      "topic": "Alleati e personaggi",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Diamonds_Are_Forever_(film)"
+      ]
+    },
+    {
+      "id": 29,
+      "type": "multiple",
+      "question": "Live and Let Die (1973) — Quale strategia economica prevede il piano di Kananga per l’eroina?",
+      "options": [
+        "Scambiarla con diamanti per finanziare un satellite",
+        "Distribuirla gratis per eliminare i concorrenti e poi aumentare i prezzi",
+        "Distruggere i raccolti per far salire il prezzo mondiale",
+        "Venderla soltanto a governi tramite la copertura diplomatica"
+      ],
+      "answer": 1,
+      "explanation": "La distribuzione gratuita attraverso i ristoranti di Mr. Big serve a creare dipendenza e mettere fuori mercato gli altri trafficanti.",
+      "film_id": "live-and-let-die",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Live_and_Let_Die_(film)"
+      ]
+    },
+    {
+      "id": 30,
+      "type": "multiple",
+      "question": "Live and Let Die (1973) — Quale carta Bond fa comparire ripetutamente nel mazzo truccato usato con Solitaire?",
+      "options": [
+        "La Torre",
+        "Il Diavolo",
+        "La Ruota della Fortuna",
+        "Gli Amanti"
+      ],
+      "answer": 3,
+      "explanation": "Bond trucca il mazzo per far credere a Solitaire che il loro rapporto sia predestinato, manipolando la sua fiducia nei tarocchi.",
+      "film_id": "live-and-let-die",
+      "topic": "Trama e scene",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Live_and_Let_Die_(film)"
+      ]
+    },
+    {
+      "id": 31,
+      "type": "multiple",
+      "question": "Live and Let Die (1973) — Chi eseguì realmente la fuga passando sul dorso dei coccodrilli?",
+      "options": [
+        "Roger Moore",
+        "Roy Scammell",
+        "Ross Kananga",
+        "Bob Simmons"
+      ],
+      "answer": 2,
+      "explanation": "La scena fu girata allo Swamp Safari in Giamaica. Il proprietario Ross Kananga eseguì la corsa sui rettili al posto di Moore.",
+      "film_id": "live-and-let-die",
+      "topic": "Produzione e stunt",
+      "difficulty": "alta",
+      "sources": [
+        "https://www.youtube.com/watch?v=-LrbTd69iwI",
+        "https://en.wikipedia.org/wiki/Live_and_Let_Die_(film)"
+      ]
+    },
+    {
+      "id": 32,
+      "type": "multiple",
+      "question": "Live and Let Die (1973) — Chi compose la colonna sonora strumentale del film, oltre a produrre la canzone di Paul McCartney e Wings?",
+      "options": [
+        "John Barry",
+        "Marvin Hamlisch",
+        "Bill Conti",
+        "George Martin"
+      ],
+      "answer": 3,
+      "explanation": "George Martin firmò la partitura di questo film; Paul e Linda McCartney scrissero la canzone dei titoli.",
+      "film_id": "live-and-let-die",
+      "topic": "Musica",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Live_and_Let_Die_(film)"
+      ]
+    },
+    {
+      "id": 33,
+      "type": "multiple",
+      "question": "The Man with the Golden Gun (1974) — Chi ha inviato il proiettile d’oro con il numero di Bond, mettendo in moto la ricerca di Scaramanga?",
+      "options": [
+        "Francisco Scaramanga",
+        "Andrea Anders",
+        "Nick Nack",
+        "Hai Fat"
+      ],
+      "answer": 1,
+      "explanation": "Andrea Anders vuole che Bond la liberi da Scaramanga: il proiettile non è stato inviato dall’assassino per annunciare una propria missione.",
+      "film_id": "the-man-with-the-golden-gun",
+      "topic": "Trama e scene",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Gun_(film)"
+      ]
+    },
+    {
+      "id": 34,
+      "type": "multiple",
+      "question": "The Man with the Golden Gun (1974) — Quale tecnologia è associata al Solex Agitator che Bond deve recuperare?",
+      "options": [
+        "La decifrazione dei messaggi dei sottomarini",
+        "L’inseguimento satellitare di testate nucleari",
+        "La conversione dell’energia solare",
+        "La produzione di diamanti sintetici"
+      ],
+      "answer": 2,
+      "explanation": "Il Solex è il dispositivo legato al progetto solare di Gibson, che Scaramanga vuole sfruttare commercialmente.",
+      "film_id": "the-man-with-the-golden-gun",
+      "topic": "Gadget e veicoli",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Gun_(film)"
+      ]
+    },
+    {
+      "id": 35,
+      "type": "multiple",
+      "question": "The Man with the Golden Gun (1974) — Quale insieme di oggetti costituisce la pistola d’oro smontabile di Scaramanga?",
+      "options": [
+        "Accendino, orologio, portachiavi e gemello da polso",
+        "Penna, accendino, custodia per occhiali e fermacravatta",
+        "Penna, accendino, portasigarette e gemello da polso",
+        "Penna, orologio, portasigarette e fermacravatta"
+      ],
+      "answer": 2,
+      "explanation": "La penna forma la canna, l’accendino il corpo, il portasigarette l’impugnatura e il gemello il grilletto.",
+      "film_id": "the-man-with-the-golden-gun",
+      "topic": "Gadget e veicoli",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Gun_(film)"
+      ]
+    },
+    {
+      "id": 36,
+      "type": "multiple",
+      "question": "The Man with the Golden Gun (1974) — Quale automobile fu usata per il salto a spirale sul canale, eseguito da Loren «Bumps» Willert?",
+      "options": [
+        "AMC Hornet",
+        "Ford Mustang Mach 1",
+        "AMC Matador",
+        "Mercury Cougar"
+      ],
+      "answer": 0,
+      "explanation": "Willert guidò una AMC Hornet X Hatchback modificata. Due manichini rappresentavano Bond e lo sceriffo Pepper.",
+      "film_id": "the-man-with-the-golden-gun",
+      "topic": "Produzione e stunt",
+      "difficulty": "alta",
+      "sources": [
+        "https://www.youtube.com/watch?v=NaqXxC0rhSw",
+        "https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Gun_(film)"
+      ]
+    },
+    {
+      "id": 37,
+      "type": "multiple",
+      "question": "The Spy Who Loved Me (1977) — Perché Anya Amasova promette di uccidere Bond una volta conclusa la missione?",
+      "options": [
+        "Bond ha abbandonato Gogol in una base di SPECTRE",
+        "Bond ha provocato l’affondamento del suo sottomarino",
+        "Bond ha ucciso il suo amante durante l’inseguimento sugli sci",
+        "Bond ha consegnato suo padre ai servizi britannici"
+      ],
+      "answer": 2,
+      "explanation": "Anya riconosce il ruolo di Bond nella morte di Sergei Barsov. Il conflitto personale si sovrappone alla collaborazione tra MI6 e KGB.",
+      "film_id": "the-spy-who-loved-me",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Spy_Who_Loved_Me_(film)"
+      ]
+    },
+    {
+      "id": 38,
+      "type": "multiple",
+      "question": "The Spy Who Loved Me (1977) — Qual è lo scopo finale di Karl Stromberg?",
+      "options": [
+        "Conquistare il monopolio mondiale del petrolio",
+        "Ricattare la NATO per ottenere una riserva aurea",
+        "Scatenare una guerra nucleare e fondare una civiltà sottomarina",
+        "Impedire una guerra nucleare controllando i missili"
+      ],
+      "answer": 2,
+      "explanation": "Stromberg usa i sottomarini catturati per lanciare missili contro New York e Mosca; Atlantis dovrebbe ospitare il suo nuovo mondo.",
+      "film_id": "the-spy-who-loved-me",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Spy_Who_Loved_Me_(film)"
+      ]
+    },
+    {
+      "id": 39,
+      "type": "multiple",
+      "question": "The Spy Who Loved Me (1977) — Quale auto di Bond si trasforma in sottomarino durante la fuga in Sardegna?",
+      "options": [
+        "Lotus Esprit",
+        "Aston Martin V8",
+        "Lotus Europa",
+        "Toyota 2000GT"
+      ],
+      "answer": 0,
+      "explanation": "La Esprit bianca entra in mare, ritrae le ruote e usa il proprio equipaggiamento subacqueo contro gli uomini di Stromberg.",
+      "film_id": "the-spy-who-loved-me",
+      "topic": "Gadget e veicoli",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Spy_Who_Loved_Me_(film)"
+      ]
+    },
+    {
+      "id": 40,
+      "type": "multiple",
+      "question": "The Spy Who Loved Me (1977) — Dove fu girato il salto con il paracadute Union Jack, che nella storia conclude la fuga in Austria?",
+      "options": [
+        "Sulle Dolomiti di Cortina, in Italia",
+        "Sul massiccio dello Schilthorn, in Svizzera",
+        "Sul Monte Asgard, nell’Artico canadese",
+        "Sul Grossglockner, in Austria"
+      ],
+      "answer": 2,
+      "explanation": "Rick Sylvester eseguì il salto sul Monte Asgard, nell’isola di Baffin. Il luogo delle riprese è distinto dall’ambientazione austriaca.",
+      "film_id": "the-spy-who-loved-me",
+      "topic": "Produzione e stunt",
+      "difficulty": "alta",
+      "sources": [
+        "https://www.youtube.com/watch?v=HEacFrHfcIU",
+        "https://www.itv.com/news/meridian/2021-12-10/nerves-of-steel-the-making-of-one-of-james-bonds-most-iconic-stunt-scenes",
+        "https://en.wikipedia.org/wiki/The_Spy_Who_Loved_Me_(film)"
+      ]
+    },
+    {
+      "id": 41,
+      "type": "multiple",
+      "question": "Moonraker (1979) — Per quale agenzia lavora segretamente Holly Goodhead?",
+      "options": [
+        "CIA",
+        "KGB",
+        "BND",
+        "MI6"
+      ],
+      "answer": 0,
+      "explanation": "La scienziata e astronauta è un’agente CIA infiltrata presso Drax Industries; la sua missione converge con quella di Bond.",
+      "film_id": "moonraker",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moonraker_(film)"
+      ]
+    },
+    {
+      "id": 42,
+      "type": "multiple",
+      "question": "Moonraker (1979) — Da che cosa deriva la tossina che Drax vuole disperdere sulla Terra?",
+      "options": [
+        "Da una rara orchidea dell’Amazzonia",
+        "Da un fungo raccolto sulle Alpi",
+        "Da un’alga coltivata nella laguna di Venezia",
+        "Da una pianta marina del Mar dei Caraibi"
+      ],
+      "answer": 0,
+      "explanation": "La sostanza uccide gli esseri umani senza distruggere flora e fauna, consentendo a Drax di progettare il ripopolamento del pianeta.",
+      "film_id": "moonraker",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moonraker_(film)"
+      ]
+    },
+    {
+      "id": 43,
+      "type": "multiple",
+      "question": "Moonraker (1979) — Che cosa convince Squalo a rivoltarsi contro Drax?",
+      "options": [
+        "Capisce che lui e Dolly non rientrano negli standard della nuova umanità di Drax",
+        "Scopre che Dolly è un’agente CIA sotto copertura",
+        "Scopre che Drax ha ucciso Stromberg",
+        "Riceve da Q un’offerta per entrare nel servizio segreto"
+      ],
+      "answer": 0,
+      "explanation": "Bond costringe Drax a chiarire chi avrà diritto a sopravvivere: Squalo comprende che il progetto minaccia anche lui e Dolly.",
+      "film_id": "moonraker",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moonraker_(film)"
+      ]
+    },
+    {
+      "id": 44,
+      "type": "multiple",
+      "question": "Moonraker (1979) — Come cambia la canzone Moonraker di Shirley Bassey tra titoli iniziali e finali?",
+      "options": [
+        "Da versione strumentale a duetto con Tom Jones",
+        "Da ballata nei titoli iniziali a versione solo orchestrale nei finali",
+        "Da ballata nei titoli iniziali a versione disco nei finali",
+        "Da versione disco nei titoli iniziali a ballata nei finali"
+      ],
+      "answer": 2,
+      "explanation": "Il film usa due arrangiamenti della canzone di John Barry e Hal David; la versione dei titoli di coda ha un ritmo disco.",
+      "film_id": "moonraker",
+      "topic": "Musica",
+      "difficulty": "alta",
+      "sources": [
+        "https://www.youtube.com/watch?v=xkfP_OIyGAY",
+        "https://en.wikipedia.org/wiki/Moonraker_(film)"
+      ]
+    },
+    {
+      "id": 45,
+      "type": "multiple",
+      "question": "For Your Eyes Only (1981) — Come risolve Bond la contesa per l’ATAC quando arriva Gogol?",
+      "options": [
+        "Distrugge l’apparato gettandolo dalla rupe",
+        "Lo sostituisce con un trasmettitore di Q",
+        "Lo affida a Columbo perché lo venda al miglior offerente",
+        "Lo consegna a Gogol in cambio di Melina"
+      ],
+      "answer": 0,
+      "explanation": "Bond sceglie di impedire che l’ATAC finisca ai sovietici, anche a costo di perderlo per i britannici.",
+      "film_id": "for-your-eyes-only",
+      "topic": "Trama e scene",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/For_Your_Eyes_Only_(film)"
+      ]
+    },
+    {
+      "id": 46,
+      "type": "multiple",
+      "question": "For Your Eyes Only (1981) — Chi rivela a Bond che è Kristatos, e non lui, a lavorare per il KGB?",
+      "options": [
+        "Milos Columbo",
+        "Erich Kriegler",
+        "Luigi Ferrara",
+        "Emile Locque"
+      ],
+      "answer": 0,
+      "explanation": "Kristatos aveva accusato Columbo per indirizzare Bond contro il rivale. Columbo lo aiuta poi nell’assalto al monastero.",
+      "film_id": "for-your-eyes-only",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/For_Your_Eyes_Only_(film)"
+      ]
+    },
+    {
+      "id": 47,
+      "type": "multiple",
+      "question": "For Your Eyes Only (1981) — Quale arma usa abitualmente Melina Havelock nella sua vendetta?",
+      "options": [
+        "Una balestra",
+        "Un coltello da lancio",
+        "Un arco lungo",
+        "Un fucile subacqueo"
+      ],
+      "answer": 0,
+      "explanation": "Melina usa la balestra per vendicare l’omicidio dei genitori e uccide il pilota Hector Gonzales.",
+      "film_id": "for-your-eyes-only",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/For_Your_Eyes_Only_(film)"
+      ]
+    },
+    {
+      "id": 48,
+      "type": "multiple",
+      "question": "For Your Eyes Only (1981) — Quale cantante compare fisicamente mentre esegue la canzone nei titoli iniziali?",
+      "options": [
+        "Sheena Easton",
+        "Shirley Bassey",
+        "Rita Coolidge",
+        "Carly Simon"
+      ],
+      "answer": 0,
+      "explanation": "Maurice Binder inserì Sheena Easton nei titoli. La canzone è di Bill Conti e Mick Leeson: la domanda riguarda l’interprete visibile, non la composizione.",
+      "film_id": "for-your-eyes-only",
+      "topic": "Musica",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/For_Your_Eyes_Only_(film)"
+      ]
+    },
+    {
+      "id": 49,
+      "type": "multiple",
+      "question": "Octopussy (1983) — Quale effetto politico cerca Orlov con l’esplosione nella base americana in Germania Ovest?",
+      "options": [
+        "Spingere al disarmo occidentale facendo credere a un incidente nucleare americano",
+        "Attribuire l’attacco alla Cina per dividere il blocco sovietico",
+        "Ottenere un riscatto in cambio della neutralità della Germania Est",
+        "Costringere gli Stati Uniti a invadere la Germania Est"
+      ],
+      "answer": 0,
+      "explanation": "Il falso incidente dovrebbe favorire il disarmo e lasciare l’Europa occidentale esposta all’avanzata sovietica.",
+      "film_id": "octopussy",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Octopussy"
+      ]
+    },
+    {
+      "id": 50,
+      "type": "multiple",
+      "question": "Octopussy (1983) — Che cosa porta con sé l’agente 009 quando muore nella residenza dell’ambasciatore britannico?",
+      "options": [
+        "Un detonatore travestito da accendino",
+        "Un diamante sintetico radioattivo",
+        "Un microfilm nascosto in un orologio",
+        "Un falso uovo Fabergé"
+      ],
+      "answer": 3,
+      "explanation": "L’uovo contraffatto porta MI6 a seguire l’asta dell’originale e il collegamento con Kamal Khan.",
+      "film_id": "octopussy",
+      "topic": "Trama e scene",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Octopussy"
+      ]
+    },
+    {
+      "id": 51,
+      "type": "multiple",
+      "question": "Octopussy (1983) — Da quale sport proveniva Vijay Amritraj, interprete dell’alleato Vijay?",
+      "options": [
+        "Squash",
+        "Tennis",
+        "Cricket",
+        "Badminton"
+      ],
+      "answer": 1,
+      "explanation": "Amritraj era un tennista professionista. Il film richiama la sua attività nella sequenza dell’inseguimento al mercato.",
+      "film_id": "octopussy",
+      "topic": "Produzione e stunt",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Octopussy"
+      ]
+    },
+    {
+      "id": 52,
+      "type": "multiple",
+      "question": "Octopussy (1983) — Quale personaggio aveva già interpretato Maud Adams nella serie EON prima di diventare Octopussy?",
+      "options": [
+        "Mary Goodnight",
+        "Holly Goodhead",
+        "Andrea Anders",
+        "Anya Amasova"
+      ],
+      "answer": 2,
+      "explanation": "Adams interpretava Andrea Anders in The Man with the Golden Gun (1974); Octopussy è un personaggio diverso.",
+      "film_id": "octopussy",
+      "topic": "Produzione e stunt",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Octopussy"
+      ]
+    },
+    {
+      "id": 53,
+      "type": "multiple",
+      "question": "A View to a Kill (1985) — Per quale ragione Zorin vuole distruggere la Silicon Valley?",
+      "options": [
+        "Dominare il mercato dei microchip eliminando i concorrenti",
+        "Rendere inutilizzabili le riserve auree americane",
+        "Impadronirsi di un deposito di testate atomiche",
+        "Impedire il lancio di un satellite militare"
+      ],
+      "answer": 0,
+      "explanation": "Il progetto combina sabotaggio geologico e interesse industriale: l’eliminazione dei produttori rivali favorirebbe Zorin Industries.",
+      "film_id": "a-view-to-a-kill",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/A_View_to_a_Kill"
+      ]
+    },
+    {
+      "id": 54,
+      "type": "multiple",
+      "question": "A View to a Kill (1985) — Perché May Day finisce per aiutare Bond nella miniera?",
+      "options": [
+        "Scopre che Zorin ha sacrificato anche lei allagando la miniera",
+        "Riceve da Gogol l’ordine di arrestare Zorin",
+        "Scopre che Stacey Sutton è sua sorella",
+        "M ottiene la sua collaborazione promettendole l’immunità"
+      ],
+      "answer": 0,
+      "explanation": "May Day sopravvive all’allagamento e comprende il tradimento di Zorin. Porta poi l’ordigno fuori dalla zona critica, sacrificandosi.",
+      "film_id": "a-view-to-a-kill",
+      "topic": "Alleati e personaggi",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/A_View_to_a_Kill"
+      ]
+    },
+    {
+      "id": 55,
+      "type": "multiple",
+      "question": "A View to a Kill (1985) — Quale ruolo svolge Stacey Sutton, utile a capire il piano di Zorin?",
+      "options": [
+        "Geologa",
+        "Biologa marina",
+        "Fisica nucleare",
+        "Ingegnera aerospaziale"
+      ],
+      "answer": 0,
+      "explanation": "Le competenze geologiche di Stacey aiutano Bond a interpretare il progetto di allagamento e distruzione della valle.",
+      "film_id": "a-view-to-a-kill",
+      "topic": "Trama e scene",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/A_View_to_a_Kill"
+      ]
+    },
+    {
+      "id": 56,
+      "type": "multiple",
+      "question": "A View to a Kill (1985) — Quale gruppo interpreta la canzone dei titoli, scritta insieme a John Barry?",
+      "options": [
+        "The Pretenders",
+        "a-ha",
+        "Duran Duran",
+        "Spandau Ballet"
+      ],
+      "answer": 2,
+      "explanation": "A View to a Kill è eseguita dai Duran Duran e composta dal gruppo con John Barry. Non è cantata da Grace Jones, che interpreta May Day.",
+      "film_id": "a-view-to-a-kill",
+      "topic": "Musica",
+      "difficulty": "media",
+      "sources": [
+        "https://007magazine.co.uk/news_avtak_40-2.htm",
+        "https://en.wikipedia.org/wiki/A_View_to_a_Kill"
+      ]
+    },
+    {
+      "id": 57,
+      "type": "multiple",
+      "question": "The Living Daylights (1987) — Perché Bond non uccide la presunta cecchina durante la fuga di Koskov da Bratislava?",
+      "options": [
+        "Riceve via radio un contrordine di M",
+        "Capisce che la donna con il fucile non è una professionista",
+        "Scopre che l’arma è stata sostituita da un violoncello",
+        "La riconosce come un’agente britannica infiltrata"
+      ],
+      "answer": 1,
+      "explanation": "Bond spara per metterla fuori combattimento senza ucciderla. La donna è la violoncellista Kara Milovy, coinvolta nella falsa defezione di Koskov.",
+      "film_id": "the-living-daylights",
+      "topic": "Alleati e personaggi",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Living_Daylights"
+      ]
+    },
+    {
+      "id": 58,
+      "type": "multiple",
+      "question": "The Living Daylights (1987) — Quale merce Koskov acquista in Afghanistan con diamanti sovietici per finanziare il proprio schema?",
+      "options": [
+        "Petrolio",
+        "Uranio",
+        "Oro",
+        "Oppio"
+      ],
+      "answer": 3,
+      "explanation": "Koskov intende rivendere l’oppio e usare parte del ricavato per l’acquisto di armi da Whitaker, trattenendo un profitto.",
+      "film_id": "the-living-daylights",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Living_Daylights"
+      ]
+    },
+    {
+      "id": 59,
+      "type": "multiple",
+      "question": "The Living Daylights (1987) — Che cosa usano Bond e Kara come slitta durante la fuga sulla neve?",
+      "options": [
+        "Il cofano dell’Aston Martin",
+        "La custodia del violoncello di Kara",
+        "Un pannello staccato da una funivia",
+        "Il portellone di un camion militare"
+      ],
+      "answer": 1,
+      "explanation": "Dopo aver perso l’Aston Martin, Bond e Kara proseguono sulla neve usando la custodia del violoncello come slitta.",
+      "film_id": "the-living-daylights",
+      "topic": "Gadget e veicoli",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Living_Daylights"
+      ]
+    },
+    {
+      "id": 60,
+      "type": "multiple",
+      "question": "The Living Daylights (1987) — Quale gruppo canta If There Was a Man nei titoli di coda, mentre gli a-ha cantano il tema iniziale?",
+      "options": [
+        "The Pretenders",
+        "Duran Duran",
+        "Eurythmics",
+        "Simple Minds"
+      ],
+      "answer": 0,
+      "explanation": "Chrissie Hynde e i Pretenders interpretano anche Where Has Everybody Gone?, ascoltata dal Walkman di Necros.",
+      "film_id": "the-living-daylights",
+      "topic": "Musica",
+      "difficulty": "alta",
+      "sources": [
+        "https://www.007magazine.co.uk/factfiles/factfiles_tld.htm",
+        "https://en.wikipedia.org/wiki/The_Living_Daylights"
+      ]
+    },
+    {
+      "id": 61,
+      "type": "multiple",
+      "question": "Licence to Kill (1989) — Quale evento spinge Bond alla vendetta personale contro Sanchez?",
+      "options": [
+        "Il rapimento di M e la distruzione del quartier generale",
+        "La morte di Kara Milovy per mano di Dario",
+        "La mutilazione di Felix Leiter e l’assassinio di sua moglie Della",
+        "L’omicidio di Q durante una consegna di gadget"
+      ],
+      "answer": 2,
+      "explanation": "Gli uomini di Sanchez aggrediscono i neosposi: Della viene uccisa e Leiter sopravvive all’attacco di uno squalo. Bond prosegue contro gli ordini.",
+      "film_id": "licence-to-kill",
+      "topic": "Trama e scene",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Licence_to_Kill"
+      ]
+    },
+    {
+      "id": 62,
+      "type": "multiple",
+      "question": "Licence to Kill (1989) — Quale attività fa da copertura al complesso di produzione della droga di Sanchez?",
+      "options": [
+        "Un osservatorio astronomico privato",
+        "Una clinica per il trattamento delle allergie",
+        "Il centro religioso televisivo di Joe Butcher",
+        "Una fabbrica di pannelli solari"
+      ],
+      "answer": 2,
+      "explanation": "Il ritiro di meditazione e i programmi di Butcher nascondono il traffico; i messaggi televisivi veicolano anche informazioni commerciali ai compratori.",
+      "film_id": "licence-to-kill",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Licence_to_Kill"
+      ]
+    },
+    {
+      "id": 63,
+      "type": "multiple",
+      "question": "Licence to Kill (1989) — Quali competenze rendono Pam Bouvier un’alleata operativa essenziale?",
+      "options": [
+        "È geologa e proprietaria di giacimenti petroliferi",
+        "È pilota ed è stata informatrice della DEA",
+        "È crittografa presso il consolato sovietico",
+        "È astronauta e ingegnera della NASA"
+      ],
+      "answer": 1,
+      "explanation": "Pam conosce il traffico di Sanchez e sa pilotare: accompagna Bond a Isthmus e interviene nell’operazione finale.",
+      "film_id": "licence-to-kill",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Licence_to_Kill"
+      ]
+    },
+    {
+      "id": 64,
+      "type": "multiple",
+      "question": "Licence to Kill (1989) — Quale oggetto Bond usa per incendiare Sanchez nello scontro finale?",
+      "options": [
+        "Un portasigarette esplosivo sottratto a Krest",
+        "L’orologio con laser usato nella raffineria",
+        "L’accendino ricevuto da Felix e Della come regalo",
+        "Un detonatore nascosto in una penna di Q"
+      ],
+      "answer": 2,
+      "explanation": "Sanchez è coperto di carburante. Bond gli mostra la dedica sull’accendino prima di azionarlo, collegando l’epilogo alla vendetta per i Leiter.",
+      "film_id": "licence-to-kill",
+      "topic": "Gadget e veicoli",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Licence_to_Kill"
+      ]
+    },
+    {
+      "id": 65,
+      "type": "multiple",
+      "question": "GoldenEye (1995) — Quale motivazione personale Alec Trevelyan dà al proprio tradimento?",
+      "options": [
+        "La mancata nomina a capo di MI6",
+        "La sorte dei genitori cosacchi dopo il rimpatrio imposto dai britannici",
+        "L’esproprio dell’azienda di famiglia da parte del KGB",
+        "L’omicidio di suo fratello durante una missione di Bond"
+      ],
+      "answer": 1,
+      "explanation": "Trevelyan collega il rancore al destino dei cosacchi di Lienz rimandati in Unione Sovietica dopo la guerra, compresi i suoi genitori.",
+      "film_id": "goldeneye",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GoldenEye"
+      ]
+    },
+    {
+      "id": 66,
+      "type": "multiple",
+      "question": "GoldenEye (1995) — Quale competenza permette a Natalya Simonova di contrastare il piano di Janus?",
+      "options": [
+        "L’analisi di campioni radioattivi",
+        "La progettazione di testate nucleari",
+        "La programmazione informatica",
+        "Il pilotaggio di elicotteri d’attacco"
+      ],
+      "answer": 2,
+      "explanation": "Natalya è una programmatrice della stazione di Severnaya. Interviene sul controllo del satellite per impedirne l’uso contro Londra.",
+      "film_id": "goldeneye",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GoldenEye"
+      ]
+    },
+    {
+      "id": 67,
+      "type": "multiple",
+      "question": "GoldenEye (1995) — Quale gadget di Q, attivato a scatti, Bond sfrutta nel centro di controllo a Cuba?",
+      "options": [
+        "Una penna con granata incorporata",
+        "Un orologio con elettromagnete",
+        "Un portachiavi che emette gas",
+        "Un accendino lanciafiamme"
+      ],
+      "answer": 0,
+      "explanation": "Boris maneggia nervosamente la penna esplosiva; Bond sfrutta il conteggio dei clic per provocare l’esplosione e liberarsi.",
+      "film_id": "goldeneye",
+      "topic": "Gadget e veicoli",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GoldenEye"
+      ]
+    },
+    {
+      "id": 68,
+      "type": "multiple",
+      "question": "GoldenEye (1995) — Dove fu girato il salto dalla diga che apre il film, ambientato presso una base sovietica?",
+      "options": [
+        "Alla diga di Contra Loma, negli Stati Uniti",
+        "Alla diga della Verzasca, in Svizzera",
+        "Alla diga di Kaprun, in Austria",
+        "Alla diga di Inguri, in Georgia"
+      ],
+      "answer": 1,
+      "explanation": "Wayne Michaels eseguì il bungee jump alla diga sul lago di Vogorno, detta anche diga di Contra o della Verzasca. La location non è la base russa della storia.",
+      "film_id": "goldeneye",
+      "topic": "Produzione e stunt",
+      "difficulty": "alta",
+      "sources": [
+        "https://www.youtube.com/watch?v=7VZk0vjhqCM",
+        "https://www.tcm.com/watchtcm/titles/76664",
+        "https://en.wikipedia.org/wiki/GoldenEye"
+      ]
+    },
+    {
+      "id": 69,
+      "type": "multiple",
+      "question": "Tomorrow Never Dies (1997) — Come Carver fa apparire la HMS Devonshire responsabile di uno sconfinamento?",
+      "options": [
+        "Sposta fisicamente le boe del confine marittimo",
+        "Fa sostituire le carte nautiche dal comandante",
+        "Sfrutta un sottomarino per trainare la nave fuori rotta",
+        "Ne altera la posizione navigazionale tramite un encoder GPS"
+      ],
+      "answer": 3,
+      "explanation": "Il segnale GPS manipolato porta la fregata in acque controllate dalla Cina. La nave stealth di Carver la affonda per alimentare la crisi.",
+      "film_id": "tomorrow-never-dies",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tomorrow_Never_Dies"
+      ]
+    },
+    {
+      "id": 70,
+      "type": "multiple",
+      "question": "Tomorrow Never Dies (1997) — A quale servizio appartiene Wai Lin?",
+      "options": [
+        "Alla polizia federale tedesca",
+        "Al servizio segreto estero russo",
+        "Alla CIA statunitense",
+        "Al Ministero della Sicurezza dello Stato cinese"
+      ],
+      "answer": 3,
+      "explanation": "Wai Lin indaga sullo stesso complotto dalla parte cinese e collabora con Bond per fermare Carver.",
+      "film_id": "tomorrow-never-dies",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tomorrow_Never_Dies"
+      ]
+    },
+    {
+      "id": 71,
+      "type": "multiple",
+      "question": "Tomorrow Never Dies (1997) — Quale automobile Bond guida a distanza con il telefono nel parcheggio di Amburgo?",
+      "options": [
+        "Aston Martin Vanquish",
+        "BMW Z3",
+        "BMW Z8",
+        "BMW 750iL"
+      ],
+      "answer": 3,
+      "explanation": "Q equipaggia la berlina 750iL con un sistema di controllo remoto collegato al telefono Ericsson e con diversi dispositivi difensivi.",
+      "film_id": "tomorrow-never-dies",
+      "topic": "Gadget e veicoli",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tomorrow_Never_Dies"
+      ]
+    },
+    {
+      "id": 72,
+      "type": "multiple",
+      "question": "Tomorrow Never Dies (1997) — Quale canzone, cantata da k.d. lang, accompagna i titoli di coda?",
+      "options": [
+        "Another Way to Die",
+        "Only Myself to Blame",
+        "Tomorrow Never Dies",
+        "Surrender"
+      ],
+      "answer": 3,
+      "explanation": "Surrender, di David Arnold e Don Black, chiude il film. La canzone omonima dei titoli iniziali è invece cantata da Sheryl Crow.",
+      "film_id": "tomorrow-never-dies",
+      "topic": "Musica",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tomorrow_Never_Dies"
+      ]
+    },
+    {
+      "id": 73,
+      "type": "multiple",
+      "question": "The World Is Not Enough (1999) — Quale vantaggio economico cerca Elektra King con il disastro nucleare a Istanbul?",
+      "options": [
+        "Imporre un monopolio sull’acqua potabile della città",
+        "Rendere radioattivo l’oro custodito dalla banca centrale",
+        "Eliminare le rotte petrolifere concorrenti e valorizzare il suo oleodotto",
+        "Distruggere un giacimento rivale nel Mar Caspio"
+      ],
+      "answer": 2,
+      "explanation": "Il piano di Elektra e Renard colpirebbe il Bosforo, lasciando alla sua infrastruttura un vantaggio sulle altre vie del petrolio.",
+      "film_id": "the-world-is-not-enough",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_World_Is_Not_Enough"
+      ]
+    },
+    {
+      "id": 74,
+      "type": "multiple",
+      "question": "The World Is Not Enough (1999) — Qual è la specializzazione di Christmas Jones?",
+      "options": [
+        "Crittografia",
+        "Fisica nucleare",
+        "Biologia marina",
+        "Geologia petrolifera"
+      ],
+      "answer": 1,
+      "explanation": "Christmas lavora allo smantellamento di armi nucleari in Kazakistan e comprende l’uso del plutonio sottratto da Renard.",
+      "film_id": "the-world-is-not-enough",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_World_Is_Not_Enough"
+      ]
+    },
+    {
+      "id": 75,
+      "type": "multiple",
+      "question": "The World Is Not Enough (1999) — Che cosa causa l’insensibilità al dolore di Renard, secondo il film?",
+      "options": [
+        "Una tossina sperimentale di SPECTRE",
+        "Un trattamento genetico ricevuto in una clinica cubana",
+        "Un impianto elettronico progettato da Q",
+        "Un proiettile rimasto nel cervello dopo un’operazione di MI6"
+      ],
+      "answer": 3,
+      "explanation": "Il proiettile lo rende progressivamente insensibile e finirà per ucciderlo. È un elemento della finzione narrativa del film.",
+      "film_id": "the-world-is-not-enough",
+      "topic": "Alleati e personaggi",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_World_Is_Not_Enough"
+      ]
+    },
+    {
+      "id": 76,
+      "type": "multiple",
+      "question": "The World Is Not Enough (1999) — Chi interpreta R, l’assistente presentato da Q come possibile successore?",
+      "options": [
+        "Eric Idle",
+        "Stephen Fry",
+        "Rowan Atkinson",
+        "John Cleese"
+      ],
+      "answer": 3,
+      "explanation": "Cleese appare come assistente di Q nell’ultimo film della serie con Desmond Llewelyn; in Die Another Day sarà Q.",
+      "film_id": "the-world-is-not-enough",
+      "topic": "Produzione e stunt",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_World_Is_Not_Enough"
+      ]
+    },
+    {
+      "id": 77,
+      "type": "multiple",
+      "question": "Die Another Day (2002) — Qual è l’identità precedente di Gustav Graves?",
+      "options": [
+        "L’agente cinese Chang",
+        "Il generale Arkady Ourumov",
+        "Il trafficante Milton Krest",
+        "Il colonnello nordcoreano Tan-Sun Moon"
+      ],
+      "answer": 3,
+      "explanation": "Moon cambia aspetto e identità tramite la terapia genetica della finzione del film, ricomparendo come industriale britannico.",
+      "film_id": "die-another-day",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Die_Another_Day"
+      ]
+    },
+    {
+      "id": 78,
+      "type": "multiple",
+      "question": "Die Another Day (2002) — Quale automobile equipaggiata con armi guida Zao nell’inseguimento sul ghiaccio?",
+      "options": [
+        "Aston Martin Vanquish",
+        "Ferrari F355",
+        "BMW Z8",
+        "Jaguar XKR"
+      ],
+      "answer": 3,
+      "explanation": "Zao guida la Jaguar verde; Bond usa la Vanquish con mimetizzazione adattiva. Sono veicoli e ruoli distinti.",
+      "film_id": "die-another-day",
+      "topic": "Gadget e veicoli",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Die_Another_Day"
+      ]
+    },
+    {
+      "id": 79,
+      "type": "multiple",
+      "question": "Die Another Day (2002) — Qual è l’impiego militare previsto per il satellite Icarus?",
+      "options": [
+        "Aprire un varco nella zona demilitarizzata coreana con energia solare concentrata",
+        "Disperdere una tossina nell’atmosfera terrestre",
+        "Intercettare e catturare capsule spaziali americane",
+        "Bloccare le comunicazioni della NATO con impulsi elettromagnetici"
+      ],
+      "answer": 0,
+      "explanation": "L’apparente progetto per portare luce e calore è in realtà un’arma destinata a consentire l’invasione della Corea del Sud.",
+      "film_id": "die-another-day",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Die_Another_Day"
+      ]
+    },
+    {
+      "id": 80,
+      "type": "multiple",
+      "question": "Die Another Day (2002) — Quale ruolo interpreta Madonna, oltre a cantare la canzone dei titoli?",
+      "options": [
+        "Una collaboratrice di M al quartier generale",
+        "Miranda Frost, agente di MI6",
+        "La direttrice della clinica di Los Órganos",
+        "Verity, istruttrice di scherma"
+      ],
+      "answer": 3,
+      "explanation": "Madonna compare al club di scherma come Verity. Miranda Frost è interpretata da Rosamund Pike.",
+      "film_id": "die-another-day",
+      "topic": "Produzione e stunt",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Die_Another_Day"
+      ]
+    },
+    {
+      "id": 81,
+      "type": "multiple",
+      "question": "Casino Royale (2006) — Come cambia il gioco centrale della sfida con Le Chiffre dal romanzo del 1953 al film EON del 2006?",
+      "options": [
+        "Dalla roulette al poker a cinque carte",
+        "Dal poker Texas hold’em al baccarat chemin de fer",
+        "Dal blackjack alla roulette",
+        "Dal baccarat chemin de fer al poker Texas hold’em"
+      ],
+      "answer": 3,
+      "explanation": "Nel romanzo di Fleming la sfida è a baccarat; il film con Daniel Craig la trasforma in un torneo di Texas hold’em.",
+      "film_id": "casino-royale",
+      "topic": "Romanzi e adattamenti",
+      "difficulty": "media",
+      "sources": [
+        "https://ianfleming.com/the-story-behind-the-casino-royale-baccarat-scene/",
+        "https://ianfleming.com/book/casino-royale/",
+        "https://en.wikipedia.org/wiki/Casino_Royale_(2006_film)"
+      ]
+    },
+    {
+      "id": 82,
+      "type": "multiple",
+      "question": "Casino Royale (2006) — Perché il fallito attentato all’aereo Skyfleet mette Le Chiffre in difficoltà finanziarie?",
+      "options": [
+        "Aveva scommesso sul crollo delle azioni del costruttore vendendole allo scoperto",
+        "Aveva pagato una polizza che copriva soltanto il dirottamento",
+        "Aveva investito i fondi dei clienti nell’acquisto dell’aereo",
+        "Aveva anticipato il riscatto per il pilota"
+      ],
+      "answer": 0,
+      "explanation": "Bond salva il prototipo e fa fallire la speculazione. Il torneo di poker serve a recuperare il denaro dei clienti perso da Le Chiffre.",
+      "film_id": "casino-royale",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Casino_Royale_(2006_film)"
+      ]
+    },
+    {
+      "id": 83,
+      "type": "multiple",
+      "question": "Casino Royale (2006) — Chi finanzia il rientro di Bond nel torneo dopo che Vesper rifiuta altri fondi?",
+      "options": [
+        "Mendel",
+        "Felix Leiter",
+        "Mr. White",
+        "René Mathis"
+      ],
+      "answer": 1,
+      "explanation": "Leiter si rivela un agente CIA e offre a Bond il denaro per continuare, in cambio della possibilità di prendere in custodia Le Chiffre.",
+      "film_id": "casino-royale",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Casino_Royale_(2006_film)"
+      ]
+    },
+    {
+      "id": 84,
+      "type": "multiple",
+      "question": "Casino Royale (2006) — Quale disciplina rese Sébastien Foucan adatto a interpretare Mollaka nell’inseguimento iniziale?",
+      "options": [
+        "L’arrampicata sportiva",
+        "La ginnastica artistica",
+        "Il freerunning",
+        "Le arti marziali acrobatiche"
+      ],
+      "answer": 2,
+      "explanation": "Foucan, figura centrale del freerunning, interpreta il fabbricante di bombe inseguito da Bond tra gru e strutture del cantiere.",
+      "film_id": "casino-royale",
+      "topic": "Produzione e stunt",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Casino_Royale_(2006_film)"
+      ]
+    },
+    {
+      "id": 85,
+      "type": "multiple",
+      "question": "Quantum of Solace (2008) — Quale risorsa vuole controllare Dominic Greene in Bolivia, dietro la trattativa sulle terre desertiche?",
+      "options": [
+        "Il litio",
+        "Il petrolio",
+        "L’acqua dolce",
+        "Il gas naturale"
+      ],
+      "answer": 2,
+      "explanation": "L’apparente ricerca petrolifera copre il progetto di monopolizzare l’acqua e vincolare il futuro governo a contratti onerosi.",
+      "film_id": "quantum-of-solace",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Quantum_of_Solace"
+      ]
+    },
+    {
+      "id": 86,
+      "type": "multiple",
+      "question": "Quantum of Solace (2008) — Per quale ragione Camille cerca personalmente il generale Medrano?",
+      "options": [
+        "Ha fatto uccidere il suo compagno nel servizio segreto",
+        "Ha fatto condannare René Mathis per tradimento",
+        "Ha ucciso la sua famiglia quando lei era bambina",
+        "Ha ordinato il rapimento di Vesper Lynd"
+      ],
+      "answer": 2,
+      "explanation": "La vendetta di Camille contro Medrano si intreccia alla missione di Bond contro Greene e Quantum.",
+      "film_id": "quantum-of-solace",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Quantum_of_Solace"
+      ]
+    },
+    {
+      "id": 87,
+      "type": "multiple",
+      "question": "Quantum of Solace (2008) — Durante la rappresentazione di quale opera Bond individua membri di Quantum a Bregenz?",
+      "options": [
+        "Carmen di Bizet",
+        "Tosca di Puccini",
+        "Rigoletto di Verdi",
+        "Don Giovanni di Mozart"
+      ],
+      "answer": 1,
+      "explanation": "I cospiratori comunicano tramite auricolari durante Tosca; Bond si inserisce nella conversazione e ne provoca l’uscita allo scoperto.",
+      "film_id": "quantum-of-solace",
+      "topic": "Località",
+      "difficulty": "alta",
+      "sources": [
+        "https://online.ucpress.edu/ncm/article-abstract/34/3/316/69605/The-Operatics-of-Detachment-Tosca-in-the-James?redirectedFrom=fulltext",
+        "https://en.wikipedia.org/wiki/Quantum_of_Solace"
+      ]
+    },
+    {
+      "id": 88,
+      "type": "multiple",
+      "question": "Quantum of Solace (2008) — Quale coppia canta Another Way to Die nei titoli iniziali?",
+      "options": [
+        "Chris Cornell e Amy Lee",
+        "Jack White e Alicia Keys",
+        "John Legend e Beyoncé",
+        "Lenny Kravitz e Joss Stone"
+      ],
+      "answer": 1,
+      "explanation": "Another Way to Die è scritta da Jack White e interpretata con Alicia Keys; non va confusa con Die Another Day di Madonna.",
+      "film_id": "quantum-of-solace",
+      "topic": "Musica",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Quantum_of_Solace"
+      ]
+    },
+    {
+      "id": 89,
+      "type": "multiple",
+      "question": "Skyfall (2012) — Chi è Kincade, che aiuta Bond e M a preparare la difesa di Skyfall?",
+      "options": [
+        "Il custode di un rifugio segreto di Q",
+        "Il tutore nominato da MI6 dopo la morte dei genitori di Bond",
+        "L’ex superiore di Silva a Hong Kong",
+        "Il guardiacaccia della tenuta della famiglia Bond"
+      ],
+      "answer": 3,
+      "explanation": "Kincade conosce la casa e i passaggi della tenuta scozzese, e collabora alla preparazione delle trappole.",
+      "film_id": "skyfall",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Skyfall"
+      ]
+    },
+    {
+      "id": 90,
+      "type": "multiple",
+      "question": "Skyfall (2012) — Che cosa motiva principalmente la vendetta di Silva contro M?",
+      "options": [
+        "M aveva ucciso sua moglie in una missione non autorizzata",
+        "M aveva protetto chi aveva sottratto il suo patrimonio",
+        "M lo aveva consegnato alle autorità cinesi durante il suo servizio a Hong Kong",
+        "M lo aveva sostituito come capo della sezione 00"
+      ],
+      "answer": 2,
+      "explanation": "Silva è un ex agente di MI6 che si ritiene tradito da M. La sua offensiva informatica prepara un attacco personale contro di lei.",
+      "film_id": "skyfall",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Skyfall"
+      ]
+    },
+    {
+      "id": 91,
+      "type": "multiple",
+      "question": "Skyfall (2012) — Quale caratteristica limita l’uso della pistola consegnata a Bond dal nuovo Q?",
+      "options": [
+        "Un codice numerico da digitare prima di ogni colpo",
+        "Una chiave custodita nell’orologio di Bond",
+        "Un controllo remoto che richiede l’autorizzazione di M",
+        "Un sensore che riconosce l’impronta del suo palmo"
+      ],
+      "answer": 3,
+      "explanation": "La Walther PPK/S è personalizzata per la mano di Bond; il riconoscimento impedisce a un avversario di usarla contro di lui.",
+      "film_id": "skyfall",
+      "topic": "Gadget e veicoli",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Skyfall"
+      ]
+    },
+    {
+      "id": 92,
+      "type": "multiple",
+      "question": "Skyfall (2012) — Quale direttore della fotografia lavorò con Sam Mendes all’immagine del film?",
+      "options": [
+        "Roger Deakins",
+        "Phil Méheux",
+        "Roberto Schaefer",
+        "Hoyte van Hoytema"
+      ],
+      "answer": 0,
+      "explanation": "Deakins realizzò la fotografia di Skyfall, comprese le sequenze di Shanghai. L’intervista dell’American Society of Cinematographers documenta il lavoro e le scelte di ripresa.",
+      "film_id": "skyfall",
+      "topic": "Produzione e stunt",
+      "difficulty": "alta",
+      "sources": [
+        "https://theasc.com/article/skyfall-mi6-under-siege/",
+        "https://www.arri.com/news-en/-skyfall-the-biggest-bond-yet",
+        "https://en.wikipedia.org/wiki/Skyfall"
+      ]
+    },
+    {
+      "id": 93,
+      "type": "multiple",
+      "question": "Spectre (2015) — In che modo il progetto Nine Eyes dovrebbe favorire SPECTRE?",
+      "options": [
+        "Creando nove nuove sezioni di agenti con licenza di uccidere",
+        "Sostituendo nove capi di governo con sosia",
+        "Fornendole il controllo diretto di nove satelliti armati",
+        "Consentendole l’accesso a informazioni raccolte dai servizi di nove paesi"
+      ],
+      "answer": 3,
+      "explanation": "C sostiene la rete di sorveglianza e vuole chiudere la sezione 00; la sua complicità darebbe a SPECTRE accesso ai dati condivisi.",
+      "film_id": "spectre",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spectre_(2015_film)"
+      ]
+    },
+    {
+      "id": 94,
+      "type": "multiple",
+      "question": "Spectre (2015) — Qual è il legame familiare tra Madeleine Swann e Mr. White?",
+      "options": [
+        "Madeleine è sua sorella",
+        "Madeleine è sua figlia",
+        "Madeleine è sua moglie",
+        "Madeleine è sua nipote"
+      ],
+      "answer": 1,
+      "explanation": "Mr. White chiede a Bond di proteggere la figlia; Madeleine lo conduce a L’Américain, dove trovano le tracce della base di Oberhauser.",
+      "film_id": "spectre",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spectre_(2015_film)"
+      ]
+    },
+    {
+      "id": 95,
+      "type": "multiple",
+      "question": "Spectre (2015) — Dove si trova l’albergo L’Américain, secondo la storia?",
+      "options": [
+        "A Marrakech",
+        "Ad Algeri",
+        "A Casablanca",
+        "A Tangeri"
+      ],
+      "answer": 3,
+      "explanation": "L’Américain è l’albergo di Tangeri usato da Mr. White, con una stanza segreta contenente documenti che indirizzano Bond verso il deserto.",
+      "film_id": "spectre",
+      "topic": "Località",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spectre_(2015_film)"
+      ]
+    },
+    {
+      "id": 96,
+      "type": "multiple",
+      "question": "Spectre (2015) — Quale modello Aston Martin, realizzato per il film, Bond guida nell’inseguimento a Roma?",
+      "options": [
+        "DBS",
+        "V12 Vanquish",
+        "DB9",
+        "DB10"
+      ],
+      "answer": 3,
+      "explanation": "La DB10 è l’auto di Bond in Spectre; Hinx lo insegue con una Jaguar C-X75. Non è la DB5 del finale.",
+      "film_id": "spectre",
+      "topic": "Gadget e veicoli",
+      "difficulty": "media",
+      "sources": [
+        "https://press.christies.com/release-james-bond-spectre-the-auction-at-christies-this-february/",
+        "https://en.wikipedia.org/wiki/Spectre_(2015_film)"
+      ]
+    },
+    {
+      "id": 97,
+      "type": "multiple",
+      "question": "No Time to Die (2021) — Come seleziona i bersagli l’arma Heracles nella finzione del film?",
+      "options": [
+        "Tramite radiazioni attivate da un trasmettitore satellitare",
+        "Attraverso nanobot programmati per colpire specifici profili di DNA",
+        "Tramite un gas che reagisce soltanto al gruppo sanguigno",
+        "Attraverso microchip impiantati durante una vaccinazione"
+      ],
+      "answer": 1,
+      "explanation": "Heracles usa nanobot programmabili trasmissibili per contatto. La selettività genetica permette di cambiare i bersagli della trappola di Cuba.",
+      "film_id": "no-time-to-die",
+      "topic": "Gadget e veicoli",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/No_Time_to_Die"
+      ]
+    },
+    {
+      "id": 98,
+      "type": "multiple",
+      "question": "No Time to Die (2021) — Chi collabora con Bond all’infiltrazione della festa di SPECTRE a Cuba?",
+      "options": [
+        "Paloma",
+        "Nomi",
+        "Madeleine Swann",
+        "Eve Moneypenny"
+      ],
+      "answer": 0,
+      "explanation": "Paloma è il contatto CIA che assiste Bond sul posto. Nomi conduce una distinta operazione per MI6 sullo stesso scienziato.",
+      "film_id": "no-time-to-die",
+      "topic": "Alleati e personaggi",
+      "difficulty": "media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/No_Time_to_Die"
+      ]
+    },
+    {
+      "id": 99,
+      "type": "multiple",
+      "question": "No Time to Die (2021) — Chi modifica segretamente i nanobot affinché alla festa di Cuba uccidano gli affiliati a SPECTRE?",
+      "options": [
+        "Valdo Obruchev, al servizio di Safin",
+        "Blofeld, per eliminare i propri rivali interni",
+        "Q, per proteggere Bond a distanza",
+        "Logan Ash, su ordine di Felix Leiter"
+      ],
+      "answer": 0,
+      "explanation": "Obruchev riprogramma l’arma per Safin: il piano di Blofeld contro Bond si ritorce così sull’organizzazione.",
+      "film_id": "no-time-to-die",
+      "topic": "Antagonisti e organizzazioni",
+      "difficulty": "alta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/No_Time_to_Die"
+      ]
+    },
+    {
+      "id": 100,
+      "type": "multiple",
+      "question": "No Time to Die (2021) — In quale città italiana furono girate le scene dell’inseguimento della DB5 tra i Sassi?",
+      "options": [
+        "Ragusa",
+        "Modica",
+        "Matera",
+        "Scicli"
+      ],
+      "answer": 2,
+      "explanation": "L’inseguimento attraversa Matera, in Basilicata. Il prologo italiano combina riprese in più luoghi, tra cui anche Gravina in Puglia e Sapri.",
+      "film_id": "no-time-to-die",
+      "topic": "Località",
+      "difficulty": "media",
+      "sources": [
+        "https://www.italia.it/it/italia/cosa-fare/tour-sud-italia-007-no-time-to-die",
+        "https://en.wikipedia.org/wiki/No_Time_to_Die"
+      ]
+    }
+  ]
+}
