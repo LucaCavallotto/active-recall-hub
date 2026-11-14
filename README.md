@@ -98,220 +98,154 @@ The application is built with accessibility and visual excellence in mind:
 - **Keyboard Navigation**: Full support for navigating, selecting, and confirming via keyboard.
 - **Dark Mode**: Native CSS variable-driven light and dark mode with automatic system theme adaptation.
 
-## How to add a new subject
+## Quiz JSON schema
 
-To add a new subject to Active Recall Hub, follow these steps:
+The engine supports exactly five question types: `multiple`, `boolean`, `open`, `multiselect`, and `match`. A file may be a legacy question array or an object with `metadata` and `questions`. The Workshop exports the object form. All questions require a non-negative integer `id`, a supported `type`, and non-empty `question` text. IDs are preserved, including non-sequential IDs; use **Reorder IDs** only when you intend to change them. `explanation` is optional text for every type. Additional imported question fields and metadata fields are preserved.
 
-### 1. Create the Data File
-
-Create a new JSON file in the `data/` folder. The filename should match the subject's unique ID (e.g., `history.json`).
-
-> [!TIP]
-> You can use the **Quiz Workshop** (found on the Home Screen) to easily generate the JSON structure or edit existing quizzes.
-
-Quiz files contain `metadata` and a `questions` array.
-
-**JSON Format:**
 ```json
 {
   "metadata": {
-    "id": "history",
-    "name": "World History",
-    "icon": "📜",
-    "color": "#d97706",
-    "bg": "#fffbeb",
+    "id": "example",
+    "name": "Example Quiz",
+    "icon": "📚",
+    "color": "#6366f1",
+    "bg": "#eef2ff",
     "language": "EN",
-    "category": "History"
+    "category": "Examples"
   },
   "questions": [
-    {
-      "id": 1,
-      "type": "multiple",
-      "question": "Your question text here?",
-      "options": ["Option A", "Option B", "Option C", "Option D", "Option E"],
-      "answer": 2,
-      "explanation": "Brief explanation of why this answer is correct."
-    },
-    {
-      "id": 2,
-      "type": "boolean",
-      "question": "True or False?",
-      "answer": 1,
-      "explanation": "Explanation here."
-    },
-    {
-      "id": 3,
-      "type": "open",
-      "question": "Open-ended question with code:\n```rust\nlet x = 5;\n```",
-      "explanation": "Self-assessment explanation."
-    },
-    {
-      "id": 4,
-      "type": "multiselect",
-      "question": "Select all that apply:",
-      "options": ["Valid", "Invalid", "Also Valid", "Maybe Valid", "Definitely Invalid"],
-      "answer": [0, 2, 3],
-      "explanation": "0, 2, and 3 are correct."
-    },
-    {
-      "id": 5,
-      "type": "match",
-      "question": "Match the items to their category:",
-      "options": [
-        {"value": "cat_a", "text": "Category A"},
-        {"value": "cat_b", "text": "Category B"}
-      ],
-      "pairs": [
-        {"left": "First Item", "answer": "cat_a"},
-        {"left": "Second Item", "answer": "cat_b"}
-      ]
-    }
+    {"id": 1, "type": "multiple", "question": "Capital of France?", "options": ["Paris", "Rome"], "answer": 0, "explanation": "Paris is the capital."},
+    {"id": 2, "type": "boolean", "question": "Earth orbits the Sun.", "answer": 1},
+    {"id": 3, "type": "open", "question": "Explain gravity.", "explanation": "Compare your answer with gravitational attraction."},
+    {"id": 4, "type": "multiselect", "question": "Select prime numbers.", "options": ["2", "4", "5"], "answer": [0, 2]},
+    {"id": 5, "type": "match", "question": "Match languages.", "options": [{"value": "fp", "text": "Functional"}, {"value": "oo", "text": "Object oriented"}], "pairs": [{"left": "Haskell", "answer": "fp"}, {"left": "Java", "answer": "oo"}], "explanation": "Match each language to its paradigm."}
   ]
 }
 ```
 
-- **Metadata Fields**:
-  - `id`: Unique identifier (should match filename).
-  - `name`: Display name.
-  - `icon`: Emoji representing the subject.
-  - `color`: Primary accent color for UI elements.
-  - `bg`: Soft background color for the subject card.
-  - `language`: `'EN'` or `'IT'` for UI labels.
-  - `category`: Used to group quizzes on the home screen.
+| Type | Additional required fields | Evaluation |
+| --- | --- | --- |
+| `multiple` | `options`: at least two non-empty strings; `answer`: one integer index, from 0 to options.length − 1 | Selected original option index must equal answer; display options may be shuffled. |
+| `boolean` | `answer`: integer 0 (False) or 1 (True); no options required | Exact equality. |
+| `open` | None; `answer` is not required | User writes text and self-assesses Correct/Incorrect against the optional explanation; final correction defers grading to review. |
+| `multiselect` | `options`: at least two non-empty strings; `answer`: non-empty array of distinct valid integer indices | Exact set equality, independent of selection order. |
+| `match` | `options`: non-empty array of objects with unique non-empty string `value` and non-empty `text`; `pairs`: non-empty array with non-empty `left` and `answer` referencing an option value | Every pair must match. Several pairs may reference the same option. |
 
-- **Question Fields**:
-  - `id`: Unique integer identifier for the question.
-  - `type`: `"multiple"` (single choice), `"multiselect"` (multiple checkboxes), `"boolean"` (True/False), `"match"` (dropdown pairs), or `"open"` (open-ended).
-  - `question`: The text of the question. Markdown code blocks (e.g., ` ```rust\ncode\n``` `) are supported and styled.
-  - `options`: Array of strings for `"multiple"` and `"multiselect"`. For `"match"`, an array of `{value, text}` objects.
-  - `answer`: 
-    - For `multiple`: Integer index (0-based) of correct option.
-    - For `multiselect`: Array of integer indices (e.g., `[0, 2]`).
-    - For `boolean`: Integer `0` (False) or `1` (True).
-  - `pairs`: Array of `{left, answer}` objects (Required only for `"match"` type).
+There is no five-option limit in the engine or Workshop parser. Prefer distinct option text because the engine maps shuffled choices back by their text. Question text and explanations can contain newlines and fenced code; use JSON for faithful multiline editing. No extra grading fields are required for these types.
 
-### 2. Update the Manifest
+For catalog metadata, use `id` matching the filename, `name`, `icon`, `color`, `bg`, `language` (`EN` or `IT`) and `category`. Legacy arrays get fallback metadata from the filename. Imported metadata is retained on export; editing the filename does not rewrite its identity or display name. Edit metadata by pasting the complete object into the JSON editor.
 
-Open `data/quizzes.json` and add your new quiz ID to the array:
+## Workshop text syntax
 
-```json
-[
-  "f1",
-  "cs",
-  "cnts",
-  "history"
-]
-```
+Open **Quiz Workshop** from Home, or **Edit** in quiz setup. The Editor accepts the short syntax below. Separate questions with a blank line. The first line is the question; markers occupy the second line and are case-insensitive. New short blocks receive sequential IDs from **Start ID**. Explanations follow the answer/pairs and are optional, including for open questions.
 
-The app will automatically discover the new file, extract its metadata, and present it on the home screen.
-
-## Developer Tools & Quiz Workshop
-
-The **Quiz Workshop** is an integrated suite of tools for content creation and management, accessible directly from the Home Screen or Setup screen.
-
-- **Access**: Click **Quiz Workshop** 🛠️ on the Home Screen, or **Edit Questions** ✏️ on the Setup screen.
-
-**Features:**
-1. **Question Builder Tab**:
-    - Converts raw text format into structured JSON.
-    - Validates types, options, and answer indices.
-    - Renders live preview of question layout.
-
-**Builder Input Format (separated by blank lines):**
-
-*Multiple Choice:*
-```text
-Question Text
-Option 1
-Option 2
-... (Up to 5 options)
-0 (Correct Index)
-Explanation (Optional)
-```
-
-*Boolean:*
-```text
-Question Text
-b (identifies block as boolean)
-1 (1 for True, 0 for False)
-Explanation (Optional)
-```
-
-*Open-ended:*
-```text
-Question Text
-o (identifies block as open-ended)
-Self-assessment Explanation
-```
-
-*Multiselect:*
-```text
-Question Text
-m (identifies block as multiselect)
-Option 1
-Option 2
-Option 3
-0,2 (Comma-separated correct indices)
-Explanation (Optional)
-```
-
-*Match:*
-```text
-Question Text
-match (identifies block as match)
-[val1] First Option Text
-[val2] Second Option Text
--- (Separator)
-Left Side 1 = val1
-Left Side 2 = val2
-Explanation (Optional)
-```
-
-### Complete Working Example (Copy & Paste into Question Builder)
-
-Below is a complete 5-question text block featuring one working question for every supported type. You can copy and paste this block directly into the **Question Builder** tab to test or build a quiz instantly:
+Single choice has no marker. Supply at least two option lines, then one zero-based answer index:
 
 ```text
-What is the capital of France?
+Capital of France?
 Paris
-London
-Berlin
-Madrid
+Rome
 0
-Paris is the capital and largest city of France.
+Paris is the capital.
+```
 
-The Earth orbits around the Sun.
+Boolean uses `b`, followed by 0 or 1:
+
+```text
+Earth orbits the Sun.
 b
 1
-Earth completes one full orbit around the Sun in approximately 365.25 days.
+```
 
-Explain the difference between let, const, and var in JavaScript.
+Open response uses `o`; remaining lines are the self-assessment explanation:
+
+```text
+Explain gravity.
 o
-let is block-scoped and reassignable, const is block-scoped and immutable, and var is function-scoped.
+Compare your answer with gravitational attraction.
+```
 
-Which of the following are primary colors?
+Multiselect uses `m`, option lines, then comma-separated zero-based indices (a single index is also valid). Do not repeat indices:
+
+```text
+Select primary colours.
 m
 Red
 Green
 Blue
-Yellow
-0,2,3
-Red, Yellow, and Blue are traditional primary colors.
-
-Match each programming language to its primary paradigm:
-match
-[fp] Functional Programming
-[oo] Object-Oriented Programming
---
-Haskell = fp
-Java = oo
-Haskell is purely functional while Java is object-oriented.
+0,2
 ```
 
-2. **Reorder IDs Tab**:
-    - Accepts an existing JSON array of questions.
-    - Sorts them by their current `id`.
-    - Renumbers `id` sequentially starting from 1.
-    - Outputs normalized JSON ready for production.
+Match uses `match`, options in `[value] text` form, a mandatory `--` separator, then `left = value` pairs (`left -> value` is also accepted). The first non-pair line starts the explanation:
 
+```text
+Match languages.
+match
+[fp] Functional
+[oo] Object oriented
+--
+Haskell = fp
+Java -> oo
+Match each language to its paradigm.
+```
 
+The first numeric answer line after at least two options ends choice options. Numeric-only options, reserved marker text, blank lines inside a question, or explanations containing ambiguous pair syntax should use JSON instead. A malformed block, missing answer, out-of-range index, duplicate index, missing match separator, duplicate option value or dangling match reference produces an error identifying Q1, Q2, etc. Invalid edits block Play, Copy and Save until corrected.
+
+### Lossless imported questions and JSON editing
+
+Imported questions appear as `@json` blocks: a literal `@json` line followed by the question JSON. This preserves IDs, exact strings (including blank lines and code), optional fields, and additional fields without inference. Separate blocks by a blank line; inside the JSON use escaped `\n` for line breaks, or indented JSON without blank lines. **Start ID** does not replace explicit JSON IDs. You can mix short blocks and `@json` blocks; ensure IDs are appropriate for your quiz.
+
+```text
+@json
+{"id":42,"type":"open","question":"Explain gravity.\nGive an example.","explanation":"Gravitational attraction.","source":"Notes"}
+```
+
+For comfortable indented editing, switch the Preview panel to **JSON**. It accepts a question array or a complete quiz object. A complete object updates the retained metadata as well. Switching views does not renumber or remove fields. The visual Preview displays all five types and highlights correct choices or matching answers; open questions show the answer field and optional explanation. It is a static preview; use **Play** to test grading in the actual engine.
+
+### Complete mixed text example
+
+Copy this entire block into an empty Workshop:
+
+```text
+Capital of France?
+Paris
+Rome
+0
+Paris is the capital.
+
+Earth orbits the Sun.
+b
+1
+
+Explain gravity.
+o
+Compare your answer with gravitational attraction.
+
+Select primary colours.
+m
+Red
+Green
+Blue
+0,2
+
+Match languages.
+match
+[fp] Functional
+[oo] Object oriented
+--
+Haskell = fp
+Java -> oo
+Match each language to its paradigm.
+```
+
+## Import, edit, export and add to the catalog
+
+1. To import a local quiz, use **Load Quiz** on Home, then **Edit** in setup. Alternatively drag a `.json` file into the open Workshop. Arrays and complete quiz objects are accepted; every question is validated, not just the first.
+2. Edit the imported `@json` blocks or use Preview's **JSON** editor. Use the short syntax to create new questions. Check the visual Preview, then **Play** for the actual quiz flow. **Reorder IDs** is an explicit operation, not an automatic save step.
+3. **Copy** copies the complete JSON object. **Save** writes through the file picker when available; otherwise it downloads JSON. Existing file handles may save directly to the opened file. Retained metadata and all question fields survive export and reload. Fix any editor errors before exporting; old valid data cannot be exported while the current input is invalid.
+4. To add a catalog entry, save the exported object as `data/example.json`, set metadata `id` to `example`, and add `"example"` to the array in `data/quizzes.json`. Metadata controls name, category and appearance. Local loading does not itself change the repository or catalog.
+5. Serve the repository with `python3 -m http.server 8000`, open `http://localhost:8000`, and reload to discover the new entry.
+
+## Workshop regression checks
+
+Run `node --test tests/workshop.test.mjs` (Node 22+). These dependency-free tests exercise the production parser, README examples, all catalog files, invalid inputs, and semantic round trips for each type and a mixed quiz. No build or package installation is needed.

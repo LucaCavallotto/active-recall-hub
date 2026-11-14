@@ -1,3 +1,4 @@
+import { validateQuestions } from './workshopFormat.js';
 /**
  * Data loading and fetching logic
  */
@@ -46,11 +47,5 @@ export const validateQuizFile = (data) => {
         throw new Error("Invalid Quiz File: Not a valid array of questions.");
     }
 
-    // Check signature on first question
-    const firstQ = questions[0];
-    if (!firstQ || (!firstQ.hasOwnProperty('question') || !firstQ.hasOwnProperty('type') || !firstQ.hasOwnProperty('answer'))) {
-        throw new Error("Invalid Quiz File: Missing required question properties.");
-    }
-
-    return questions;
+    return validateQuestions(questions);
 };

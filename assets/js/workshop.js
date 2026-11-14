@@ -1,3 +1,4 @@
+import { parseWorkshopText, validateQuestions } from './modules/workshopFormat.js';
 import { CONFIG } from './modules/config.js';
 import { getInitialWorkshopState } from './modules/state.js';
 import { checkNonLinearIds, reverseGenerate, wrapQuestionsWithMetadata } from './modules/utils.js';
@@ -119,6 +120,7 @@ const WorkshopManager = (() => {
             }
         });
 
+        state.lastSavedMetadata = JSON.stringify(state.metadata);
         state.lastSavedJSON = JSON.stringify(state.currentQuestions);
         state.lastSavedFileName = filenameInput ? filenameInput.value.trim() : null;
         state.lastSavedStartId = document.getElementById('workshopStartId')?.value || '1';
@@ -174,6 +176,7 @@ const WorkshopManager = (() => {
                 const s = editorInput.selectionStart, end = editorInput.selectionEnd;
                 editorInput.value = editorInput.value.slice(0, s) + '  ' + editorInput.value.slice(end);
                 editorInput.selectionStart = editorInput.selectionEnd = s + 2;
+                editorInput.dispatchEvent(new Event('input', { bubbles: true }));
                 refreshGutter();
             }
         });
@@ -218,6 +221,7 @@ const WorkshopManager = (() => {
         hideStatus([statusEl, statusPreviewEl]);
 
         if (!val) {
+            currentErrors = [];
             state.currentQuestions = [];
             editorInput.value = '';
             renderPreview([]);
@@ -234,7 +238,10 @@ const WorkshopManager = (() => {
                 throw new Error("JSON must be an array of questions or an object with a 'questions' array.");
             }
 
+            validateQuestions(questions);
+            currentErrors = [];
             state.currentQuestions = questions;
+            if (metadata) state.metadata = metadata;
             if (metadata) {
                 if (filenameInput) filenameInput.value = metadata.name || metadata.id || "";
                 state.originalFileName = metadata.name || metadata.id || "";
@@ -249,7 +256,9 @@ const WorkshopManager = (() => {
             SmartSuggestion.update();
 
         } catch (e) {
-            showStatus(statusPreviewEl, `Invalid JSON: ${e.message}`, 'error');
+            currentErrors = [{ line: 1, text: e.message }];
+            showStatus(statusPreviewEl, `Invalid JSON: ${e.message}`.replace(/&/g, '&amp;').replace(/</g, '&lt;'), 'error');
+            if (saveBtn) saveBtn.disabled = true;
             toggleActionButtons([playBtn, copyBtn], false);
         }
     };
@@ -277,9 +286,10 @@ const WorkshopManager = (() => {
         const isFileNameDirty = currentFileName !== state.lastSavedFileName;
         const isStartIdDirty = currentStartId !== state.lastSavedStartId;
 
-        const isDirty = isJSONDirty || isFileNameDirty || isStartIdDirty;
-        saveBtn.disabled = !isDirty;
-        saveBtn.classList.toggle('btn-tool-disabled', !isDirty);
+        const isDirty = isJSONDirty || isFileNameDirty || isStartIdDirty || JSON.stringify(state.metadata) !== state.lastSavedMetadata;
+        const disabled = !isDirty || currentErrors.length > 0 || !questions.length;
+        saveBtn.disabled = disabled;
+        saveBtn.classList.toggle('btn-tool-disabled', disabled);
     };
 
     let currentErrors = [];
@@ -288,9 +298,9 @@ const WorkshopManager = (() => {
         let _textarea, _overlay, _bar;
         const HINTS = {
             question: { icon: '💬', label: 'Question text', cls: '' },
-            optionFirst: { icon: '🅰️', label: 'Option A  —  or type "b" for boolean / "o" for open', cls: '' },
-            optionNext: { icon: '➕', label: 'Option B / C / D / E', cls: '' },
-            optionOrAns: { icon: '➕', label: 'Another option (max 5)  or answer index (number)', cls: 'hint-pill-warn' },
+            optionFirst: { icon: '🅰️', label: 'Option A, or marker b / o / m / match; imported @json blocks preserve all fields', cls: '' },
+            optionNext: { icon: '➕', label: 'Another option', cls: '' },
+            optionOrAns: { icon: '➕', label: 'Another option  or answer index (number)', cls: 'hint-pill-warn' },
             answerIdx: { icon: '✅', label: 'Answer index (0-based number)', cls: 'hint-pill-warn' },
             boolAnswer: { icon: '🔘', label: '0 = False  |  1 = True', cls: 'hint-pill-next' },
             openExpl: { icon: '💡', label: 'Explanation for self-assessment', cls: 'hint-pill-done' },
@@ -313,6 +323,7 @@ const WorkshopManager = (() => {
         };
 
         const getHint = (blockLines, cursorIndexInBlock) => {
+            if (blockLines[0]?.trim() === '@json') return { icon: '📝', label: 'Lossless question JSON; keep all fields. Use JSON view for indented editing.', cls: '' };
             const trimmed = (i) => (blockLines[i] !== undefined ? blockLines[i].trim() : '');
             const isBoolean = trimmed(1).toLowerCase() === 'b';
             const isOpen = trimmed(1).toLowerCase() === 'o';
@@ -447,6 +458,7 @@ const WorkshopManager = (() => {
         if (toggle) toggle.checked = false;
         if (filenameInput) filenameInput.value = '';
         state.isJsonView = false;
+        state.metadata = null;
         state.originalFileName = null;
         state.currentFileHandle = null;
         state.lastSavedJSON = null;
@@ -479,125 +491,20 @@ const WorkshopManager = (() => {
         if (!input.trim()) {
             if (!isSilent) showStatus(statusEl, 'Please enter some questions.', 'error');
             else hideStatus([statusEl, statusPreviewEl]);
-            toggleActionButtons([playBtn, copyBtn], false);
+            state.currentQuestions = [];
+            toggleActionButtons([playBtn, copyBtn, saveBtn], false);
             renderPreview([]);
             return;
         }
-        let startId = parseInt(startIdStr);
-        if (isNaN(startId) || startId < 0) { showStatus(statusEl, 'Invalid Starting ID.', 'error'); return; }
-        const rawLines = input.split('\n');
-        const blocksList = [];
-        let currentBlockDeets = [];
-        rawLines.forEach((line, idx) => {
-            if (line.trim() === '') {
-                if (currentBlockDeets.length > 0) { blocksList.push(currentBlockDeets); currentBlockDeets = []; }
-            } else currentBlockDeets.push({ text: line.trim(), lineNum: idx + 1 });
-        });
-        if (currentBlockDeets.length > 0) blocksList.push(currentBlockDeets);
-        const jsonOutput = [];
-        let currentId = startId;
-        const errors = [];
-        const errorLineNums = [];
-        const mkErr = (lineNum, qNum, text) => { errors.push(`Line ${lineNum} (Q${qNum}): ${text}`); errorLineNums.push(lineNum); currentErrors.push({ line: lineNum, text: text }); };
-        blocksList.forEach((linesDetails, index) => {
-            const qNum = index + 1;
-            if (linesDetails.length < 2) { mkErr(linesDetails[0].lineNum, qNum, `Malformed block (too few lines).`); return; }
-            const questionText = linesDetails[0].text;
-            const line2Str = linesDetails[1].text.toLowerCase();
-            let type = 'multiple';
-            if (line2Str === 'b') type = 'boolean';
-            else if (line2Str === 'o') type = 'open';
-            else if (line2Str === 'm') type = 'multiselect';
-            else if (line2Str === 'match') type = 'match';
-            if (type === 'multiple') {
-                if (linesDetails.length < 3) { mkErr(linesDetails[0].lineNum, qNum, `Insufficient content for multiple choice.`); return; }
-                let answerIndex = -1, optionLines = [], foundAnswerLineIndex = -1, answerLineNum = -1;
-                for (let i = linesDetails.length - 1; i >= 1; i--) {
-                    if (/^\d+$/.test(linesDetails[i].text)) { foundAnswerLineIndex = i; answerIndex = parseInt(linesDetails[i].text, 10); answerLineNum = linesDetails[i].lineNum; break; }
-                }
-                if (foundAnswerLineIndex !== -1) { for (let i = 1; i < foundAnswerLineIndex; i++) optionLines.push(linesDetails[i].text); }
-                if (foundAnswerLineIndex === -1) { mkErr(linesDetails[0].lineNum, qNum, `Could not find numeric answer index.`); return; }
-                if (optionLines.length < 2 || optionLines.length > 5) { mkErr(linesDetails[1].lineNum, qNum, `Invalid number of options (${optionLines.length}). Must be 2-5.`); return; }
-                if (answerIndex < 0 || answerIndex >= optionLines.length) { mkErr(answerLineNum, qNum, `Answer index ${answerIndex} out of bounds.`); return; }
-                let questionObj = { id: currentId, type, question: questionText, options: optionLines, answer: answerIndex };
-                if (foundAnswerLineIndex + 1 < linesDetails.length) questionObj.explanation = linesDetails.slice(foundAnswerLineIndex + 1).map(l => l.text).join(' ');
-                jsonOutput.push(questionObj); currentId++;
-            } else if (type === 'open') {
-                let questionObj = { id: currentId, type, question: questionText };
-                if (linesDetails.length > 1) {
-                    questionObj.explanation = linesDetails.slice(1).map(l => l.text).join(' ');
-                    if (linesDetails[1].text.toLowerCase() === 'o') questionObj.explanation = linesDetails.slice(2).map(l => l.text).join(' ');
-                }
-                jsonOutput.push(questionObj); currentId++;
-            } else if (type === 'multiselect') {
-                if (linesDetails.length < 4) { mkErr(linesDetails[0].lineNum, qNum, `Insufficient content for multiselect.`); return; }
-                let answerIndices = [], optionLines = [], foundAnswerLineIndex = -1, answerLineNum = -1;
-                for (let i = linesDetails.length - 1; i >= 1; i--) {
-                    if (/^[\d,\s]+$/.test(linesDetails[i].text)) { 
-                        foundAnswerLineIndex = i; 
-                        answerIndices = linesDetails[i].text.split(',').map(s => parseInt(s.trim(), 10)).filter(n => !isNaN(n)); 
-                        answerLineNum = linesDetails[i].lineNum; 
-                        break; 
-                    }
-                }
-                if (foundAnswerLineIndex !== -1) { for (let i = 2; i < foundAnswerLineIndex; i++) optionLines.push(linesDetails[i].text); }
-                if (foundAnswerLineIndex === -1) { mkErr(linesDetails[0].lineNum, qNum, `Could not find numeric answer indices.`); return; }
-                if (optionLines.length < 2 || optionLines.length > 5) { mkErr(linesDetails[1].lineNum, qNum, `Invalid number of options (${optionLines.length}). Must be 2-5.`); return; }
-                
-                for (let ansIdx of answerIndices) {
-                    if (ansIdx < 0 || ansIdx >= optionLines.length) { mkErr(answerLineNum, qNum, `Answer index ${ansIdx} out of bounds.`); return; }
-                }
-
-                let questionObj = { id: currentId, type, question: questionText, options: optionLines, answer: answerIndices };
-                if (foundAnswerLineIndex + 1 < linesDetails.length) questionObj.explanation = linesDetails.slice(foundAnswerLineIndex + 1).map(l => l.text).join(' ');
-                jsonOutput.push(questionObj); currentId++;
-            } else if (type === 'match') {
-                let sepIndex = linesDetails.findIndex(l => l.text === '--');
-                if (sepIndex === -1) { mkErr(linesDetails[1].lineNum, qNum, `Missing '--' separator for match options/pairs.`); return; }
-                
-                let optionsLines = linesDetails.slice(2, sepIndex);
-                let options = [];
-                for (let l of optionsLines) {
-                    let match = l.text.match(/^\[(.*?)\]\s*(.*)$/);
-                    if (!match) { mkErr(l.lineNum, qNum, `Invalid option format. Use [value] text`); return; }
-                    options.push({ value: match[1], text: match[2] });
-                }
-
-                let pairs = [];
-                let expLines = [];
-                let parsingPairs = true;
-                for (let i = sepIndex + 1; i < linesDetails.length; i++) {
-                    let l = linesDetails[i];
-                    if (parsingPairs && (l.text.includes('=') || l.text.includes('->'))) {
-                        let delim = l.text.includes('=') ? '=' : '->';
-                        let parts = l.text.split(delim);
-                        pairs.push({ left: parts[0].trim(), answer: parts[1].trim() });
-                    } else {
-                        parsingPairs = false; 
-                        expLines.push(l.text);
-                    }
-                }
-                
-                if (options.length === 0) { mkErr(linesDetails[1].lineNum, qNum, `Match question needs at least one option.`); return; }
-                if (pairs.length === 0) { mkErr(linesDetails[sepIndex].lineNum, qNum, `Match question needs at least one pair.`); return; }
-                
-                let questionObj = { id: currentId, type, question: questionText, options, pairs };
-                if (expLines.length > 0) questionObj.explanation = expLines.join(' ');
-                jsonOutput.push(questionObj); currentId++;
-            } else {
-                const contentLines = linesDetails.slice(2);
-                if (contentLines.length < 1) { mkErr(linesDetails[1].lineNum, qNum, `Missing answer index for boolean.`); return; }
-                const answerLineDeet = contentLines[0];
-                if (!/^\d+$/.test(answerLineDeet.text)) { mkErr(answerLineDeet.lineNum, qNum, `Expected numeric answer index (0 or 1).`); return; }
-                let raw = parseInt(answerLineDeet.text);
-                if (raw !== 0 && raw !== 1) { mkErr(answerLineDeet.lineNum, qNum, `Boolean answer index must be 1 (True) or 0 (False).`); return; }
-                let questionObj = { id: currentId, type, question: questionText, answer: raw };
-                if (contentLines.length > 1) questionObj.explanation = contentLines.slice(1).map(l => l.text).join(' ');
-                jsonOutput.push(questionObj); currentId++;
-            }
-        });
-        buildGutter(input.split('\n').length, getActiveLine(), errorLineNums);
-        if (errors.length > 0) { showStatus(statusEl, errors.join('<br>'), 'error'); toggleActionButtons([playBtn, copyBtn], false); renderPreview([]); return; }
+        let jsonOutput;
+        try {
+            jsonOutput = parseWorkshopText(input, Number(startIdStr));
+        } catch (error) {
+            currentErrors = [{ line: 1, text: error.message }];
+            showStatus(statusEl, error.message.replace(/&/g, '&amp;').replace(/</g, '&lt;'), 'error');
+            toggleActionButtons([playBtn, copyBtn, saveBtn], false);
+            return;
+        }
         hideStatus([statusEl, statusPreviewEl]);
         state.currentQuestions = jsonOutput;
         renderPreview(state.currentQuestions);
@@ -605,7 +512,14 @@ const WorkshopManager = (() => {
         if (!isSilent) showStatus(statusEl, `Successfully parsed ${jsonOutput.length} questions!`, 'success');
     };
 
-    const toggleViewMode = (isJson) => { state.isJsonView = isJson; renderPreview(state.currentQuestions); };
+    const toggleViewMode = (isJson) => {
+        if (currentErrors.length) {
+            document.getElementById('workshop-view-toggle').checked = state.isJsonView;
+            return;
+        }
+        state.isJsonView = isJson;
+        renderPreview(state.currentQuestions);
+    };
 
     const renderPreview = (questions) => {
         const alertContainer = document.getElementById('workshop-alert-container');
@@ -680,10 +594,11 @@ const WorkshopManager = (() => {
     };
 
     const playQuiz = () => {
+        if (currentErrors.length) return;
         if (state.currentQuestions.length === 0) return;
         const inputName = filenameInput ? filenameInput.value.trim() : "";
         const fileName = inputName || "Workshop Quiz";
-        window.quizApp.state.currentSubject = { id: 'workshop', name: fileName, icon: '🛠️', color: '#8b5cf6', bg: '#f3e8ff', lang: 'EN', fileHandle: state.currentFileHandle, originalFileName: state.originalFileName };
+        window.quizApp.state.currentSubject = { id: 'workshop', name: fileName, icon: '🛠️', color: '#8b5cf6', bg: '#f3e8ff', lang: 'EN', ...(state.metadata || {}), fileHandle: state.currentFileHandle, originalFileName: state.originalFileName };
         window.quizApp.state.flaggedQuestions.clear();
         document.getElementById('selectedSubjectTitle').textContent = fileName;
         document.getElementById('quizSubjectTitle').textContent = fileName;
@@ -694,19 +609,21 @@ const WorkshopManager = (() => {
     };
 
     const copyJSON = async () => {
-        const payload = wrapQuestionsWithMetadata(state.currentQuestions, filenameInput, state.originalFileName, null, window.quizApp ? window.quizApp.state.subjects : []);
+        if (currentErrors.length) return;
+        const payload = wrapQuestionsWithMetadata(state.currentQuestions, filenameInput, state.originalFileName, state.metadata, window.quizApp ? window.quizApp.state.subjects : []);
         const jsonString = JSON.stringify(payload, null, 2);
         try { await navigator.clipboard.writeText(jsonString); showStatus(statusPreviewEl, 'JSON copied to clipboard!', 'success'); }
         catch (err) { showStatus(statusPreviewEl, 'Failed to copy JSON.', 'error'); }
     };
 
     const downloadJSON = () => {
-        const payload = wrapQuestionsWithMetadata(state.currentQuestions, filenameInput, state.originalFileName, null, window.quizApp ? window.quizApp.state.subjects : []);
+        const payload = wrapQuestionsWithMetadata(state.currentQuestions, filenameInput, state.originalFileName, state.metadata, window.quizApp ? window.quizApp.state.subjects : []);
         const jsonString = JSON.stringify(payload, null, 2);
         const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(jsonString);
         let fileName = state.originalFileName || "untitled_quiz";
         if (!fileName.toLowerCase().endsWith('.json')) fileName += '.json';
         const a = document.createElement("a"); a.href = dataStr; a.download = fileName; document.body.appendChild(a); a.click(); document.body.removeChild(a);
+        state.lastSavedMetadata = JSON.stringify(state.metadata);
         state.lastSavedJSON = JSON.stringify(state.currentQuestions);
         state.lastSavedFileName = filenameInput ? filenameInput.value.trim() : null;
         state.lastSavedStartId = document.getElementById('workshopStartId')?.value || '1';
@@ -730,6 +647,7 @@ const WorkshopManager = (() => {
                 const parsed = JSON.parse(content);
                 const questions = parsed.questions || (Array.isArray(parsed) ? parsed : null);
                 if (!questions || !Array.isArray(questions)) throw new Error("File content must be a JSON array of questions or an object with a 'questions' array.");
+                validateQuestions(questions);
                 const metadata = parsed.metadata || null;
                 const workshopScreen = document.getElementById('workshopScreen');
                 const isWorkshopVisible = workshopScreen && !workshopScreen.classList.contains('hidden');
@@ -769,10 +687,13 @@ const WorkshopManager = (() => {
     };
 
     const loadQuestions = (questions, fileName = null, fileHandle = null, metadata = null) => {
-        state.currentQuestions = [...questions];
+        validateQuestions(questions);
+        state.metadata = metadata;
+        state.currentQuestions = structuredClone(questions);
         currentErrors = []; state.alertDismissed = false;
         const displayName = (metadata && metadata.name) ? metadata.name : (fileName ? fileName.replace(/\.[^/.]+$/, "") : "Untitled Quiz");
-        state.lastSavedJSON = JSON.stringify(wrapQuestionsWithMetadata(state.currentQuestions, filenameInput, state.originalFileName, metadata, window.quizApp ? window.quizApp.state.subjects : []));
+        state.lastSavedMetadata = JSON.stringify(state.metadata);
+        state.lastSavedJSON = JSON.stringify(state.currentQuestions);
         state.lastSavedFileName = displayName; state.lastSavedStartId = document.getElementById('workshopStartId')?.value || '1';
         state.originalFileName = displayName; state.currentFileHandle = fileHandle;
         if (filenameInput) filenameInput.value = displayName || '';
@@ -798,10 +719,11 @@ const WorkshopManager = (() => {
         }
         if (state.currentFileHandle) {
             try {
-                const payload = wrapQuestionsWithMetadata(state.currentQuestions, filenameInput, state.originalFileName, null, window.quizApp ? window.quizApp.state.subjects : []);
+                const payload = wrapQuestionsWithMetadata(state.currentQuestions, filenameInput, state.originalFileName, state.metadata, window.quizApp ? window.quizApp.state.subjects : []);
                 const jsonString = JSON.stringify(payload, null, 2);
                 const writable = await state.currentFileHandle.createWritable(); await writable.write(jsonString); await writable.close();
-                state.lastSavedJSON = JSON.stringify(payload); state.lastSavedFileName = filenameInput ? filenameInput.value.trim() : null;
+                state.lastSavedMetadata = JSON.stringify(state.metadata);
+                state.lastSavedJSON = JSON.stringify(state.currentQuestions); state.lastSavedFileName = filenameInput ? filenameInput.value.trim() : null;
                 state.lastSavedStartId = document.getElementById('workshopStartId')?.value || '1'; updateSaveButtonState(state.currentQuestions);
                 showStatus(statusPreviewEl, 'File saved successfully!', 'success');
             } catch (err) { showStatus(statusPreviewEl, `Failed to save: ${err.message}`, 'error'); }

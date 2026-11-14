@@ -179,7 +179,8 @@ class QuizApp {
             window.WorkshopManager.loadQuestions(
                 this.state.allQuestions,
                 this.state.currentSubject.originalFileName,
-                this.state.currentSubject.fileHandle
+                this.state.currentSubject.fileHandle,
+                Object.fromEntries(Object.entries(this.state.currentSubject).filter(([key]) => !['fileHandle', 'originalFileName'].includes(key)))
             );
         }
     }
@@ -377,7 +378,7 @@ class QuizApp {
 
             } catch (err) {
                 console.error("Local Quiz Upload Error:", err);
-                alert("Invalid Quiz File. Please check that the file is a properly formatted Active Recall Hub JSON.");
+                alert("Invalid Quiz File: " + err.message);
                 event.target.value = '';
             }
         };

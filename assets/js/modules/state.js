@@ -34,6 +34,8 @@ export const getInitialAppState = () => ({
 
 export const getInitialWorkshopState = () => ({
     currentQuestions: [],
+    metadata: null,
+    lastSavedMetadata: 'null',
     isInitialized: false,
     isJsonView: false,
     isSyncing: false,
